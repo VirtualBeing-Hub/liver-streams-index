@@ -1,5 +1,35 @@
 [
   {
+    "id": "2026_11_29_02_54_24",
+    "title": "很多的偷3",
+    "date": "2026-11-28",
+    "time": "02:54:24",
+    "startTime": "02:54",
+    "endTime": "04:00",
+    "duration": 4019,
+    "durationStr": "1.1 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_11_29_02_54_24/录制-21452505-20261129-025424-195-很多的偷3.xml",
+    "cover": "/data/streams/nana7mi/2026_11_29_02_54_24/录制-21452505-20261129-025424-195-很多的偷3.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_11_29_02_49_54",
+    "title": "很多的偷3",
+    "date": "2026-11-28",
+    "time": "02:49:54",
+    "startTime": "02:49",
+    "endTime": "02:53",
+    "duration": 255,
+    "durationStr": "4 分钟",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_11_29_02_49_54/录制-21452505-20261129-024954-198-很多的偷3.xml",
+    "cover": "/data/streams/nana7mi/2026_11_29_02_49_54/录制-21452505-20261129-024954-198-很多的偷3.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
     "id": "2026_11_29_02_14_57",
     "title": "很多的偷3",
     "date": "2026-11-28",
@@ -11,7 +41,7 @@
     "srt": null,
     "xml": "/data/streams/nana7mi/2026_11_29_02_14_57/录制-21452505-20261129-021457-942-很多的偷3.xml",
     "cover": "/data/streams/nana7mi/2026_11_29_02_14_57/录制-21452505-20261129-021457-942-很多的偷3.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
@@ -26,7 +56,7 @@
     "srt": null,
     "xml": "/data/streams/nana7mi/2026_11_29_00_23_16/录制-21452505-20261129-002316-337-很多的偷.xml",
     "cover": "/data/streams/nana7mi/2026_11_29_00_23_16/录制-21452505-20261129-002316-337-很多的偷.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
@@ -41,7 +71,7 @@
     "srt": null,
     "xml": "/data/streams/nana7mi/2026_11_28_22_02_29/录制-21452505-20261128-220229-266-很多的偷.xml",
     "cover": "/data/streams/nana7mi/2026_11_28_22_02_29/录制-21452505-20261128-220229-266-很多的偷.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
