@@ -1,5 +1,131 @@
 [
   {
+    "id": "2026_11_28_21_02_55",
+    "title": "小栞杂谈！",
+    "date": "2026-11-28",
+    "time": "21:02:55",
+    "startTime": "21:02",
+    "endTime": "00:11",
+    "duration": 11358,
+    "durationStr": "3.2 小时",
+    "srt": "/data/streams/shiori/2026_11_28_21_02_55/录制-26966466-20261128-210255-360-【S2噜咪】闪耀吧栞咪www_merged.srt",
+    "xml": "/data/streams/shiori/2026_11_28_21_02_55/录制-26966466-20261128-210255-360-【S2噜咪】闪耀吧栞咪www_merged.xml",
+    "cover": "/data/streams/shiori/2026_11_28_21_02_55/录制-26966466-20261128-210255-360-【S2噜咪】闪耀吧栞咪www.cover.jpg",
+    "highlights": "/data/streams/shiori/2026_11_28_21_02_55/highlights.md",
+    "images": [
+      "/data/streams/shiori/2026_11_28_21_02_55/录制-26966466-20261128-210255-360-【S2噜咪】闪耀吧栞咪www_merged_COMIC_FACTORY.png",
+      "/data/streams/shiori/2026_11_28_21_02_55/录制-26966466-20261128-210255-360-【S2噜咪】闪耀吧栞咪www_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、玩《噜咪》、看B站视频、唱歌",
+      "songs": [
+        {
+          "name": "忽然之间"
+        }
+      ],
+      "games": [
+        {
+          "name": "噜咪"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "公会与游戏战斗"
+        },
+        {
+          "name": "KFC食物口味"
+        },
+        {
+          "name": "直播间弹幕与SC"
+        },
+        {
+          "name": "本音和御姐声线"
+        },
+        {
+          "name": "醉酒旧切片"
+        },
+        {
+          "name": "师徒杯参赛压力"
+        },
+        {
+          "name": "家用3D直播计划"
+        },
+        {
+          "name": "直播周边设计"
+        },
+        {
+          "name": "烟花真假与动态壁纸"
+        },
+        {
+          "name": "海獭表情包小巧思"
+        }
+      ],
+      "generatedAt": "2026-11-28T16:24:31.072Z"
+    }
+  },
+  {
+    "id": "2026_11_28_10_02_44",
+    "title": "早安獭獭栞！！",
+    "date": "2026-11-28",
+    "time": "10:02:44",
+    "startTime": "10:02",
+    "endTime": "12:07",
+    "duration": 7545,
+    "durationStr": "2.1 小时",
+    "srt": "/data/streams/shiori/2026_11_28_10_02_44/录制-26966466-20261128-100244-748-早安獭獭栞！！_merged.srt",
+    "xml": "/data/streams/shiori/2026_11_28_10_02_44/录制-26966466-20261128-100244-748-早安獭獭栞！！_merged.xml",
+    "cover": "/data/streams/shiori/2026_11_28_10_02_44/录制-26966466-20261128-100244-748-早安獭獭栞！！.cover.jpg",
+    "highlights": "/data/streams/shiori/2026_11_28_10_02_44/highlights.md",
+    "images": [
+      "/data/streams/shiori/2026_11_28_10_02_44/录制-26966466-20261128-100244-748-早安獭獭栞！！_merged_COMIC_FACTORY.png",
+      "/data/streams/shiori/2026_11_28_10_02_44/录制-26966466-20261128-100244-748-早安獭獭栞！！_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、看B站视频、唱《强风大背头》",
+      "songs": [
+        {
+          "name": "强风大背头"
+        }
+      ],
+      "games": [],
+      "watch": [],
+      "other": [
+        {
+          "name": "舰礼快递与制作周期"
+        },
+        {
+          "name": "黑五促销"
+        },
+        {
+          "name": "SC点播时间安排"
+        },
+        {
+          "name": "香草榜与粉丝形象"
+        },
+        {
+          "name": "二次元角色身材比例"
+        },
+        {
+          "name": "电瓶车起火安全"
+        },
+        {
+          "name": "醉酒连麦与吃醋"
+        },
+        {
+          "name": "婚礼礼金习俗"
+        },
+        {
+          "name": "童年表哥与还钱"
+        },
+        {
+          "name": "丧尸跑酷视频"
+        }
+      ],
+      "generatedAt": "2026-11-28T04:18:18.170Z"
+    }
+  },
+  {
     "id": "2026_11_27_21_02_53",
     "title": "小栞来杂谈！",
     "date": "2026-11-27",

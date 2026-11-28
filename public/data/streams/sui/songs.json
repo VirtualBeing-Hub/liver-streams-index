@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T20:01:31.371Z",
+  "generatedAt": "2026-11-28T18:49:32.102Z",
   "sessions": [
+    {
+      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
+      "recordedAt": "2026-11-28 20:23:56",
+      "title": "陪你这个猪过周六！唱唱聊聊_merged",
+      "complete": true
+    },
     {
       "id": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a",
       "recordedAt": "2026-11-27 20:21:42",
@@ -784,6 +790,39 @@
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1Ww18zpEaN/?p=2"
       }
+    },
+    {
+      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-1",
+      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
+      "name": null,
+      "start": 3159,
+      "end": 3616,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-2",
+      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
+      "name": null,
+      "start": 4034,
+      "end": 4090,
+      "performance": "fragment",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-3",
+      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
+      "name": null,
+      "start": 4085,
+      "end": 4484,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",

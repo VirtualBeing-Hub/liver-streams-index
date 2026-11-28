@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026_11_28_19_09_55",
+    "title": "来看番0.0",
+    "date": "2026-11-28",
+    "time": "19:09:55",
+    "startTime": "19:09",
+    "endTime": "00:06",
+    "duration": 17845,
+    "durationStr": "5.0 小时",
+    "srt": "/data/streams/mingqian-nailv/2026_11_28_19_09_55/录制-25034104-20261128-190955-701-来看番0.0_merged.srt",
+    "xml": "/data/streams/mingqian-nailv/2026_11_28_19_09_55/录制-25034104-20261128-190955-701-来看番0.0_merged.xml",
+    "cover": "/data/streams/mingqian-nailv/2026_11_28_19_09_55/录制-25034104-20261128-190955-701-来看番0.0.cover.jpg",
+    "highlights": "/data/streams/mingqian-nailv/2026_11_28_19_09_55/highlights.md",
+    "images": [
+      "/data/streams/mingqian-nailv/2026_11_28_19_09_55/录制-25034104-20261128-190955-701-来看番0.0_merged_COMIC_FACTORY.png",
+      "/data/streams/mingqian-nailv/2026_11_28_19_09_55/录制-25034104-20261128-190955-701-来看番0.0_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_27_20_00_07",
     "title": "打会新游戏0.0",
     "date": "2026-11-27",

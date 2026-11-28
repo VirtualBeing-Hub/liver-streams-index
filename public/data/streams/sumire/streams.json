@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_11_28_22_02_46",
+    "title": "随便聊聊",
+    "date": "2026-11-28",
+    "time": "22:02:46",
+    "startTime": "22:02",
+    "endTime": "00:02",
+    "duration": 7250,
+    "durationStr": "2.0 小时",
+    "srt": "/data/streams/sumire/2026_11_28_22_02_46/录制-1727076670-20261128-220246-234-随便聊聊.srt",
+    "xml": "/data/streams/sumire/2026_11_28_22_02_46/录制-1727076670-20261128-220246-234-随便聊聊.xml",
+    "cover": "/data/streams/sumire/2026_11_28_22_02_46/录制-1727076670-20261128-220246-234-随便聊聊.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_11_28_22_02_46/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_11_28_22_02_46/录制-1727076670-20261128-220246-234-随便聊聊_COMIC_FACTORY.png",
+      "/data/streams/sumire/2026_11_28_22_02_46/录制-1727076670-20261128-220246-234-随便聊聊_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_11_28_13_02_38",
+    "title": "安逸午休",
+    "date": "2026-11-28",
+    "time": "13:02:38",
+    "startTime": "13:02",
+    "endTime": "15:32",
+    "duration": 9002,
+    "durationStr": "2.5 小时",
+    "srt": "/data/streams/sumire/2026_11_28_13_02_38/录制-1727076670-20261128-130238-181-安逸午休_merged.srt",
+    "xml": "/data/streams/sumire/2026_11_28_13_02_38/录制-1727076670-20261128-130238-181-安逸午休_merged.xml",
+    "cover": "/data/streams/sumire/2026_11_28_13_02_38/录制-1727076670-20261128-130238-181-安逸午休.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_11_28_13_02_38/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_11_28_13_02_38/录制-1727076670-20261128-130238-181-安逸午休_merged_COMIC_FACTORY.png",
+      "/data/streams/sumire/2026_11_28_13_02_38/录制-1727076670-20261128-130238-181-安逸午休_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_27_20_01_07",
     "title": "花生瓜子准备好了吗",
     "date": "2026-11-27",

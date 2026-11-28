@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_11_28_21_02_54",
+    "title": "来织一下围巾！",
+    "date": "2026-11-28",
+    "time": "21:02:54",
+    "startTime": "21:02",
+    "endTime": "00:29",
+    "duration": 12441,
+    "durationStr": "3.5 小时",
+    "srt": "/data/streams/izayoi/2026_11_28_21_02_54/录制-1741667419-20261128-210254-154-来织一下围巾！.srt",
+    "xml": "/data/streams/izayoi/2026_11_28_21_02_54/录制-1741667419-20261128-210254-154-来织一下围巾！.xml",
+    "cover": "/data/streams/izayoi/2026_11_28_21_02_54/录制-1741667419-20261128-210254-154-来织一下围巾！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_11_28_21_02_54/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_11_28_21_02_54/录制-1741667419-20261128-210254-154-来织一下围巾！_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_11_28_21_02_54/录制-1741667419-20261128-210254-154-来织一下围巾！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_11_28_16_04_20",
+    "title": "凿凿凿！！",
+    "date": "2026-11-28",
+    "time": "16:04:20",
+    "startTime": "16:04",
+    "endTime": "18:32",
+    "duration": 8903,
+    "durationStr": "2.5 小时",
+    "srt": "/data/streams/izayoi/2026_11_28_16_04_20/录制-1741667419-20261128-160420-123-凿凿凿！！.srt",
+    "xml": "/data/streams/izayoi/2026_11_28_16_04_20/录制-1741667419-20261128-160420-123-凿凿凿！！.xml",
+    "cover": "/data/streams/izayoi/2026_11_28_16_04_20/录制-1741667419-20261128-160420-123-凿凿凿！！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_11_28_16_04_20/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_11_28_16_04_20/录制-1741667419-20261128-160420-123-凿凿凿！！_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_11_28_16_04_20/录制-1741667419-20261128-160420-123-凿凿凿！！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_27_20_01_19",
     "title": "mc一下！",
     "date": "2026-11-27",
