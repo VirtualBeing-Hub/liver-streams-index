@@ -32,12 +32,20 @@
         {
           "name": "未识别歌名",
           "start": 4085,
-          "end": 4484
+          "end": 4528
         }
       ],
       "games": [
         {
-          "name": "动物井"
+          "name": "动物井",
+          "clips": [
+            {
+              "bvid": "BV1tx15zDEjL",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1tx15zDEjL/?p=1",
+              "title": "动物井 第02集｜查看地图并寻找路线、暗处并点亮蜡烛、三狗附近的机关、左上 2026-11-28"
+            }
+          ]
         }
       ],
       "watch": [],

@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_11_29_20_02_52",
+    "title": "写写周表~",
+    "date": "2026-11-29",
+    "time": "20:02:52",
+    "startTime": "20:02",
+    "endTime": "23:02",
+    "duration": 10839,
+    "durationStr": "3.0 小时",
+    "srt": "/data/streams/kloa/2026_11_29_20_02_52/录制-1986461465-20261129-200252-531-写写周表~_merged.srt",
+    "xml": "/data/streams/kloa/2026_11_29_20_02_52/录制-1986461465-20261129-200252-531-写写周表~_merged.xml",
+    "cover": "/data/streams/kloa/2026_11_29_20_02_52/录制-1986461465-20261129-200252-531-写写周表~.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_11_29_20_02_52/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_11_29_20_02_52/录制-1986461465-20261129-200252-531-写写周表~_merged_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_11_29_20_02_52/录制-1986461465-20261129-200252-531-写写周表~_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_11_29_14_02_51",
+    "title": "玩玩death游戏调查报告！",
+    "date": "2026-11-29",
+    "time": "14:02:51",
+    "startTime": "14:02",
+    "endTime": "18:26",
+    "duration": 15872,
+    "durationStr": "4.4 小时",
+    "srt": "/data/streams/kloa/2026_11_29_14_02_51/录制-1986461465-20261129-140251-745-玩玩death游戏调查报告！.srt",
+    "xml": "/data/streams/kloa/2026_11_29_14_02_51/录制-1986461465-20261129-140251-745-玩玩death游戏调查报告！.xml",
+    "cover": "/data/streams/kloa/2026_11_29_14_02_51/录制-1986461465-20261129-140251-745-玩玩death游戏调查报告！.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_11_29_14_02_51/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_11_29_14_02_51/录制-1986461465-20261129-140251-745-玩玩death游戏调查报告！_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_11_29_14_02_51/录制-1986461465-20261129-140251-745-玩玩death游戏调查报告！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_28_21_04_26",
     "title": "唱歌歌~",
     "date": "2026-11-28",

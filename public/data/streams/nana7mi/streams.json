@@ -1,5 +1,50 @@
 [
   {
+    "id": "2026_11_30_02_27_34",
+    "title": "我的午睡后玉米症",
+    "date": "2026-11-29",
+    "time": "02:27:34",
+    "startTime": "02:27",
+    "endTime": "03:59",
+    "duration": 5550,
+    "durationStr": "1.5 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_11_30_02_27_34/录制-21452505-20261130-022734-367-我的午睡后玉米症.xml",
+    "cover": "/data/streams/nana7mi/2026_11_30_02_27_34/录制-21452505-20261130-022734-367-我的午睡后玉米症.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_11_30_00_13_55",
+    "title": "我的午睡后玉米症",
+    "date": "2026-11-29",
+    "time": "00:13:55",
+    "startTime": "00:13",
+    "endTime": "02:23",
+    "duration": 7836,
+    "durationStr": "2.2 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_11_30_00_13_55/录制-21452505-20261130-001355-107-我的午睡后玉米症.xml",
+    "cover": "/data/streams/nana7mi/2026_11_30_00_13_55/录制-21452505-20261130-001355-107-我的午睡后玉米症.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_11_29_21_33_14",
+    "title": "我的午睡后玉米症",
+    "date": "2026-11-29",
+    "time": "21:33:14",
+    "startTime": "21:33",
+    "endTime": "00:13",
+    "duration": 9622,
+    "durationStr": "2.7 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症.xml",
+    "cover": "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
     "id": "2026_11_29_02_54_24",
     "title": "很多的偷3",
     "date": "2026-11-28",
@@ -20,14 +65,16 @@
     "date": "2026-11-28",
     "time": "02:49:54",
     "startTime": "02:49",
-    "endTime": "02:53",
-    "duration": 255,
-    "durationStr": "4 分钟",
-    "srt": null,
-    "xml": "/data/streams/nana7mi/2026_11_29_02_49_54/录制-21452505-20261129-024954-198-很多的偷3.xml",
+    "endTime": "04:47",
+    "duration": 7133,
+    "durationStr": "2.0 小时",
+    "srt": "/data/streams/nana7mi/2026_11_29_02_49_54/录制-21452505-20261129-024954-198-很多的偷3_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_11_29_02_49_54/录制-21452505-20261129-024954-198-很多的偷3_merged.xml",
     "cover": "/data/streams/nana7mi/2026_11_29_02_49_54/录制-21452505-20261129-024954-198-很多的偷3.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/nana7mi/2026_11_29_02_49_54/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_11_29_02_49_54/录制-21452505-20261129-024954-198-很多的偷3_merged_COMIC_FACTORY.png"
+    ]
   },
   {
     "id": "2026_11_29_02_14_57",

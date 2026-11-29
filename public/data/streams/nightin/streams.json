@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_11_29_23_45_06",
+    "title": "小聊",
+    "date": "2026-11-29",
+    "time": "23:45:06",
+    "startTime": "23:45",
+    "endTime": "00:52",
+    "duration": 4033,
+    "durationStr": "1.1 小时",
+    "srt": "/data/streams/nightin/2026_11_29_23_45_06/录制-24872476-20261129-234506-108-小聊_merged.srt",
+    "xml": "/data/streams/nightin/2026_11_29_23_45_06/录制-24872476-20261129-234506-108-小聊_merged.xml",
+    "cover": "/data/streams/nightin/2026_11_29_23_45_06/录制-24872476-20261129-234506-108-小聊.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_11_29_23_45_06/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_11_29_23_45_06/录制-24872476-20261129-234506-108-小聊_merged_COMIC_FACTORY.png",
+      "/data/streams/nightin/2026_11_29_23_45_06/录制-24872476-20261129-234506-108-小聊_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_11_29_14_07_29",
+    "title": "虚无N2",
+    "date": "2026-11-29",
+    "time": "14:07:29",
+    "startTime": "14:07",
+    "endTime": "18:00",
+    "duration": 14015,
+    "durationStr": "3.9 小时",
+    "srt": "/data/streams/nightin/2026_11_29_14_07_29/录制-24872476-20261129-140729-232-虚无N2.srt",
+    "xml": "/data/streams/nightin/2026_11_29_14_07_29/录制-24872476-20261129-140729-232-虚无N2.xml",
+    "cover": "/data/streams/nightin/2026_11_29_14_07_29/录制-24872476-20261129-140729-232-虚无N2.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_11_29_14_07_29/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_11_29_14_07_29/录制-24872476-20261129-140729-232-虚无N2_COMIC_FACTORY.png",
+      "/data/streams/nightin/2026_11_29_14_07_29/录制-24872476-20261129-140729-232-虚无N2_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_28_16_15_04",
     "title": "【3D】双马尾杂谈",
     "date": "2026-11-28",

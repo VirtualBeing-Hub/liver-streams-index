@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_11_29_21_00_37",
+    "title": "好想你好想你",
+    "date": "2026-11-29",
+    "time": "21:00:37",
+    "startTime": "21:00",
+    "endTime": "01:32",
+    "duration": 16326,
+    "durationStr": "4.5 小时",
+    "srt": "/data/streams/mofu/2026_11_29_21_00_37/录制-1791260716-20261129-210037-624-好想你好想你_merged.srt",
+    "xml": "/data/streams/mofu/2026_11_29_21_00_37/录制-1791260716-20261129-210037-624-好想你好想你_merged.xml",
+    "cover": "/data/streams/mofu/2026_11_29_21_00_37/录制-1791260716-20261129-210037-624-好想你好想你.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_11_29_21_00_37/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_11_29_21_00_37/录制-1791260716-20261129-210037-624-好想你好想你_merged_COMIC_FACTORY.png",
+      "/data/streams/mofu/2026_11_29_21_00_37/录制-1791260716-20261129-210037-624-好想你好想你_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_11_29_13_58_07",
+    "title": "好想你好想你",
+    "date": "2026-11-29",
+    "time": "13:58:07",
+    "startTime": "13:58",
+    "endTime": "17:40",
+    "duration": 13345,
+    "durationStr": "3.7 小时",
+    "srt": "/data/streams/mofu/2026_11_29_13_58_07/录制-1791260716-20261129-135807-239-好想你好想你.srt",
+    "xml": "/data/streams/mofu/2026_11_29_13_58_07/录制-1791260716-20261129-135807-239-好想你好想你.xml",
+    "cover": "/data/streams/mofu/2026_11_29_13_58_07/录制-1791260716-20261129-135807-239-好想你好想你.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_11_29_13_58_07/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_11_29_13_58_07/录制-1791260716-20261129-135807-239-好想你好想你_COMIC_FACTORY.png",
+      "/data/streams/mofu/2026_11_29_13_58_07/录制-1791260716-20261129-135807-239-好想你好想你_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_28_12_00_27",
     "title": "嗯",
     "date": "2026-11-28",

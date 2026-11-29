@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-28T20:01:06.293Z",
+  "generatedAt": "2026-11-29T20:00:56.694Z",
   "sessions": [
     {
       "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
@@ -298,17 +298,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "a2c125feaa59cf06378d040889a01161f6a0467172ae1c52e10f417295fa9717:activity-2",
-      "sessionId": "a2c125feaa59cf06378d040889a01161f6a0467172ae1c52e10f417295fa9717",
-      "name": "Innocence",
-      "start": 4482,
-      "end": 4748,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": null
-    },
     {
       "id": "f6ae1ac1dc48c0590f5ba28c3d82b950990e6fc06015f898ab16fbacef660ce6:activity-2",
       "sessionId": "f6ae1ac1dc48c0590f5ba28c3d82b950990e6fc06015f898ab16fbacef660ce6",
@@ -803,10 +792,10 @@
       "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
       "name": null,
       "start": 4085,
-      "end": 4484,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
+      "end": 4528,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
       "clip": null
     },
     {
@@ -1175,6 +1164,17 @@
         "part": 1,
         "url": "https://www.bilibili.com/video/BV15qnf6yE2k/?p=1"
       }
+    },
+    {
+      "id": "a2c125feaa59cf06378d040889a01161f6a0467172ae1c52e10f417295fa9717:activity-2",
+      "sessionId": "a2c125feaa59cf06378d040889a01161f6a0467172ae1c52e10f417295fa9717",
+      "name": "Innocence",
+      "start": 4482,
+      "end": 4748,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
     }
   ]
 }

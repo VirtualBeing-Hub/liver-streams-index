@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_11_29_20_10_57",
+    "title": "悠哉周末",
+    "date": "2026-11-29",
+    "time": "20:10:57",
+    "startTime": "20:10",
+    "endTime": "01:09",
+    "duration": 17970,
+    "durationStr": "5.0 小时",
+    "srt": "/data/streams/liko/2026_11_29_20_10_57/录制-1713548468-20261129-201057-560-悠哉周末_merged.srt",
+    "xml": "/data/streams/liko/2026_11_29_20_10_57/录制-1713548468-20261129-201057-560-悠哉周末_merged.xml",
+    "cover": "/data/streams/liko/2026_11_29_20_10_57/录制-1713548468-20261129-201057-560-悠哉周末.cover.jpg",
+    "highlights": "/data/streams/liko/2026_11_29_20_10_57/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_11_29_20_10_57/录制-1713548468-20261129-201057-560-悠哉周末_merged_COMIC_FACTORY.png",
+      "/data/streams/liko/2026_11_29_20_10_57/录制-1713548468-20261129-201057-560-悠哉周末_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_11_29_11_08_53",
+    "title": "哪个方便面最好吃呢",
+    "date": "2026-11-29",
+    "time": "11:08:53",
+    "startTime": "11:08",
+    "endTime": "14:14",
+    "duration": 11189,
+    "durationStr": "3.1 小时",
+    "srt": "/data/streams/liko/2026_11_29_11_08_53/录制-1713548468-20261129-110853-603-哪个方便面最好吃呢.srt",
+    "xml": "/data/streams/liko/2026_11_29_11_08_53/录制-1713548468-20261129-110853-603-哪个方便面最好吃呢.xml",
+    "cover": "/data/streams/liko/2026_11_29_11_08_53/录制-1713548468-20261129-110853-603-哪个方便面最好吃呢.cover.jpg",
+    "highlights": "/data/streams/liko/2026_11_29_11_08_53/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_11_29_11_08_53/录制-1713548468-20261129-110853-603-哪个方便面最好吃呢_COMIC_FACTORY.png",
+      "/data/streams/liko/2026_11_29_11_08_53/录制-1713548468-20261129-110853-603-哪个方便面最好吃呢_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_28_20_44_28",
     "title": "魔法期聊聊唱唱",
     "date": "2026-11-28",
