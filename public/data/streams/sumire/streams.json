@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_11_30_21_00_17",
+    "title": "喝喝唱唱",
+    "date": "2026-11-30",
+    "time": "21:00:17",
+    "startTime": "21:00",
+    "endTime": "00:19",
+    "duration": 11990,
+    "durationStr": "3.3 小时",
+    "srt": "/data/streams/sumire/2026_11_30_21_00_17/录制-1727076670-20261130-210017-524-喝喝唱唱.srt",
+    "xml": "/data/streams/sumire/2026_11_30_21_00_17/录制-1727076670-20261130-210017-524-喝喝唱唱.xml",
+    "cover": "/data/streams/sumire/2026_11_30_21_00_17/录制-1727076670-20261130-210017-524-喝喝唱唱.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_11_30_21_00_17/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_11_30_21_00_17/录制-1727076670-20261130-210017-524-喝喝唱唱_COMIC_FACTORY.png",
+      "/data/streams/sumire/2026_11_30_21_00_17/录制-1727076670-20261130-210017-524-喝喝唱唱_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_11_30_13_08_55",
+    "title": "啥意思",
+    "date": "2026-11-30",
+    "time": "13:08:55",
+    "startTime": "13:08",
+    "endTime": "15:07",
+    "duration": 7146,
+    "durationStr": "2.0 小时",
+    "srt": "/data/streams/sumire/2026_11_30_13_08_55/录制-1727076670-20261130-130855-764-啥意思.srt",
+    "xml": "/data/streams/sumire/2026_11_30_13_08_55/录制-1727076670-20261130-130855-764-啥意思.xml",
+    "cover": "/data/streams/sumire/2026_11_30_13_08_55/录制-1727076670-20261130-130855-764-啥意思.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_11_30_13_08_55/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_11_30_13_08_55/录制-1727076670-20261130-130855-764-啥意思_COMIC_FACTORY.png",
+      "/data/streams/sumire/2026_11_30_13_08_55/录制-1727076670-20261130-130855-764-啥意思_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_28_22_02_46",
     "title": "随便聊聊",
     "date": "2026-11-28",

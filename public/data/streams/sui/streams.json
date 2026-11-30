@@ -1,5 +1,123 @@
 [
   {
+    "id": "2026_11_30_20_02_41",
+    "title": "陪你这个猪过周一！玩奥日2！",
+    "date": "2026-11-30",
+    "time": "20:02:41",
+    "startTime": "20:02",
+    "endTime": "01:44",
+    "duration": 20577,
+    "durationStr": "5.7 小时",
+    "srt": "/data/streams/sui/2026_11_30_20_02_41/录制-25788785-20261130-200241-675-陪你这个猪过周一！唱唱聊聊.live.srt",
+    "xml": "/data/streams/sui/2026_11_30_20_02_41/录制-25788785-20261130-200241-675-陪你这个猪过周一！唱唱聊聊.xml",
+    "cover": "/data/streams/sui/2026_11_30_20_02_41/录制-25788785-20261130-200241-675-陪你这个猪过周一！唱唱聊聊.cover.jpg",
+    "highlights": "/data/streams/sui/2026_11_30_20_02_41/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_11_30_20_02_41/录制-25788785-20261130-200241-675-陪你这个猪过周一！唱唱聊聊_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_11_30_20_02_41/录制-25788785-20261130-200241-675-陪你这个猪过周一！唱唱聊聊_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌，并长时间游玩《奥日与萤火意志》。",
+      "songs": [
+        {
+          "name": "月",
+          "start": 6986,
+          "end": 7161,
+          "clips": [
+            {
+              "bvid": "BV1CG1oz8E6L",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1CG1oz8E6L/?p=1"
+            }
+          ]
+        },
+        {
+          "name": "海海海",
+          "start": 7433,
+          "end": 7727,
+          "clips": [
+            {
+              "bvid": "BV1CG1oz8E6L",
+              "part": 2,
+              "url": "https://www.bilibili.com/video/BV1CG1oz8E6L/?p=2"
+            }
+          ]
+        },
+        {
+          "name": "永远都会在",
+          "start": 17401,
+          "end": 17450,
+          "clips": [
+            {
+              "bvid": "BV1CG1oz8E6L",
+              "part": 3,
+              "url": "https://www.bilibili.com/video/BV1CG1oz8E6L/?p=3"
+            }
+          ]
+        },
+        {
+          "name": "Where Is the Love?",
+          "start": 18821,
+          "end": 18954,
+          "clips": [
+            {
+              "bvid": "BV1CG1oz8E6L",
+              "part": 4,
+              "url": "https://www.bilibili.com/video/BV1CG1oz8E6L/?p=4"
+            }
+          ]
+        }
+      ],
+      "games": [
+        {
+          "name": "奥日与萤火意志",
+          "clips": [
+            {
+              "bvid": "BV14y1ozBE99",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV14y1ozBE99/?p=1",
+              "title": "奥日与萤火意志 第01集｜森林之眼、新区域并探索沙地、隐藏 2026-11-30"
+            }
+          ]
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "周三黄金矿工联动"
+        },
+        {
+          "name": "曼联近况"
+        },
+        {
+          "name": "星座与MBTI"
+        },
+        {
+          "name": "龙族与江南"
+        },
+        {
+          "name": "游戏带来的情绪体验"
+        },
+        {
+          "name": "奥日2的画面与玩法"
+        },
+        {
+          "name": "游戏时长与挂机"
+        },
+        {
+          "name": "抖音推荐算法"
+        },
+        {
+          "name": "直播排期"
+        },
+        {
+          "name": "冬季穿搭"
+        }
+      ],
+      "generatedAt": "2026-11-30T18:01:35.340Z"
+    }
+  },
+  {
     "id": "2026_11_28_20_23_56",
     "title": "陪你这个猪过周六！唱唱聊聊",
     "date": "2026-11-28",

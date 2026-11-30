@@ -35,14 +35,17 @@
     "date": "2026-11-29",
     "time": "21:33:14",
     "startTime": "21:33",
-    "endTime": "00:13",
-    "duration": 9622,
-    "durationStr": "2.7 小时",
-    "srt": null,
-    "xml": "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症.xml",
+    "endTime": "05:22",
+    "duration": 28179,
+    "durationStr": "7.8 小时",
+    "srt": "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症_merged.xml",
     "cover": "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/nana7mi/2026_11_29_21_33_14/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症_merged_COMIC_FACTORY.png",
+      "/data/streams/nana7mi/2026_11_29_21_33_14/录制-21452505-20261129-213314-303-我的午睡后玉米症_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_11_29_02_54_24",

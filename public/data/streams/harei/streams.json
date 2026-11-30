@@ -20,14 +20,17 @@
     "date": "2026-11-29",
     "time": "21:31:09",
     "startTime": "21:31",
-    "endTime": "00:13",
-    "duration": 9744,
-    "durationStr": "2.7 小时",
-    "srt": null,
-    "xml": "/data/streams/harei/2026_11_29_21_31_09/录制-1820703922-20261129-213109-692-来ob一下那个.xml",
+    "endTime": "04:26",
+    "duration": 24943,
+    "durationStr": "6.9 小时",
+    "srt": "/data/streams/harei/2026_11_29_21_31_09/录制-1820703922-20261129-213109-692-来ob一下那个_merged.srt",
+    "xml": "/data/streams/harei/2026_11_29_21_31_09/录制-1820703922-20261129-213109-692-来ob一下那个_merged.xml",
     "cover": "/data/streams/harei/2026_11_29_21_31_09/录制-1820703922-20261129-213109-692-来ob一下那个.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/harei/2026_11_29_21_31_09/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_11_29_21_31_09/录制-1820703922-20261129-213109-692-来ob一下那个_merged_COMIC_FACTORY.png",
+      "/data/streams/harei/2026_11_29_21_31_09/录制-1820703922-20261129-213109-692-来ob一下那个_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_11_29_10_04_37",
@@ -43,7 +46,8 @@
     "cover": "/data/streams/harei/2026_11_29_10_04_37/录制-1820703922-20261129-100437-315-小鼠第一次开大运^^【欧卡】.cover.jpg",
     "highlights": "/data/streams/harei/2026_11_29_10_04_37/highlights.md",
     "images": [
-      "/data/streams/harei/2026_11_29_10_04_37/录制-1820703922-20261129-100437-315-小鼠第一次开大运^^【欧卡】_COMIC_FACTORY.png"
+      "/data/streams/harei/2026_11_29_10_04_37/录制-1820703922-20261129-100437-315-小鼠第一次开大运^^【欧卡】_COMIC_FACTORY.png",
+      "/data/streams/harei/2026_11_29_10_04_37/录制-1820703922-20261129-100437-315-小鼠第一次开大运^^【欧卡】_SCREENSHOTS.jpg"
     ]
   },
   {
