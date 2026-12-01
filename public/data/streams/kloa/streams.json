@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_01_20_06_48",
+    "title": "歌杂~",
+    "date": "2026-12-01",
+    "time": "20:06:48",
+    "startTime": "20:06",
+    "endTime": "00:23",
+    "duration": 15432,
+    "durationStr": "4.3 小时",
+    "srt": "/data/streams/kloa/2026_12_01_20_06_48/录制-1986461465-20261201-200648-636-晚上好~_merged.srt",
+    "xml": "/data/streams/kloa/2026_12_01_20_06_48/录制-1986461465-20261201-200648-636-晚上好~_merged.xml",
+    "cover": "/data/streams/kloa/2026_12_01_20_06_48/录制-1986461465-20261201-200648-636-晚上好~.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_01_20_06_48/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_01_20_06_48/录制-1986461465-20261201-200648-636-晚上好~_merged_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_12_01_20_06_48/录制-1986461465-20261201-200648-636-晚上好~_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_01_09_02_15",
+    "title": "早安学歌~",
+    "date": "2026-12-01",
+    "time": "09:02:15",
+    "startTime": "09:02",
+    "endTime": "11:42",
+    "duration": 9645,
+    "durationStr": "2.7 小时",
+    "srt": "/data/streams/kloa/2026_12_01_09_02_15/录制-1986461465-20261201-090215-651-早安学歌~.srt",
+    "xml": "/data/streams/kloa/2026_12_01_09_02_15/录制-1986461465-20261201-090215-651-早安学歌~.xml",
+    "cover": "/data/streams/kloa/2026_12_01_09_02_15/录制-1986461465-20261201-090215-651-早安学歌~.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_01_09_02_15/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_01_09_02_15/录制-1986461465-20261201-090215-651-早安学歌~_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_12_01_09_02_15/录制-1986461465-20261201-090215-651-早安学歌~_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_30_21_35_14",
     "title": "躺被窝～",
     "date": "2026-11-30",

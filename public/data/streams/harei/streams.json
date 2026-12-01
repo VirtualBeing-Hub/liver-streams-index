@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026_12_01_19_58_36",
+    "title": "小鼠夜行中^^",
+    "date": "2026-12-01",
+    "time": "19:58:36",
+    "startTime": "19:58",
+    "endTime": "02:48",
+    "duration": 24601,
+    "durationStr": "6.8 小时",
+    "srt": "/data/streams/harei/2026_12_01_19_58_36/录制-1820703922-20261201-195836-089-今天我要做好学生^^_merged.srt",
+    "xml": "/data/streams/harei/2026_12_01_19_58_36/录制-1820703922-20261201-195836-089-今天我要做好学生^^_merged.xml",
+    "cover": "/data/streams/harei/2026_12_01_19_58_36/录制-1820703922-20261201-195836-089-今天我要做好学生^^.cover.jpg",
+    "highlights": "/data/streams/harei/2026_12_01_19_58_36/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_12_01_19_58_36/录制-1820703922-20261201-195836-089-今天我要做好学生^^_merged_COMIC_FACTORY.png",
+      "/data/streams/harei/2026_12_01_19_58_36/录制-1820703922-20261201-195836-089-今天我要做好学生^^_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_30_00_13_50",
     "title": "来ob一下那个",
     "date": "2026-11-29",

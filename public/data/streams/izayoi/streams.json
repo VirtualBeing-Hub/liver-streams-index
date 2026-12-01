@@ -65,14 +65,16 @@
     "date": "2026-11-30",
     "time": "20:10:35",
     "startTime": "20:10",
-    "endTime": "00:04",
-    "duration": 14073,
-    "durationStr": "3.9 小时",
-    "srt": null,
-    "xml": "/data/streams/izayoi/2026_11_30_20_10_35/录制-1741667419-20261130-201035-664-3w纪念 浣来百首连唱.xml",
+    "endTime": "05:13",
+    "duration": 32590,
+    "durationStr": "9.1 小时",
+    "srt": "/data/streams/izayoi/2026_11_30_20_10_35/录制-1741667419-20261130-201035-664-3w纪念 浣来百首连唱_merged.srt",
+    "xml": "/data/streams/izayoi/2026_11_30_20_10_35/录制-1741667419-20261130-201035-664-3w纪念 浣来百首连唱_merged.xml",
     "cover": "/data/streams/izayoi/2026_11_30_20_10_35/录制-1741667419-20261130-201035-664-3w纪念 浣来百首连唱.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/izayoi/2026_11_30_20_10_35/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_11_30_20_10_35/录制-1741667419-20261130-201035-664-3w纪念 浣来百首连唱_merged_COMIC_FACTORY.png"
+    ]
   },
   {
     "id": "2026_11_30_14_20_25",
@@ -86,7 +88,7 @@
     "srt": null,
     "xml": "/data/streams/izayoi/2026_11_30_14_20_25/录制-1741667419-20261130-142025-173-3w纪念 浣来百首连唱.xml",
     "cover": "/data/streams/izayoi/2026_11_30_14_20_25/录制-1741667419-20261130-142025-173-3w纪念 浣来百首连唱.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
@@ -101,7 +103,7 @@
     "srt": null,
     "xml": "/data/streams/izayoi/2026_11_30_13_58_51/录制-1741667419-20261130-135851-864-3w纪念 浣来百首连唱.xml",
     "cover": "/data/streams/izayoi/2026_11_30_13_58_51/录制-1741667419-20261130-135851-864-3w纪念 浣来百首连唱.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
