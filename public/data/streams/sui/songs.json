@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-01T20:00:53.870Z",
+  "generatedAt": "2026-12-02T20:01:10.279Z",
   "sessions": [
+    {
+      "id": "6fe0fc7e3c2abb141389db6b2fea2c40f2bd31e07b7925a26554872467d28524",
+      "recordedAt": "2026-12-02 20:05:05",
+      "title": "和栞弥绒玩黄金矿工！挖挖挖_merged",
+      "complete": true
+    },
     {
       "id": "c0a03caba34eca3597b274c4e26ed3a2059f838204082269d8eb506af655f5bc",
       "recordedAt": "2026-12-01 20:14:02",
@@ -869,6 +875,17 @@
         "part": 4,
         "url": "https://www.bilibili.com/video/BV1CG1oz8E6L/?p=4"
       }
+    },
+    {
+      "id": "6fe0fc7e3c2abb141389db6b2fea2c40f2bd31e07b7925a26554872467d28524:activity-3",
+      "sessionId": "6fe0fc7e3c2abb141389db6b2fea2c40f2bd31e07b7925a26554872467d28524",
+      "name": "仰望",
+      "start": 14564,
+      "end": 14761,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",

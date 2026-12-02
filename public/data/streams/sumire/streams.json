@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026_12_02_21_00_32",
+    "title": "晚上好嘛",
+    "date": "2026-12-02",
+    "time": "21:00:32",
+    "startTime": "21:00",
+    "endTime": "00:43",
+    "duration": 13435,
+    "durationStr": "3.7 小时",
+    "srt": "/data/streams/sumire/2026_12_02_21_00_32/录制-1727076670-20261202-210032-822-晚上好嘛_merged.srt",
+    "xml": "/data/streams/sumire/2026_12_02_21_00_32/录制-1727076670-20261202-210032-822-晚上好嘛_merged.xml",
+    "cover": "/data/streams/sumire/2026_12_02_21_00_32/录制-1727076670-20261202-210032-822-晚上好嘛.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_02_21_00_32/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_02_21_00_32/录制-1727076670-20261202-210032-822-晚上好嘛_merged_COMIC_FACTORY.png",
+      "/data/streams/sumire/2026_12_02_21_00_32/录制-1727076670-20261202-210032-822-晚上好嘛_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_01_13_00_29",
     "title": "午休",
     "date": "2026-12-01",

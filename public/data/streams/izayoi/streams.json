@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_02_20_02_25",
+    "title": "工工工",
+    "date": "2026-12-02",
+    "time": "20:02:25",
+    "startTime": "20:02",
+    "endTime": "21:06",
+    "duration": 3873,
+    "durationStr": "1.1 小时",
+    "srt": "/data/streams/izayoi/2026_12_02_20_02_25/录制-1741667419-20261202-200225-438-工工工_merged.srt",
+    "xml": "/data/streams/izayoi/2026_12_02_20_02_25/录制-1741667419-20261202-200225-438-工工工_merged.xml",
+    "cover": "/data/streams/izayoi/2026_12_02_20_02_25/录制-1741667419-20261202-200225-438-工工工.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_02_20_02_25/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_02_20_02_25/录制-1741667419-20261202-200225-438-工工工_merged_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_12_02_20_02_25/录制-1741667419-20261202-200225-438-工工工_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_02_09_00_34",
+    "title": "早茶第129天",
+    "date": "2026-12-02",
+    "time": "09:00:34",
+    "startTime": "09:00",
+    "endTime": "12:00",
+    "duration": 10835,
+    "durationStr": "3.0 小时",
+    "srt": "/data/streams/izayoi/2026_12_02_09_00_34/录制-1741667419-20261202-090034-093-早茶第129天.srt",
+    "xml": "/data/streams/izayoi/2026_12_02_09_00_34/录制-1741667419-20261202-090034-093-早茶第129天.xml",
+    "cover": "/data/streams/izayoi/2026_12_02_09_00_34/录制-1741667419-20261202-090034-093-早茶第129天.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_02_09_00_34/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_02_09_00_34/录制-1741667419-20261202-090034-093-早茶第129天_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_12_02_09_00_34/录制-1741667419-20261202-090034-093-早茶第129天_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_01_03_43_15",
     "title": "3w纪念 浣来百首连唱",
     "date": "2026-11-30",

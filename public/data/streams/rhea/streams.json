@@ -1,7 +1,25 @@
 [
   {
+    "id": "2026_12_02_23_47_32",
+    "title": "久等啦",
+    "date": "2026-12-02",
+    "time": "23:47:32",
+    "startTime": "23:47",
+    "endTime": "01:28",
+    "duration": 6102,
+    "durationStr": "1.7 小时",
+    "srt": "/data/streams/rhea/2026_12_02_23_47_32/录制-23260993-20261202-234732-120-久等啦_merged.srt",
+    "xml": "/data/streams/rhea/2026_12_02_23_47_32/录制-23260993-20261202-234732-120-久等啦_merged.xml",
+    "cover": "/data/streams/rhea/2026_12_02_23_47_32/录制-23260993-20261202-234732-120-久等啦.cover.jpg",
+    "highlights": "/data/streams/rhea/2026_12_02_23_47_32/highlights.md",
+    "images": [
+      "/data/streams/rhea/2026_12_02_23_47_32/录制-23260993-20261202-234732-120-久等啦_merged_COMIC_FACTORY.png",
+      "/data/streams/rhea/2026_12_02_23_47_32/录制-23260993-20261202-234732-120-久等啦_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_01_21_03_14",
-    "title": "轴伊的《少女终末旅行》",
+    "title": "久等啦",
     "date": "2026-12-01",
     "time": "21:03:14",
     "startTime": "21:03",

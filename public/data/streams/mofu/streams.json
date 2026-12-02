@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_02_20_07_02",
+    "title": "挖挖你的",
+    "date": "2026-12-02",
+    "time": "20:07:02",
+    "startTime": "20:07",
+    "endTime": "00:51",
+    "duration": 17041,
+    "durationStr": "4.7 小时",
+    "srt": "/data/streams/mofu/2026_12_02_20_07_02/录制-1791260716-20261202-200702-935-挖挖你的_merged.srt",
+    "xml": "/data/streams/mofu/2026_12_02_20_07_02/录制-1791260716-20261202-200702-935-挖挖你的_merged.xml",
+    "cover": "/data/streams/mofu/2026_12_02_20_07_02/录制-1791260716-20261202-200702-935-挖挖你的.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_02_20_07_02/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_02_20_07_02/录制-1791260716-20261202-200702-935-挖挖你的_merged_COMIC_FACTORY.png",
+      "/data/streams/mofu/2026_12_02_20_07_02/录制-1791260716-20261202-200702-935-挖挖你的_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_02_12_02_23",
+    "title": "uu远程怎么收费了；；",
+    "date": "2026-12-02",
+    "time": "12:02:23",
+    "startTime": "12:02",
+    "endTime": "15:02",
+    "duration": 10828,
+    "durationStr": "3.0 小时",
+    "srt": "/data/streams/mofu/2026_12_02_12_02_23/录制-1791260716-20261202-120223-066-uu远程怎么收费了；；.srt",
+    "xml": "/data/streams/mofu/2026_12_02_12_02_23/录制-1791260716-20261202-120223-066-uu远程怎么收费了；；.xml",
+    "cover": "/data/streams/mofu/2026_12_02_12_02_23/录制-1791260716-20261202-120223-066-uu远程怎么收费了；；.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_02_12_02_23/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_02_12_02_23/录制-1791260716-20261202-120223-066-uu远程怎么收费了；；_COMIC_FACTORY.png",
+      "/data/streams/mofu/2026_12_02_12_02_23/录制-1791260716-20261202-120223-066-uu远程怎么收费了；；_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_11_30_21_06_40",
     "title": "晚上好！",
     "date": "2026-11-30",

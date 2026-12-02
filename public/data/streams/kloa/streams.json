@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_02_20_02_12",
+    "title": "唱歌！",
+    "date": "2026-12-02",
+    "time": "20:02:12",
+    "startTime": "20:02",
+    "endTime": "23:26",
+    "duration": 12284,
+    "durationStr": "3.4 小时",
+    "srt": "/data/streams/kloa/2026_12_02_20_02_12/录制-1986461465-20261202-200212-237-唱歌！.srt",
+    "xml": "/data/streams/kloa/2026_12_02_20_02_12/录制-1986461465-20261202-200212-237-唱歌！.xml",
+    "cover": "/data/streams/kloa/2026_12_02_20_02_12/录制-1986461465-20261202-200212-237-唱歌！.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_02_20_02_12/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_02_20_02_12/录制-1986461465-20261202-200212-237-唱歌！_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_12_02_20_02_12/录制-1986461465-20261202-200212-237-唱歌！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_02_10_02_23",
+    "title": "早安~边饥荒边聊",
+    "date": "2026-12-02",
+    "time": "10:02:23",
+    "startTime": "10:02",
+    "endTime": "12:49",
+    "duration": 10039,
+    "durationStr": "2.8 小时",
+    "srt": "/data/streams/kloa/2026_12_02_10_02_23/录制-1986461465-20261202-100223-906-早安~边饥荒边聊_merged.srt",
+    "xml": "/data/streams/kloa/2026_12_02_10_02_23/录制-1986461465-20261202-100223-906-早安~边饥荒边聊_merged.xml",
+    "cover": "/data/streams/kloa/2026_12_02_10_02_23/录制-1986461465-20261202-100223-906-早安~边饥荒边聊.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_02_10_02_23/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_02_10_02_23/录制-1986461465-20261202-100223-906-早安~边饥荒边聊_merged_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_12_02_10_02_23/录制-1986461465-20261202-100223-906-早安~边饥荒边聊_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_01_20_06_48",
     "title": "歌杂~",
     "date": "2026-12-01",
