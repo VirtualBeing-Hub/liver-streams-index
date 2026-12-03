@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_03_21_02_33",
+    "title": "ratgame!!!!!!",
+    "date": "2026-12-03",
+    "time": "21:02:33",
+    "startTime": "21:02",
+    "endTime": "02:13",
+    "duration": 18660,
+    "durationStr": "5.2 小时",
+    "srt": "/data/streams/mofu/2026_12_03_21_02_33/录制-1791260716-20261203-210233-991-ratgame!!!!!!.srt",
+    "xml": "/data/streams/mofu/2026_12_03_21_02_33/录制-1791260716-20261203-210233-991-ratgame!!!!!!.xml",
+    "cover": "/data/streams/mofu/2026_12_03_21_02_33/录制-1791260716-20261203-210233-991-ratgame!!!!!!.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_03_21_02_33/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_03_21_02_33/录制-1791260716-20261203-210233-991-ratgame!!!!!!_COMIC_FACTORY.png",
+      "/data/streams/mofu/2026_12_03_21_02_33/录制-1791260716-20261203-210233-991-ratgame!!!!!!_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_03_11_59_23",
+    "title": "【3d麦】今天是小狗煮哟！",
+    "date": "2026-12-03",
+    "time": "11:59:23",
+    "startTime": "11:59",
+    "endTime": "14:00",
+    "duration": 7304,
+    "durationStr": "2.0 小时",
+    "srt": "/data/streams/mofu/2026_12_03_11_59_23/录制-1791260716-20261203-115923-139-【3d麦】今天是小狗煮哟！.srt",
+    "xml": "/data/streams/mofu/2026_12_03_11_59_23/录制-1791260716-20261203-115923-139-【3d麦】今天是小狗煮哟！.xml",
+    "cover": "/data/streams/mofu/2026_12_03_11_59_23/录制-1791260716-20261203-115923-139-【3d麦】今天是小狗煮哟！.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_03_11_59_23/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_03_11_59_23/录制-1791260716-20261203-115923-139-【3d麦】今天是小狗煮哟！_COMIC_FACTORY.png",
+      "/data/streams/mofu/2026_12_03_11_59_23/录制-1791260716-20261203-115923-139-【3d麦】今天是小狗煮哟！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_02_20_07_02",
     "title": "挖挖你的",
     "date": "2026-12-02",

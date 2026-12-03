@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_03_21_02_57",
+    "title": "抓鼠小游戏！",
+    "date": "2026-12-03",
+    "time": "21:02:57",
+    "startTime": "21:02",
+    "endTime": "23:44",
+    "duration": 9763,
+    "durationStr": "2.7 小时",
+    "srt": "/data/streams/sumire/2026_12_03_21_02_57/录制-1727076670-20261203-210257-179-抓鼠小游戏！.srt",
+    "xml": "/data/streams/sumire/2026_12_03_21_02_57/录制-1727076670-20261203-210257-179-抓鼠小游戏！.xml",
+    "cover": "/data/streams/sumire/2026_12_03_21_02_57/录制-1727076670-20261203-210257-179-抓鼠小游戏！.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_03_21_02_57/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_03_21_02_57/录制-1727076670-20261203-210257-179-抓鼠小游戏！_COMIC_FACTORY.png",
+      "/data/streams/sumire/2026_12_03_21_02_57/录制-1727076670-20261203-210257-179-抓鼠小游戏！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_03_13_33_22",
+    "title": "小点声儿",
+    "date": "2026-12-03",
+    "time": "13:33:22",
+    "startTime": "13:33",
+    "endTime": "15:35",
+    "duration": 7371,
+    "durationStr": "2.0 小时",
+    "srt": "/data/streams/sumire/2026_12_03_13_33_22/录制-1727076670-20261203-133322-536-小点声儿.srt",
+    "xml": "/data/streams/sumire/2026_12_03_13_33_22/录制-1727076670-20261203-133322-536-小点声儿.xml",
+    "cover": "/data/streams/sumire/2026_12_03_13_33_22/录制-1727076670-20261203-133322-536-小点声儿.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_03_13_33_22/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_03_13_33_22/录制-1727076670-20261203-133322-536-小点声儿_COMIC_FACTORY.png",
+      "/data/streams/sumire/2026_12_03_13_33_22/录制-1727076670-20261203-133322-536-小点声儿_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_02_21_00_32",
     "title": "晚上好嘛",
     "date": "2026-12-02",

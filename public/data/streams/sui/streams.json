@@ -1,5 +1,60 @@
 [
   {
+    "id": "2026_12_03_20_59_54",
+    "title": "和好多后辈一起玩rat game！",
+    "date": "2026-12-03",
+    "time": "20:59:54",
+    "startTime": "20:59",
+    "endTime": "01:26",
+    "duration": 16028,
+    "durationStr": "4.5 小时",
+    "srt": "/data/streams/sui/2026_12_03_20_59_54/录制-25788785-20261203-205954-639-和好多后辈一起玩rat game！.live.srt",
+    "xml": "/data/streams/sui/2026_12_03_20_59_54/录制-25788785-20261203-205954-639-和好多后辈一起玩rat game！.xml",
+    "cover": null,
+    "highlights": "/data/streams/sui/2026_12_03_20_59_54/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_03_20_59_54/录制-25788785-20261203-205954-639-和好多后辈一起玩rat game！_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_03_20_59_54/录制-25788785-20261203-205954-639-和好多后辈一起玩rat game！_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "聊天、玩《Rat Game》，随后调整虚拟形象并继续聊天",
+      "songs": [],
+      "games": [
+        {
+          "name": "Rat Game"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "Rat Game玩法与数独"
+        },
+        {
+          "name": "虚拟形象背景与服饰"
+        },
+        {
+          "name": "周末双播安排"
+        },
+        {
+          "name": "冬季穿搭与天气"
+        },
+        {
+          "name": "财务自由与储蓄"
+        },
+        {
+          "name": "牛轧糖口味与喜糖"
+        },
+        {
+          "name": "直播内容与观众反馈"
+        },
+        {
+          "name": "网络锐评与争议"
+        }
+      ],
+      "generatedAt": "2026-12-03T18:08:55.896Z"
+    }
+  },
+  {
     "id": "2026_12_02_20_05_05",
     "title": "和栞弥绒玩黄金矿工！挖挖挖",
     "date": "2026-12-02",

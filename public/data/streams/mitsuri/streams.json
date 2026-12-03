@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_03_22_43_03",
+    "title": "观影观影！",
+    "date": "2026-12-03",
+    "time": "22:43:03",
+    "startTime": "22:43",
+    "endTime": "01:21",
+    "duration": 9522,
+    "durationStr": "2.6 小时",
+    "srt": "/data/streams/mitsuri/2026_12_03_22_43_03/录制-1967216004-20261203-224303-435-观影观影！.srt",
+    "xml": "/data/streams/mitsuri/2026_12_03_22_43_03/录制-1967216004-20261203-224303-435-观影观影！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_03_22_43_03/录制-1967216004-20261203-224303-435-观影观影！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_03_22_43_03/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_03_22_43_03/录制-1967216004-20261203-224303-435-观影观影！_COMIC_FACTORY.png",
+      "/data/streams/mitsuri/2026_12_03_22_43_03/录制-1967216004-20261203-224303-435-观影观影！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_03_18_16_47",
+    "title": "接你下班！",
+    "date": "2026-12-03",
+    "time": "18:16:47",
+    "startTime": "18:16",
+    "endTime": "21:12",
+    "duration": 10578,
+    "durationStr": "2.9 小时",
+    "srt": "/data/streams/mitsuri/2026_12_03_18_16_47/录制-1967216004-20261203-181647-802-接你下班！.srt",
+    "xml": "/data/streams/mitsuri/2026_12_03_18_16_47/录制-1967216004-20261203-181647-802-接你下班！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_03_18_16_47/录制-1967216004-20261203-181647-802-接你下班！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_03_18_16_47/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_03_18_16_47/录制-1967216004-20261203-181647-802-接你下班！_COMIC_FACTORY.png",
+      "/data/streams/mitsuri/2026_12_03_18_16_47/录制-1967216004-20261203-181647-802-接你下班！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_02_19_23_08",
     "title": "深夜嘟嘟！",
     "date": "2026-12-02",

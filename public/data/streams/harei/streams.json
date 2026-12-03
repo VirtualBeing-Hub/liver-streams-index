@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_03_21_00_39",
+    "title": "小鼠夜行电台^^",
+    "date": "2026-12-03",
+    "time": "21:00:39",
+    "startTime": "21:00",
+    "endTime": "00:11",
+    "duration": 11516,
+    "durationStr": "3.2 小时",
+    "srt": "/data/streams/harei/2026_12_03_21_00_39/录制-1820703922-20261203-210039-916-今天来当老鼠^^_merged.srt",
+    "xml": "/data/streams/harei/2026_12_03_21_00_39/录制-1820703922-20261203-210039-916-今天来当老鼠^^_merged.xml",
+    "cover": "/data/streams/harei/2026_12_03_21_00_39/录制-1820703922-20261203-210039-916-今天来当老鼠^^.cover.jpg",
+    "highlights": "/data/streams/harei/2026_12_03_21_00_39/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_12_03_21_00_39/录制-1820703922-20261203-210039-916-今天来当老鼠^^_merged_COMIC_FACTORY.png",
+      "/data/streams/harei/2026_12_03_21_00_39/录制-1820703922-20261203-210039-916-今天来当老鼠^^_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_03_09_58_52",
+    "title": "小鼠日行中^^",
+    "date": "2026-12-03",
+    "time": "09:58:52",
+    "startTime": "09:58",
+    "endTime": "12:45",
+    "duration": 10079,
+    "durationStr": "2.8 小时",
+    "srt": "/data/streams/harei/2026_12_03_09_58_52/录制-1820703922-20261203-095852-799-小鼠日行中^^.srt",
+    "xml": "/data/streams/harei/2026_12_03_09_58_52/录制-1820703922-20261203-095852-799-小鼠日行中^^.xml",
+    "cover": "/data/streams/harei/2026_12_03_09_58_52/录制-1820703922-20261203-095852-799-小鼠日行中^^.cover.jpg",
+    "highlights": "/data/streams/harei/2026_12_03_09_58_52/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_12_03_09_58_52/录制-1820703922-20261203-095852-799-小鼠日行中^^_COMIC_FACTORY.png",
+      "/data/streams/harei/2026_12_03_09_58_52/录制-1820703922-20261203-095852-799-小鼠日行中^^_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_02_22_09_21",
     "title": "小鼠夜行中^^来唱歌",
     "date": "2026-12-02",

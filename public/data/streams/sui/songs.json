@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-02T20:01:10.279Z",
+  "generatedAt": "2026-12-03T20:00:44.734Z",
   "sessions": [
+    {
+      "id": "4d80a3e6d6bd792a0a8ddca7118cb5fd86ba25321f1d15c225e22a3fc14a0e55",
+      "recordedAt": "2026-12-03 20:59:54",
+      "title": "和好多后辈一起玩rat game！",
+      "complete": true
+    },
     {
       "id": "6fe0fc7e3c2abb141389db6b2fea2c40f2bd31e07b7925a26554872467d28524",
       "recordedAt": "2026-12-02 20:05:05",
