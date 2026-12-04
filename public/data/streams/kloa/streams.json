@@ -5,14 +5,17 @@
     "date": "2026-12-04",
     "time": "19:08:19",
     "startTime": "19:08",
-    "endTime": "19:36",
-    "duration": 1709,
-    "durationStr": "0.5 小时",
-    "srt": null,
-    "xml": "/data/streams/kloa/2026_12_04_19_08_19/录制-1986461465-20261204-190819-612-浣熊模拟器！狠狠教训人类.xml",
+    "endTime": "22:33",
+    "duration": 12334,
+    "durationStr": "3.4 小时",
+    "srt": "/data/streams/kloa/2026_12_04_19_08_19/录制-1986461465-20261204-190819-612-浣熊模拟器！狠狠教训人类_merged.srt",
+    "xml": "/data/streams/kloa/2026_12_04_19_08_19/录制-1986461465-20261204-190819-612-浣熊模拟器！狠狠教训人类_merged.xml",
     "cover": "/data/streams/kloa/2026_12_04_19_08_19/录制-1986461465-20261204-190819-612-浣熊模拟器！狠狠教训人类.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/kloa/2026_12_04_19_08_19/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_04_19_08_19/录制-1986461465-20261204-190819-612-浣熊模拟器！狠狠教训人类_merged_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_12_04_19_08_19/录制-1986461465-20261204-190819-612-浣熊模拟器！狠狠教训人类_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_04_09_02_26",
@@ -28,7 +31,8 @@
     "cover": "/data/streams/kloa/2026_12_04_09_02_26/录制-1986461465-20261204-090226-819-早安~.cover.jpg",
     "highlights": "/data/streams/kloa/2026_12_04_09_02_26/highlights.md",
     "images": [
-      "/data/streams/kloa/2026_12_04_09_02_26/录制-1986461465-20261204-090226-819-早安~_merged_COMIC_FACTORY.png"
+      "/data/streams/kloa/2026_12_04_09_02_26/录制-1986461465-20261204-090226-819-早安~_merged_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_12_04_09_02_26/录制-1986461465-20261204-090226-819-早安~_merged_SCREENSHOTS.jpg"
     ]
   },
   {

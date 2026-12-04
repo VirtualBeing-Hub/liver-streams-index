@@ -1,7 +1,25 @@
 [
   {
-    "id": "2026_12_03_22_43_03",
+    "id": "2026_12_04_19_41_59",
     "title": "煨熏歌台！",
+    "date": "2026-12-04",
+    "time": "19:41:59",
+    "startTime": "19:41",
+    "endTime": "03:16",
+    "duration": 27353,
+    "durationStr": "7.6 小时",
+    "srt": "/data/streams/mitsuri/2026_12_04_19_41_59/录制-1967216004-20261204-194159-480-煨熏歌台！_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_04_19_41_59/录制-1967216004-20261204-194159-480-煨熏歌台！_merged.xml",
+    "cover": "/data/streams/mitsuri/2026_12_04_19_41_59/录制-1967216004-20261204-194159-480-煨熏歌台！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_04_19_41_59/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_04_19_41_59/录制-1967216004-20261204-194159-480-煨熏歌台！_merged_COMIC_FACTORY.png",
+      "/data/streams/mitsuri/2026_12_04_19_41_59/录制-1967216004-20261204-194159-480-煨熏歌台！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_03_22_43_03",
+    "title": "观影观影！",
     "date": "2026-12-03",
     "time": "22:43:03",
     "startTime": "22:43",

@@ -5,14 +5,17 @@
     "date": "2026-12-04",
     "time": "19:10:49",
     "startTime": "19:10",
-    "endTime": "19:36",
-    "duration": 1609,
-    "durationStr": "0.4 小时",
-    "srt": null,
-    "xml": "/data/streams/izayoi/2026_12_04_19_10_49/录制-1741667419-20261204-191049-685-捣蛋浣熊来袭！.xml",
+    "endTime": "00:37",
+    "duration": 19677,
+    "durationStr": "5.5 小时",
+    "srt": "/data/streams/izayoi/2026_12_04_19_10_49/录制-1741667419-20261204-191049-685-捣蛋浣熊来袭！_merged.srt",
+    "xml": "/data/streams/izayoi/2026_12_04_19_10_49/录制-1741667419-20261204-191049-685-捣蛋浣熊来袭！_merged.xml",
     "cover": "/data/streams/izayoi/2026_12_04_19_10_49/录制-1741667419-20261204-191049-685-捣蛋浣熊来袭！.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/izayoi/2026_12_04_19_10_49/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_04_19_10_49/录制-1741667419-20261204-191049-685-捣蛋浣熊来袭！_merged_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_12_04_19_10_49/录制-1741667419-20261204-191049-685-捣蛋浣熊来袭！_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_04_14_00_37",

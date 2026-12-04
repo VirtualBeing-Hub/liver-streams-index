@@ -1,5 +1,23 @@
 [
   {
+    "id": "2026_12_04_22_03_30",
+    "title": "我喜欢未知？",
+    "date": "2026-12-04",
+    "time": "22:03:30",
+    "startTime": "22:03",
+    "endTime": "03:14",
+    "duration": 18671,
+    "durationStr": "5.2 小时",
+    "srt": "/data/streams/rhea/2026_12_04_22_03_30/录制-23260993-20261204-220330-268-我喜欢未知_merged.srt",
+    "xml": "/data/streams/rhea/2026_12_04_22_03_30/录制-23260993-20261204-220330-268-我喜欢未知_merged.xml",
+    "cover": "/data/streams/rhea/2026_12_04_22_03_30/录制-23260993-20261204-220330-268-我喜欢未知.cover.jpg",
+    "highlights": "/data/streams/rhea/2026_12_04_22_03_30/highlights.md",
+    "images": [
+      "/data/streams/rhea/2026_12_04_22_03_30/录制-23260993-20261204-220330-268-我喜欢未知_merged_COMIC_FACTORY.png",
+      "/data/streams/rhea/2026_12_04_22_03_30/录制-23260993-20261204-220330-268-我喜欢未知_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_03_21_30_30",
     "title": "完结《少女终末旅行》",
     "date": "2026-12-03",
