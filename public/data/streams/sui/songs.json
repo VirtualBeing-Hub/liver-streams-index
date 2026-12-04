@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-03T20:00:44.734Z",
+  "generatedAt": "2026-12-04T11:41:44.070Z",
   "sessions": [
+    {
+      "id": "60a8903a3b7401776bba3772373fa57afc80fe43e5445d807075c655f7bb10ed",
+      "recordedAt": "2026-12-04 14:21:51",
+      "title": "陪你这个猪摸鱼周五！",
+      "complete": true
+    },
     {
       "id": "4d80a3e6d6bd792a0a8ddca7118cb5fd86ba25321f1d15c225e22a3fc14a0e55",
       "recordedAt": "2026-12-03 20:59:54",
@@ -322,21 +328,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "f6ae1ac1dc48c0590f5ba28c3d82b950990e6fc06015f898ab16fbacef660ce6:activity-2",
-      "sessionId": "f6ae1ac1dc48c0590f5ba28c3d82b950990e6fc06015f898ab16fbacef660ce6",
-      "name": "画心",
-      "start": 7672,
-      "end": 8114,
-      "performance": "full",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1SWxp6LERM",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1SWxp6LERM/?p=1"
-      }
-    },
     {
       "id": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c:activity-2",
       "sessionId": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c",
@@ -894,6 +885,17 @@
       "clip": null
     },
     {
+      "id": "60a8903a3b7401776bba3772373fa57afc80fe43e5445d807075c655f7bb10ed:activity-1",
+      "sessionId": "60a8903a3b7401776bba3772373fa57afc80fe43e5445d807075c655f7bb10ed",
+      "name": "香格里拉",
+      "start": 6107.87,
+      "end": 6446.6,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",
       "sessionId": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22",
       "name": "泡泡",
@@ -1270,6 +1272,21 @@
       "confirmed": true,
       "boundariesConfirmed": true,
       "clip": null
+    },
+    {
+      "id": "f6ae1ac1dc48c0590f5ba28c3d82b950990e6fc06015f898ab16fbacef660ce6:activity-2",
+      "sessionId": "f6ae1ac1dc48c0590f5ba28c3d82b950990e6fc06015f898ab16fbacef660ce6",
+      "name": "画心",
+      "start": 7672,
+      "end": 8114,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1SWxp6LERM",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1SWxp6LERM/?p=1"
+      }
     }
   ]
 }
