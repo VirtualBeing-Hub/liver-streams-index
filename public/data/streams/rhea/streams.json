@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_05_22_13_02",
+    "title": "《R＆B音乐宝箱》个人歌单分享",
+    "date": "2026-12-05",
+    "time": "22:13:02",
+    "startTime": "22:13",
+    "endTime": "03:32",
+    "duration": 19149,
+    "durationStr": "5.3 小时",
+    "srt": "/data/streams/rhea/2026_12_05_22_13_02/录制-23260993-20261205-221302-375-《R＆B音乐宝箱》个人歌单分享_merged.srt",
+    "xml": "/data/streams/rhea/2026_12_05_22_13_02/录制-23260993-20261205-221302-375-《R＆B音乐宝箱》个人歌单分享_merged.xml",
+    "cover": "/data/streams/rhea/2026_12_05_22_13_02/录制-23260993-20261205-221302-375-《R＆B音乐宝箱》个人歌单分享.cover.jpg",
+    "highlights": "/data/streams/rhea/2026_12_05_22_13_02/highlights.md",
+    "images": [
+      "/data/streams/rhea/2026_12_05_22_13_02/录制-23260993-20261205-221302-375-《R＆B音乐宝箱》个人歌单分享_merged_COMIC_FACTORY.png",
+      "/data/streams/rhea/2026_12_05_22_13_02/录制-23260993-20261205-221302-375-《R＆B音乐宝箱》个人歌单分享_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_05_15_12_23",
+    "title": "【午间】《To the moon》第二回",
+    "date": "2026-12-05",
+    "time": "15:12:23",
+    "startTime": "15:12",
+    "endTime": "18:52",
+    "duration": 13242,
+    "durationStr": "3.7 小时",
+    "srt": "/data/streams/rhea/2026_12_05_15_12_23/录制-23260993-20261205-151223-141-【午间】《To the moon》第二回.srt",
+    "xml": "/data/streams/rhea/2026_12_05_15_12_23/录制-23260993-20261205-151223-141-【午间】《To the moon》第二回.xml",
+    "cover": "/data/streams/rhea/2026_12_05_15_12_23/录制-23260993-20261205-151223-141-【午间】《To the moon》第二回.cover.jpg",
+    "highlights": "/data/streams/rhea/2026_12_05_15_12_23/highlights.md",
+    "images": [
+      "/data/streams/rhea/2026_12_05_15_12_23/录制-23260993-20261205-151223-141-【午间】《To the moon》第二回_COMIC_FACTORY.png",
+      "/data/streams/rhea/2026_12_05_15_12_23/录制-23260993-20261205-151223-141-【午间】《To the moon》第二回_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_04_22_03_30",
     "title": "我喜欢未知？",
     "date": "2026-12-04",

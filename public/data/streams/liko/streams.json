@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_05_21_06_50",
+    "title": "干脆面小分队",
+    "date": "2026-12-05",
+    "time": "21:06:50",
+    "startTime": "21:06",
+    "endTime": "02:26",
+    "duration": 19208,
+    "durationStr": "5.3 小时",
+    "srt": "/data/streams/liko/2026_12_05_21_06_50/录制-1713548468-20261205-210650-522-干脆面小分队_merged.srt",
+    "xml": "/data/streams/liko/2026_12_05_21_06_50/录制-1713548468-20261205-210650-522-干脆面小分队_merged.xml",
+    "cover": "/data/streams/liko/2026_12_05_21_06_50/录制-1713548468-20261205-210650-522-干脆面小分队.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_05_21_06_50/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_05_21_06_50/录制-1713548468-20261205-210650-522-干脆面小分队_merged_COMIC_FACTORY.png",
+      "/data/streams/liko/2026_12_05_21_06_50/录制-1713548468-20261205-210650-522-干脆面小分队_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_05_11_06_34",
+    "title": "唠唠贴贴",
+    "date": "2026-12-05",
+    "time": "11:06:34",
+    "startTime": "11:06",
+    "endTime": "15:59",
+    "duration": 17628,
+    "durationStr": "4.9 小时",
+    "srt": "/data/streams/liko/2026_12_05_11_06_34/录制-1713548468-20261205-110634-447-唠唠贴贴.srt",
+    "xml": "/data/streams/liko/2026_12_05_11_06_34/录制-1713548468-20261205-110634-447-唠唠贴贴.xml",
+    "cover": "/data/streams/liko/2026_12_05_11_06_34/录制-1713548468-20261205-110634-447-唠唠贴贴.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_05_11_06_34/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_05_11_06_34/录制-1713548468-20261205-110634-447-唠唠贴贴_COMIC_FACTORY.png",
+      "/data/streams/liko/2026_12_05_11_06_34/录制-1713548468-20261205-110634-447-唠唠贴贴_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_04_19_57_28",
     "title": "唠唠贴贴",
     "date": "2026-12-04",

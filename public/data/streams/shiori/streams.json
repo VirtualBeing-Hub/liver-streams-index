@@ -1,5 +1,100 @@
 [
   {
+    "id": "2026_12_05_22_03_55",
+    "title": "来看点恐怖片！！",
+    "date": "2026-12-05",
+    "time": "22:03:55",
+    "startTime": "22:03",
+    "endTime": "00:30",
+    "duration": 8850,
+    "durationStr": "2.5 小时",
+    "srt": "/data/streams/shiori/2026_12_05_22_03_55/录制-26966466-20261205-220355-853-来看点恐怖片！！_merged.srt",
+    "xml": "/data/streams/shiori/2026_12_05_22_03_55/录制-26966466-20261205-220355-853-来看点恐怖片！！_merged.xml",
+    "cover": "/data/streams/shiori/2026_12_05_22_03_55/录制-26966466-20261205-220355-853-来看点恐怖片！！.cover.jpg",
+    "highlights": "/data/streams/shiori/2026_12_05_22_03_55/highlights.md",
+    "images": [
+      "/data/streams/shiori/2026_12_05_22_03_55/录制-26966466-20261205-220355-853-来看点恐怖片！！_merged_COMIC_FACTORY.png",
+      "/data/streams/shiori/2026_12_05_22_03_55/录制-26966466-20261205-220355-853-来看点恐怖片！！_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "聊天、观看恐怖片《诡怪疑云》和《世界奇妙物语》、唱歌",
+      "songs": [],
+      "games": [],
+      "watch": [
+        {
+          "name": "诡怪疑云"
+        }
+      ],
+      "other": [
+        {
+          "name": "恐怖片选片与观感"
+        },
+        {
+          "name": "《世界奇妙物语》母亲拍卖故事"
+        },
+        {
+          "name": "下次观影安排"
+        }
+      ],
+      "generatedAt": "2026-12-05T17:18:32.080Z"
+    }
+  },
+  {
+    "id": "2026_12_05_10_06_53",
+    "title": "早安獭獭栞！",
+    "date": "2026-12-05",
+    "time": "10:06:53",
+    "startTime": "10:06",
+    "endTime": "12:14",
+    "duration": 7705,
+    "durationStr": "2.1 小时",
+    "srt": "/data/streams/shiori/2026_12_05_10_06_53/录制-26966466-20261205-100653-367-早安獭獭栞！.srt",
+    "xml": "/data/streams/shiori/2026_12_05_10_06_53/录制-26966466-20261205-100653-367-早安獭獭栞！.xml",
+    "cover": "/data/streams/shiori/2026_12_05_10_06_53/录制-26966466-20261205-100653-367-早安獭獭栞！.cover.jpg",
+    "highlights": "/data/streams/shiori/2026_12_05_10_06_53/highlights.md",
+    "images": [
+      "/data/streams/shiori/2026_12_05_10_06_53/录制-26966466-20261205-100653-367-早安獭獭栞！_COMIC_FACTORY.png",
+      "/data/streams/shiori/2026_12_05_10_06_53/录制-26966466-20261205-100653-367-早安獭獭栞！_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、看B站视频、演唱《第一天》",
+      "songs": [
+        {
+          "name": "第一天"
+        }
+      ],
+      "games": [],
+      "watch": [],
+      "other": [
+        {
+          "name": "蓝牙耳机失踪"
+        },
+        {
+          "name": "AI电子伴侣"
+        },
+        {
+          "name": "看嘴猜同事"
+        },
+        {
+          "name": "健康科普视频"
+        },
+        {
+          "name": "做饭视频与甜甜圈"
+        },
+        {
+          "name": "农历生日和传统节日"
+        },
+        {
+          "name": "宽松衣物与睡觉"
+        },
+        {
+          "name": "晚间恐怖片计划"
+        }
+      ],
+      "generatedAt": "2026-12-05T04:23:15.485Z"
+    }
+  },
+  {
     "id": "2026_12_04_22_02_13",
     "title": "小栞来啦！！",
     "date": "2026-12-04",

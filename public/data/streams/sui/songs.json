@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-04T11:41:44.070Z",
+  "generatedAt": "2026-12-05T20:00:48.166Z",
   "sessions": [
+    {
+      "id": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d",
+      "recordedAt": "2026-12-04 20:04:48",
+      "title": "陪你这个猪过周五！",
+      "complete": true
+    },
     {
       "id": "60a8903a3b7401776bba3772373fa57afc80fe43e5445d807075c655f7bb10ed",
       "recordedAt": "2026-12-04 14:21:51",
@@ -328,36 +334,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c:activity-2",
-      "sessionId": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c",
-      "name": "小伞的品格",
-      "start": 8542,
-      "end": 8790,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1BN4K67EtQ",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1BN4K67EtQ/?p=1"
-      }
-    },
-    {
-      "id": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c:activity-3",
-      "sessionId": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c",
-      "name": "带我走",
-      "start": 9045.129,
-      "end": 9400,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1BN4K67EtQ",
-        "part": 2,
-        "url": "https://www.bilibili.com/video/BV1BN4K67EtQ/?p=2"
-      }
-    },
     {
       "id": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167:activity-1",
       "sessionId": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167",
@@ -896,6 +872,51 @@
       "clip": null
     },
     {
+      "id": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d:activity-1",
+      "sessionId": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d",
+      "name": "小步舞曲",
+      "start": 5913.699,
+      "end": 6208,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1VckhzwEcL",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1VckhzwEcL/?p=1"
+      }
+    },
+    {
+      "id": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d:activity-2",
+      "sessionId": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d",
+      "name": "虚拟",
+      "start": 6492.34,
+      "end": 6758,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1VckhzwEcL",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1VckhzwEcL/?p=2"
+      }
+    },
+    {
+      "id": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d:activity-3",
+      "sessionId": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d",
+      "name": "还是要幸福",
+      "start": 6899.979,
+      "end": 7475,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1VckhzwEcL",
+        "part": 3,
+        "url": "https://www.bilibili.com/video/BV1VckhzwEcL/?p=3"
+      }
+    },
+    {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",
       "sessionId": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22",
       "name": "泡泡",
@@ -1286,6 +1307,36 @@
         "bvid": "BV1SWxp6LERM",
         "part": 1,
         "url": "https://www.bilibili.com/video/BV1SWxp6LERM/?p=1"
+      }
+    },
+    {
+      "id": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c:activity-2",
+      "sessionId": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c",
+      "name": "小伞的品格",
+      "start": 8542,
+      "end": 8790,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1BN4K67EtQ",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1BN4K67EtQ/?p=1"
+      }
+    },
+    {
+      "id": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c:activity-3",
+      "sessionId": "62bf8772ba4d363bfd9d0734a77fd50d8b4423df790b0c5f69569d08b860ec2c",
+      "name": "带我走",
+      "start": 9045.129,
+      "end": 9400,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1BN4K67EtQ",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1BN4K67EtQ/?p=2"
       }
     }
   ]

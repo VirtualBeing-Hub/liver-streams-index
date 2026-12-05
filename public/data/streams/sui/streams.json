@@ -11,10 +11,85 @@
     "srt": "/data/streams/sui/2026_12_04_20_04_48/录制-25788785-20261204-200448-139-陪你这个猪过周五！.live.srt",
     "xml": "/data/streams/sui/2026_12_04_20_04_48/录制-25788785-20261204-200448-139-陪你这个猪过周五！.xml",
     "cover": "/data/streams/sui/2026_12_04_20_04_48/录制-25788785-20261204-200448-139-陪你这个猪过周五！.cover.jpg",
-    "highlights": "",
+    "highlights": "/data/streams/sui/2026_12_04_20_04_48/highlights.md",
     "images": [
+      "/data/streams/sui/2026_12_04_20_04_48/录制-25788785-20261204-200448-139-陪你这个猪过周五！_COMIC_FACTORY.png",
       "/data/streams/sui/2026_12_04_20_04_48/录制-25788785-20261204-200448-139-陪你这个猪过周五！_SCREENSHOTS.jpg"
-    ]
+    ],
+    "recap": {
+      "overview": "杂谈、回顾漫威剧情、唱歌，并长时间游玩《奥日2》。",
+      "songs": [
+        {
+          "name": "小步舞曲",
+          "start": 5913.699,
+          "end": 6208,
+          "clips": [
+            {
+              "bvid": "BV1VckhzwEcL",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1VckhzwEcL/?p=1"
+            }
+          ]
+        },
+        {
+          "name": "虚拟",
+          "start": 6492.34,
+          "end": 6758,
+          "clips": [
+            {
+              "bvid": "BV1VckhzwEcL",
+              "part": 2,
+              "url": "https://www.bilibili.com/video/BV1VckhzwEcL/?p=2"
+            }
+          ]
+        },
+        {
+          "name": "还是要幸福",
+          "start": 6899.979,
+          "end": 7475,
+          "clips": [
+            {
+              "bvid": "BV1VckhzwEcL",
+              "part": 3,
+              "url": "https://www.bilibili.com/video/BV1VckhzwEcL/?p=3"
+            }
+          ]
+        }
+      ],
+      "games": [
+        {
+          "name": "奥日2"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "喜茶生巧和奶茶"
+        },
+        {
+          "name": "复联剧情回顾"
+        },
+        {
+          "name": "黑豹与猎鹰辨认"
+        },
+        {
+          "name": "护肤与敏感肌"
+        },
+        {
+          "name": "电影和剧集讨论"
+        },
+        {
+          "name": "奥日关卡解谜"
+        },
+        {
+          "name": "猫咪嘉嘉"
+        },
+        {
+          "name": "出游与四川空气"
+        }
+      ],
+      "generatedAt": "2026-12-04T22:39:53.697Z"
+    }
   },
   {
     "id": "2026_12_04_14_21_51",
