@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T20:00:48.166Z",
+  "generatedAt": "2026-12-06T20:00:51.578Z",
   "sessions": [
+    {
+      "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
+      "recordedAt": "2026-12-06 20:21:29",
+      "title": "陪你这个猪过周日晚！_merged",
+      "complete": true
+    },
+    {
+      "id": "3c6302d0ce666bc5036310a58bf4de711e465ce0c4de4f3e648955531795b3bb",
+      "recordedAt": "2026-12-06 14:03:47",
+      "title": "陪你这个猪过周日下午！",
+      "complete": true
+    },
     {
       "id": "0199676be6a713dc562c29d1bde6fe2925cd58e09adab8be05163c981e7db16d",
       "recordedAt": "2026-12-04 20:04:48",
@@ -915,6 +927,54 @@
         "part": 3,
         "url": "https://www.bilibili.com/video/BV1VckhzwEcL/?p=3"
       }
+    },
+    {
+      "id": "3c6302d0ce666bc5036310a58bf4de711e465ce0c4de4f3e648955531795b3bb:activity-2",
+      "sessionId": "3c6302d0ce666bc5036310a58bf4de711e465ce0c4de4f3e648955531795b3bb",
+      "name": "Poker Face",
+      "start": 11070,
+      "end": 11216,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1yMCgzfEMd",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1yMCgzfEMd/?p=1"
+      }
+    },
+    {
+      "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071:activity-1",
+      "sessionId": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
+      "name": "没那么简单",
+      "start": 2170,
+      "end": 2190,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071:activity-2",
+      "sessionId": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
+      "name": null,
+      "start": 2377,
+      "end": 2761,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071:activity-3",
+      "sessionId": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
+      "name": null,
+      "start": 3047,
+      "end": 3434,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",

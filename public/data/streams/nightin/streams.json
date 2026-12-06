@@ -1,5 +1,41 @@
 [
   {
+    "id": "2026_12_06_21_06_59",
+    "title": "jo2！",
+    "date": "2026-12-06",
+    "time": "21:06:59",
+    "startTime": "21:06",
+    "endTime": "00:51",
+    "duration": 13505,
+    "durationStr": "3.8 小时",
+    "srt": "/data/streams/nightin/2026_12_06_21_06_59/录制-24872476-20261206-210659-216-jo2！.srt",
+    "xml": "/data/streams/nightin/2026_12_06_21_06_59/录制-24872476-20261206-210659-216-jo2！.xml",
+    "cover": "/data/streams/nightin/2026_12_06_21_06_59/录制-24872476-20261206-210659-216-jo2！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_06_21_06_59/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_06_21_06_59/录制-24872476-20261206-210659-216-jo2！_COMIC_FACTORY.png",
+      "/data/streams/nightin/2026_12_06_21_06_59/录制-24872476-20261206-210659-216-jo2！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_06_14_04_22",
+    "title": "杂谈→健身→股神",
+    "date": "2026-12-06",
+    "time": "14:04:22",
+    "startTime": "14:04",
+    "endTime": "19:06",
+    "duration": 18153,
+    "durationStr": "5.0 小时",
+    "srt": "/data/streams/nightin/2026_12_06_14_04_22/录制-24872476-20261206-140422-264-杂谈→健身→股神.srt",
+    "xml": "/data/streams/nightin/2026_12_06_14_04_22/录制-24872476-20261206-140422-264-杂谈→健身→股神.xml",
+    "cover": "/data/streams/nightin/2026_12_06_14_04_22/录制-24872476-20261206-140422-264-杂谈→健身→股神.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_06_14_04_22/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_06_14_04_22/录制-24872476-20261206-140422-264-杂谈→健身→股神_COMIC_FACTORY.png",
+      "/data/streams/nightin/2026_12_06_14_04_22/录制-24872476-20261206-140422-264-杂谈→健身→股神_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_05_09_26_34",
     "title": "化妆电台喵",
     "date": "2026-12-05",
