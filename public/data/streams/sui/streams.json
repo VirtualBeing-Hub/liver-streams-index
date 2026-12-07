@@ -1,5 +1,99 @@
 [
   {
+    "id": "2026_12_07_20_24_59",
+    "title": "陪你这个猪过周一晚！",
+    "date": "2026-12-07",
+    "time": "20:24:59",
+    "startTime": "20:24",
+    "endTime": "01:51",
+    "duration": 19633,
+    "durationStr": "5.5 小时",
+    "srt": "/data/streams/sui/2026_12_07_20_24_59/录制-25788785-20261207-202459-378-陪你这个猪过周一晚！_merged.srt",
+    "xml": "/data/streams/sui/2026_12_07_20_24_59/录制-25788785-20261207-202459-378-陪你这个猪过周一晚！_merged.xml",
+    "cover": "/data/streams/sui/2026_12_07_20_24_59/录制-25788785-20261207-202459-378-陪你这个猪过周一晚！.cover.jpg",
+    "highlights": "/data/streams/sui/2026_12_07_20_24_59/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_07_20_24_59/录制-25788785-20261207-202459-378-陪你这个猪过周一晚！_merged_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_07_20_24_59/录制-25788785-20261207-202459-378-陪你这个猪过周一晚！_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌、玩《奥日》",
+      "songs": [
+        {
+          "name": "未识别歌名",
+          "start": 848,
+          "end": 928
+        },
+        {
+          "name": "眼泪",
+          "start": 5492,
+          "end": 6331
+        },
+        {
+          "name": "未识别歌名",
+          "start": 7141,
+          "end": 7403
+        },
+        {
+          "name": "未识别歌名",
+          "start": 7678,
+          "end": 8018
+        },
+        {
+          "name": "眼泪",
+          "start": 17058,
+          "end": 17215
+        },
+        {
+          "name": "未识别歌名",
+          "start": 18133,
+          "end": 18402
+        },
+        {
+          "name": "未识别歌名",
+          "start": 18456,
+          "end": 18880
+        }
+      ],
+      "games": [
+        {
+          "name": "奥日"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "牛轧糖与血糖"
+        },
+        {
+          "name": "奶茶点评"
+        },
+        {
+          "name": "羽毛笔烫色"
+        },
+        {
+          "name": "男娘与女装"
+        },
+        {
+          "name": "正太穿搭"
+        },
+        {
+          "name": "护肤与洗护"
+        },
+        {
+          "name": "歌单与点歌"
+        },
+        {
+          "name": "奥日解谜与Boss"
+        },
+        {
+          "name": "跨日聊天"
+        }
+      ],
+      "generatedAt": "2026-12-07T18:55:59.259Z"
+    }
+  },
+  {
     "id": "2026_12_06_20_21_29",
     "title": "陪你这个猪过周日晚！",
     "date": "2026-12-06",
@@ -22,25 +116,53 @@
         {
           "name": "没那么简单",
           "start": 2170,
-          "end": 2190
+          "end": 2190,
+          "clips": [
+            {
+              "bvid": "BV1pckXzrEFW",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1pckXzrEFW/?p=1"
+            }
+          ]
         },
         {
-          "name": "未识别歌名",
+          "name": "希望有羽毛和翅膀",
           "start": 2377,
-          "end": 2761
+          "end": 2761,
+          "clips": [
+            {
+              "bvid": "BV1pckXzrEFW",
+              "part": 2,
+              "url": "https://www.bilibili.com/video/BV1pckXzrEFW/?p=2"
+            }
+          ]
         },
         {
-          "name": "未识别歌名",
+          "name": "在银河中孤独摇摆",
           "start": 3047,
-          "end": 3434
+          "end": 3434,
+          "clips": [
+            {
+              "bvid": "BV1pckXzrEFW",
+              "part": 3,
+              "url": "https://www.bilibili.com/video/BV1pckXzrEFW/?p=3"
+            }
+          ]
         }
       ],
       "games": [],
       "watch": [
         {
-          "name": "同步视听片段",
-          "start": 3855,
-          "end": 11754
+          "name": "荷兰的猪侠拉轮船1",
+          "start": 3888,
+          "end": 11749,
+          "clips": [
+            {
+              "bvid": "BV1hckQzQEew",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1hckQzQEew/?p=1"
+            }
+          ]
         },
         {
           "name": "蜘蛛侠：英雄归来"
@@ -2619,7 +2741,7 @@
       "/data/streams/sui/2026_10_27_20_08_16/录制-25788785-20261027-200816-824-陪你这个猪过周二！唱唱聊聊_merged_SCREENSHOTS.jpg"
     ],
     "recap": {
-      "overview": "杂谈、演唱《Innocence》及片段歌曲，并同步观看《黑衣人3》。",
+      "overview": "杂谈、演唱《Innocence》、同步观看《黑衣人3》",
       "songs": [
         {
           "name": "Innocence",
@@ -2640,34 +2762,28 @@
       ],
       "other": [
         {
-          "name": "直播卡顿排查"
+          "name": "卡顿与网络问题"
         },
         {
-          "name": "冬季衣物与被子"
+          "name": "睡衣和冬被"
         },
         {
-          "name": "发型和理发"
+          "name": "发型审美与打理"
         },
         {
-          "name": "头发护理与染发"
+          "name": "身体乳与外卖"
         },
         {
-          "name": "身体乳坚持使用"
+          "name": "《艾尔登法环》战绩"
         },
         {
-          "name": "《艾尔登法环》战斗回顾"
+          "name": "嘉嘉与猫咪"
         },
         {
-          "name": "外卖与饮食体重"
-        },
-        {
-          "name": "猫咪嘉嘉的习惯"
-        },
-        {
-          "name": "椅子与硬盘空间"
+          "name": "椅子选购"
         }
       ],
-      "generatedAt": "2026-10-27T18:23:22.662Z"
+      "generatedAt": "2026-12-07T19:44:20.379Z"
     }
   },
   {

@@ -1,7 +1,25 @@
 [
   {
+    "id": "2026_12_07_22_32_49",
+    "title": "一会儿！",
+    "date": "2026-12-07",
+    "time": "22:32:49",
+    "startTime": "22:32",
+    "endTime": "00:20",
+    "duration": 6497,
+    "durationStr": "1.8 小时",
+    "srt": "/data/streams/nana7mi/2026_12_07_22_32_49/录制-21452505-20261207-223249-434-一会儿！_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_12_07_22_32_49/录制-21452505-20261207-223249-434-一会儿！_merged.xml",
+    "cover": "/data/streams/nana7mi/2026_12_07_22_32_49/录制-21452505-20261207-223249-434-一会儿！.cover.jpg",
+    "highlights": "/data/streams/nana7mi/2026_12_07_22_32_49/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_07_22_32_49/录制-21452505-20261207-223249-434-一会儿！_merged_COMIC_FACTORY.png",
+      "/data/streams/nana7mi/2026_12_07_22_32_49/录制-21452505-20261207-223249-434-一会儿！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_06_21_34_48",
-    "title": "无穷无尽的金铲铲",
+    "title": "一会儿！",
     "date": "2026-12-06",
     "time": "21:34:48",
     "startTime": "21:34",

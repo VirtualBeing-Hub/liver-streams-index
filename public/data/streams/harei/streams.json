@@ -5,14 +5,17 @@
     "date": "2026-12-06",
     "time": "21:02:43",
     "startTime": "21:02",
-    "endTime": "03:59",
-    "duration": 25061,
-    "durationStr": "7.0 小时",
-    "srt": null,
+    "endTime": "04:55",
+    "duration": 28411,
+    "durationStr": "7.9 小时",
+    "srt": "/data/streams/harei/2026_12_06_21_02_43/录制-1820703922-20261206-210243-642-来看一下那个^^.srt",
     "xml": "/data/streams/harei/2026_12_06_21_02_43/录制-1820703922-20261206-210243-642-来看一下那个^^.xml",
     "cover": "/data/streams/harei/2026_12_06_21_02_43/录制-1820703922-20261206-210243-642-来看一下那个^^.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/harei/2026_12_06_21_02_43/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_12_06_21_02_43/录制-1820703922-20261206-210243-642-来看一下那个^^_COMIC_FACTORY.png",
+      "/data/streams/harei/2026_12_06_21_02_43/录制-1820703922-20261206-210243-642-来看一下那个^^_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_06_10_05_18",
@@ -28,7 +31,8 @@
     "cover": "/data/streams/harei/2026_12_06_10_05_18/录制-1820703922-20261206-100518-055-来弹唱一会儿吧^^.cover.jpg",
     "highlights": "/data/streams/harei/2026_12_06_10_05_18/highlights.md",
     "images": [
-      "/data/streams/harei/2026_12_06_10_05_18/录制-1820703922-20261206-100518-055-来弹唱一会儿吧^^_COMIC_FACTORY.png"
+      "/data/streams/harei/2026_12_06_10_05_18/录制-1820703922-20261206-100518-055-来弹唱一会儿吧^^_COMIC_FACTORY.png",
+      "/data/streams/harei/2026_12_06_10_05_18/录制-1820703922-20261206-100518-055-来弹唱一会儿吧^^_SCREENSHOTS.jpg"
     ]
   },
   {

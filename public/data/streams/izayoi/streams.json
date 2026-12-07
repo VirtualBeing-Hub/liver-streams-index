@@ -1,5 +1,59 @@
 [
   {
+    "id": "2026_12_07_20_04_48",
+    "title": "画头像！画头像！",
+    "date": "2026-12-07",
+    "time": "20:04:48",
+    "startTime": "20:04",
+    "endTime": "23:57",
+    "duration": 14006,
+    "durationStr": "3.9 小时",
+    "srt": "/data/streams/izayoi/2026_12_07_20_04_48/录制-1741667419-20261207-200448-533-画头像！画头像！.srt",
+    "xml": "/data/streams/izayoi/2026_12_07_20_04_48/录制-1741667419-20261207-200448-533-画头像！画头像！.xml",
+    "cover": "/data/streams/izayoi/2026_12_07_20_04_48/录制-1741667419-20261207-200448-533-画头像！画头像！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_07_20_04_48/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_07_20_04_48/录制-1741667419-20261207-200448-533-画头像！画头像！_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_12_07_20_04_48/录制-1741667419-20261207-200448-533-画头像！画头像！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_07_14_28_48",
+    "title": "法浣！",
+    "date": "2026-12-07",
+    "time": "14:28:48",
+    "startTime": "14:28",
+    "endTime": "17:04",
+    "duration": 9388,
+    "durationStr": "2.6 小时",
+    "srt": "/data/streams/izayoi/2026_12_07_14_28_48/录制-1741667419-20261207-142848-069-法浣！_merged.srt",
+    "xml": "/data/streams/izayoi/2026_12_07_14_28_48/录制-1741667419-20261207-142848-069-法浣！_merged.xml",
+    "cover": "/data/streams/izayoi/2026_12_07_14_28_48/录制-1741667419-20261207-142848-069-法浣！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_07_14_28_48/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_07_14_28_48/录制-1741667419-20261207-142848-069-法浣！_merged_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_12_07_14_28_48/录制-1741667419-20261207-142848-069-法浣！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_07_08_58_48",
+    "title": "早茶第132天",
+    "date": "2026-12-07",
+    "time": "08:58:48",
+    "startTime": "08:58",
+    "endTime": "12:32",
+    "duration": 12848,
+    "durationStr": "3.6 小时",
+    "srt": "/data/streams/izayoi/2026_12_07_08_58_48/录制-1741667419-20261207-085848-007-早茶第132天.srt",
+    "xml": "/data/streams/izayoi/2026_12_07_08_58_48/录制-1741667419-20261207-085848-007-早茶第132天.xml",
+    "cover": "/data/streams/izayoi/2026_12_07_08_58_48/录制-1741667419-20261207-085848-007-早茶第132天.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_07_08_58_48/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_07_08_58_48/录制-1741667419-20261207-085848-007-早茶第132天_COMIC_FACTORY.png",
+      "/data/streams/izayoi/2026_12_07_08_58_48/录制-1741667419-20261207-085848-007-早茶第132天_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_06_20_01_27",
     "title": "法浣来袭",
     "date": "2026-12-06",

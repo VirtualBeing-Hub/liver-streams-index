@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-06T20:00:51.578Z",
+  "generatedAt": "2026-12-07T20:00:55.535Z",
   "sessions": [
+    {
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
+      "recordedAt": "2026-12-07 20:24:59",
+      "title": "陪你这个猪过周一晚！_merged",
+      "complete": true
+    },
     {
       "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
       "recordedAt": "2026-12-06 20:21:29",
@@ -217,6 +223,12 @@
       "recordedAt": "2026-10-28 15:01:42",
       "title": "和栞栞玩抬棺！",
       "complete": true
+    },
+    {
+      "id": "31c4f44b640fb2f667243e5215efbc1839f9d3ca5f3033010881f3c2db9ab218",
+      "recordedAt": "2026-10-27 20:08:16",
+      "title": "陪你这个猪过周二！唱唱聊聊_merged",
+      "complete": false
     },
     {
       "id": "a2c125feaa59cf06378d040889a01161f6a0467172ae1c52e10f417295fa9717",
@@ -952,26 +964,115 @@
       "performance": "fragment",
       "confirmed": false,
       "boundariesConfirmed": false,
-      "clip": null
+      "clip": {
+        "bvid": "BV1pckXzrEFW",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1pckXzrEFW/?p=1"
+      }
     },
     {
       "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071:activity-2",
       "sessionId": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
-      "name": null,
+      "name": "希望有羽毛和翅膀",
       "start": 2377,
       "end": 2761,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1pckXzrEFW",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1pckXzrEFW/?p=2"
+      }
+    },
+    {
+      "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071:activity-3",
+      "sessionId": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
+      "name": "在银河中孤独摇摆",
+      "start": 3047,
+      "end": 3434,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1pckXzrEFW",
+        "part": 3,
+        "url": "https://www.bilibili.com/video/BV1pckXzrEFW/?p=3"
+      }
+    },
+    {
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-1",
+      "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
+      "name": null,
+      "start": 848,
+      "end": 928,
+      "performance": "fragment",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-2",
+      "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
+      "name": "眼泪",
+      "start": 5492,
+      "end": 6331,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-3",
+      "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
+      "name": null,
+      "start": 7141,
+      "end": 7403,
       "performance": "full",
       "confirmed": true,
       "boundariesConfirmed": true,
       "clip": null
     },
     {
-      "id": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071:activity-3",
-      "sessionId": "6b21b0412855224e58694be75b5ecb88c2127d349dc25f024120e236a45f4071",
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-4",
+      "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
       "name": null,
-      "start": 3047,
-      "end": 3434,
+      "start": 7678,
+      "end": 8018,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-5",
+      "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
+      "name": "眼泪",
+      "start": 17058,
+      "end": 17215,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-6",
+      "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
+      "name": null,
+      "start": 18133,
+      "end": 18402,
       "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-7",
+      "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
+      "name": null,
+      "start": 18456,
+      "end": 18880,
+      "performance": "fragment",
       "confirmed": false,
       "boundariesConfirmed": false,
       "clip": null
