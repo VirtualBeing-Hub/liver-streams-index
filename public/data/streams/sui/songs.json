@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-07T20:00:55.535Z",
+  "generatedAt": "2026-12-08T20:01:00.906Z",
   "sessions": [
+    {
+      "id": "92d5390ff6f298ae9c74a54a0ee43d559127758cc7fa060aceb1ae76f83fb2cc",
+      "recordedAt": "2026-12-08 20:01:55",
+      "title": "陪你这个猪过周二晚！",
+      "complete": false
+    },
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
       "recordedAt": "2026-12-07 20:24:59",
@@ -225,12 +231,6 @@
       "complete": true
     },
     {
-      "id": "31c4f44b640fb2f667243e5215efbc1839f9d3ca5f3033010881f3c2db9ab218",
-      "recordedAt": "2026-10-27 20:08:16",
-      "title": "陪你这个猪过周二！唱唱聊聊_merged",
-      "complete": false
-    },
-    {
       "id": "a2c125feaa59cf06378d040889a01161f6a0467172ae1c52e10f417295fa9717",
       "recordedAt": "2026-10-27 20:08:16",
       "title": "陪你这个猪过周二！唱唱聊聊_merged",
@@ -241,6 +241,12 @@
       "recordedAt": "2026-10-26 20:04:16",
       "title": "陪你这个猪过周一！唱唱聊聊_merged",
       "complete": true
+    },
+    {
+      "id": "386428b2a2e11617ff9ccd7959fa5820bf240aa503534b138564cc668d99c0e8",
+      "recordedAt": "2026-10-25 19:50:12",
+      "title": "陪你这个猪过周日！唱唱聊聊",
+      "complete": false
     },
     {
       "id": "39f7cb757a1eea2a15c7d2b72aa3cdbc08fe8ab661dedf0e04bd25a2ead47df8",
@@ -1003,13 +1009,17 @@
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-1",
       "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
-      "name": null,
+      "name": "味道",
       "start": 848,
       "end": 928,
       "performance": "fragment",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1xHC8zQEne",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=1"
+      }
     },
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-2",
@@ -1020,29 +1030,41 @@
       "performance": "full",
       "confirmed": false,
       "boundariesConfirmed": false,
-      "clip": null
+      "clip": {
+        "bvid": "BV1xHC8zQEne",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=2"
+      }
     },
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-3",
       "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
-      "name": null,
+      "name": "使一颗心免于哀伤",
       "start": 7141,
       "end": 7403,
       "performance": "full",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1xHC8zQEne",
+        "part": 3,
+        "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=3"
+      }
     },
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-4",
       "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
-      "name": null,
+      "name": "366日",
       "start": 7678,
       "end": 8018,
       "performance": "fragment",
       "confirmed": false,
       "boundariesConfirmed": false,
-      "clip": null
+      "clip": {
+        "bvid": "BV1xHC8zQEne",
+        "part": 4,
+        "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=4"
+      }
     },
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-5",
@@ -1053,29 +1075,41 @@
       "performance": "fragment",
       "confirmed": false,
       "boundariesConfirmed": false,
-      "clip": null
+      "clip": {
+        "bvid": "BV1xHC8zQEne",
+        "part": 5,
+        "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=5"
+      }
     },
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-6",
       "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
-      "name": null,
+      "name": "Poker Face",
       "start": 18133,
       "end": 18402,
       "performance": "full",
       "confirmed": false,
       "boundariesConfirmed": false,
-      "clip": null
+      "clip": {
+        "bvid": "BV1xHC8zQEne",
+        "part": 6,
+        "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=6"
+      }
     },
     {
       "id": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73:activity-7",
       "sessionId": "1f1cee1f02ea1e6e0109bf6201c7d6e31f6e4a058a9f620c5f1d42d2bba45b73",
-      "name": null,
+      "name": "Havana",
       "start": 18456,
       "end": 18880,
       "performance": "fragment",
       "confirmed": false,
       "boundariesConfirmed": false,
-      "clip": null
+      "clip": {
+        "bvid": "BV1xHC8zQEne",
+        "part": 7,
+        "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=7"
+      }
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",

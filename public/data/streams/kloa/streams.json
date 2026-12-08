@@ -1,5 +1,40 @@
 [
   {
+    "id": "2026_12_08_20_06_52",
+    "title": "晚饭后被窝～",
+    "date": "2026-12-08",
+    "time": "20:06:52",
+    "startTime": "20:06",
+    "endTime": "22:40",
+    "duration": 9292,
+    "durationStr": "2.6 小时",
+    "srt": "/data/streams/kloa/2026_12_08_20_06_52/录制-1986461465-20261208-200652-814-晚饭后被窝～_merged.srt",
+    "xml": "/data/streams/kloa/2026_12_08_20_06_52/录制-1986461465-20261208-200652-814-晚饭后被窝～_merged.xml",
+    "cover": "/data/streams/kloa/2026_12_08_20_06_52/录制-1986461465-20261208-200652-814-晚饭后被窝～.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_08_20_06_52/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_08_20_06_52/录制-1986461465-20261208-200652-814-晚饭后被窝～_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_08_09_02_12",
+    "title": "早安歌杂~",
+    "date": "2026-12-08",
+    "time": "09:02:12",
+    "startTime": "09:02",
+    "endTime": "11:09",
+    "duration": 7629,
+    "durationStr": "2.1 小时",
+    "srt": "/data/streams/kloa/2026_12_08_09_02_12/录制-1986461465-20261208-090212-171-早安歌杂~.srt",
+    "xml": "/data/streams/kloa/2026_12_08_09_02_12/录制-1986461465-20261208-090212-171-早安歌杂~.xml",
+    "cover": "/data/streams/kloa/2026_12_08_09_02_12/录制-1986461465-20261208-090212-171-早安歌杂~.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_08_09_02_12/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_08_09_02_12/录制-1986461465-20261208-090212-171-早安歌杂~_COMIC_FACTORY.png",
+      "/data/streams/kloa/2026_12_08_09_02_12/录制-1986461465-20261208-090212-171-早安歌杂~_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_07_21_32_41",
     "title": "悠闲地聊~",
     "date": "2026-12-07",

@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_08_21_03_14",
+    "title": "我铲我再铲",
+    "date": "2026-12-08",
+    "time": "21:03:14",
+    "startTime": "21:03",
+    "endTime": "02:26",
+    "duration": 19431,
+    "durationStr": "5.4 小时",
+    "srt": "/data/streams/nana7mi/2026_12_08_21_03_14/录制-21452505-20261208-210314-371-我铲我再铲_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_12_08_21_03_14/录制-21452505-20261208-210314-371-我铲我再铲_merged.xml",
+    "cover": "/data/streams/nana7mi/2026_12_08_21_03_14/录制-21452505-20261208-210314-371-我铲我再铲.cover.jpg",
+    "highlights": "/data/streams/nana7mi/2026_12_08_21_03_14/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_08_21_03_14/录制-21452505-20261208-210314-371-我铲我再铲_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_07_22_32_49",
     "title": "一会儿！",
     "date": "2026-12-07",

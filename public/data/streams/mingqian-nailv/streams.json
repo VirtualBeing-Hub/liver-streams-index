@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_08_20_00_35",
+    "title": "素！晴！",
+    "date": "2026-12-08",
+    "time": "20:00:35",
+    "startTime": "20:00",
+    "endTime": "01:00",
+    "duration": 18023,
+    "durationStr": "5.0 小时",
+    "srt": "/data/streams/mingqian-nailv/2026_12_08_20_00_35/录制-25034104-20261208-200035-734-素！晴！.srt",
+    "xml": "/data/streams/mingqian-nailv/2026_12_08_20_00_35/录制-25034104-20261208-200035-734-素！晴！.xml",
+    "cover": "/data/streams/mingqian-nailv/2026_12_08_20_00_35/录制-25034104-20261208-200035-734-素！晴！.cover.jpg",
+    "highlights": "/data/streams/mingqian-nailv/2026_12_08_20_00_35/highlights.md",
+    "images": [
+      "/data/streams/mingqian-nailv/2026_12_08_20_00_35/录制-25034104-20261208-200035-734-素！晴！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_06_19_01_01",
     "title": "一会健！",
     "date": "2026-12-06",
