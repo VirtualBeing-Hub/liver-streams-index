@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-08T20:01:00.906Z",
+  "generatedAt": "2026-12-09T12:11:40.068Z",
   "sessions": [
     {
       "id": "92d5390ff6f298ae9c74a54a0ee43d559127758cc7fa060aceb1ae76f83fb2cc",
@@ -241,12 +241,6 @@
       "recordedAt": "2026-10-26 20:04:16",
       "title": "陪你这个猪过周一！唱唱聊聊_merged",
       "complete": true
-    },
-    {
-      "id": "386428b2a2e11617ff9ccd7959fa5820bf240aa503534b138564cc668d99c0e8",
-      "recordedAt": "2026-10-25 19:50:12",
-      "title": "陪你这个猪过周日！唱唱聊聊",
-      "complete": false
     },
     {
       "id": "39f7cb757a1eea2a15c7d2b72aa3cdbc08fe8ab661dedf0e04bd25a2ead47df8",
