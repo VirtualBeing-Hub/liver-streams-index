@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T12:11:40.068Z",
+  "generatedAt": "2026-12-09T20:00:55.818Z",
   "sessions": [
+    {
+      "id": "b3b410c83703f342c43d918186fa3d96fda9fa09c14bd3115d272aab71630da1",
+      "recordedAt": "2026-12-09 22:07:09",
+      "title": "煮死你这个^(_￣(oo)￣)^！",
+      "complete": true
+    },
     {
       "id": "92d5390ff6f298ae9c74a54a0ee43d559127758cc7fa060aceb1ae76f83fb2cc",
       "recordedAt": "2026-12-08 20:01:55",
@@ -1104,6 +1110,17 @@
         "part": 7,
         "url": "https://www.bilibili.com/video/BV1xHC8zQEne/?p=7"
       }
+    },
+    {
+      "id": "b3b410c83703f342c43d918186fa3d96fda9fa09c14bd3115d272aab71630da1:activity-2",
+      "sessionId": "b3b410c83703f342c43d918186fa3d96fda9fa09c14bd3115d272aab71630da1",
+      "name": "好汉歌",
+      "start": 6705,
+      "end": 6717,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",

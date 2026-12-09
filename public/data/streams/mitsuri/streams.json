@@ -5,14 +5,16 @@
     "date": "2026-12-09",
     "time": "20:11:48",
     "startTime": "20:11",
-    "endTime": "20:12",
-    "duration": 74,
-    "durationStr": "1 分钟",
-    "srt": null,
-    "xml": "/data/streams/mitsuri/2026_12_09_20_11_48/录制-1967216004-20261209-201148-750-两只小猪（不包括我）饥荒联动！.xml",
+    "endTime": "01:31",
+    "duration": 19233,
+    "durationStr": "5.3 小时",
+    "srt": "/data/streams/mitsuri/2026_12_09_20_11_48/录制-1967216004-20261209-201148-750-两只小猪（不包括我）饥荒联动！_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_09_20_11_48/录制-1967216004-20261209-201148-750-两只小猪（不包括我）饥荒联动！_merged.xml",
     "cover": "/data/streams/mitsuri/2026_12_09_20_11_48/录制-1967216004-20261209-201148-750-两只小猪（不包括我）饥荒联动！.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/mitsuri/2026_12_09_20_11_48/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_09_20_11_48/录制-1967216004-20261209-201148-750-两只小猪（不包括我）饥荒联动！_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_08_22_16_44",

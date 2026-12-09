@@ -5,14 +5,16 @@
     "date": "2026-12-09",
     "time": "20:11:50",
     "startTime": "20:11",
-    "endTime": "20:12",
-    "duration": 71,
-    "durationStr": "1 分钟",
-    "srt": null,
+    "endTime": "01:27",
+    "duration": 19018,
+    "durationStr": "5.3 小时",
+    "srt": "/data/streams/harei/2026_12_09_20_11_50/录制-1820703922-20261209-201150-795-悠闲小鼠^^.srt",
     "xml": "/data/streams/harei/2026_12_09_20_11_50/录制-1820703922-20261209-201150-795-悠闲小鼠^^.xml",
     "cover": "/data/streams/harei/2026_12_09_20_11_50/录制-1820703922-20261209-201150-795-悠闲小鼠^^.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/harei/2026_12_09_20_11_50/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_12_09_20_11_50/录制-1820703922-20261209-201150-795-悠闲小鼠^^_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_08_20_04_45",
