@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_10_20_07_24",
+    "title": "上课咯！",
+    "date": "2026-12-10",
+    "time": "20:07:24",
+    "startTime": "20:07",
+    "endTime": "00:10",
+    "duration": 14623,
+    "durationStr": "4.1 小时",
+    "srt": "/data/streams/mofu/2026_12_10_20_07_24/录制-1791260716-20261210-200724-202-上课咯！.srt",
+    "xml": "/data/streams/mofu/2026_12_10_20_07_24/录制-1791260716-20261210-200724-202-上课咯！.xml",
+    "cover": "/data/streams/mofu/2026_12_10_20_07_24/录制-1791260716-20261210-200724-202-上课咯！.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_10_20_07_24/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_10_20_07_24/录制-1791260716-20261210-200724-202-上课咯！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_10_12_00_01",
+    "title": "好冷呀绒绒民T T",
+    "date": "2026-12-10",
+    "time": "12:00:01",
+    "startTime": "12:00",
+    "endTime": "15:59",
+    "duration": 14350,
+    "durationStr": "4.0 小时",
+    "srt": "/data/streams/mofu/2026_12_10_12_00_01/录制-1791260716-20261210-120001-620-好冷呀绒绒民T T_merged.srt",
+    "xml": "/data/streams/mofu/2026_12_10_12_00_01/录制-1791260716-20261210-120001-620-好冷呀绒绒民T T_merged.xml",
+    "cover": "/data/streams/mofu/2026_12_10_12_00_01/录制-1791260716-20261210-120001-620-好冷呀绒绒民T T.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_10_12_00_01/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_10_12_00_01/录制-1791260716-20261210-120001-620-好冷呀绒绒民T T_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_09_21_00_50",
     "title": "绒绒民往里进~",
     "date": "2026-12-09",

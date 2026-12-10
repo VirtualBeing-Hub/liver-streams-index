@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_10_20_03_15",
+    "title": "螈螈好物公司",
+    "date": "2026-12-10",
+    "time": "20:03:15",
+    "startTime": "20:03",
+    "endTime": "22:36",
+    "duration": 9212,
+    "durationStr": "2.6 小时",
+    "srt": "/data/streams/sumire/2026_12_10_20_03_15/录制-1727076670-20261210-200315-104-螈螈好物公司.srt",
+    "xml": "/data/streams/sumire/2026_12_10_20_03_15/录制-1727076670-20261210-200315-104-螈螈好物公司.xml",
+    "cover": "/data/streams/sumire/2026_12_10_20_03_15/录制-1727076670-20261210-200315-104-螈螈好物公司.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_10_20_03_15/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_10_20_03_15/录制-1727076670-20261210-200315-104-螈螈好物公司_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_10_13_03_34",
+    "title": "爬不起来",
+    "date": "2026-12-10",
+    "time": "13:03:34",
+    "startTime": "13:03",
+    "endTime": "13:40",
+    "duration": 2246,
+    "durationStr": "0.6 小时",
+    "srt": "/data/streams/sumire/2026_12_10_13_03_34/录制-1727076670-20261210-130334-029-爬不起来.srt",
+    "xml": "/data/streams/sumire/2026_12_10_13_03_34/录制-1727076670-20261210-130334-029-爬不起来.xml",
+    "cover": "/data/streams/sumire/2026_12_10_13_03_34/录制-1727076670-20261210-130334-029-爬不起来.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_10_13_03_34/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_10_13_03_34/录制-1727076670-20261210-130334-029-爬不起来_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_09_20_12_06",
     "title": "两只小猪（不包括我）饥荒联动！",
     "date": "2026-12-09",

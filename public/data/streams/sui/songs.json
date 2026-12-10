@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-09T20:00:55.818Z",
+  "generatedAt": "2026-12-10T20:01:24.712Z",
   "sessions": [
+    {
+      "id": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6",
+      "recordedAt": "2026-12-10 20:11:33",
+      "title": "陪你这个猪过周四！_merged",
+      "complete": true
+    },
     {
       "id": "b3b410c83703f342c43d918186fa3d96fda9fa09c14bd3115d272aab71630da1",
       "recordedAt": "2026-12-09 22:07:09",
@@ -243,6 +249,12 @@
       "complete": true
     },
     {
+      "id": "bf347889e8cbc2ffcb38bfc215bc9aa523c3e2f7194fb875ad80f9b8d12c80b8",
+      "recordedAt": "2026-10-27 20:08:16",
+      "title": "陪你这个猪过周二！唱唱聊聊_merged-returned-rev1",
+      "complete": false
+    },
+    {
       "id": "d8ee0cdeb0b5cc212da81bb4e6d46ffc89d7badcbcd139f8b7ceadaeb76940c6",
       "recordedAt": "2026-10-26 20:04:16",
       "title": "陪你这个猪过周一！唱唱聊聊_merged",
@@ -364,36 +376,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167:activity-1",
-      "sessionId": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167",
-      "name": "天之若",
-      "start": 6841.159,
-      "end": 7155,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1Gu4V6ZE2q",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1Gu4V6ZE2q/?p=1"
-      }
-    },
-    {
-      "id": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167:activity-2",
-      "sessionId": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167",
-      "name": "干物女",
-      "start": 7274,
-      "end": 7592,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1Gu4V6ZE2q",
-        "part": 2,
-        "url": "https://www.bilibili.com/video/BV1Gu4V6ZE2q/?p=2"
-      }
-    },
     {
       "id": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d:activity-1",
       "sessionId": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d",
@@ -1123,6 +1105,50 @@
       "clip": null
     },
     {
+      "id": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6:activity-1",
+      "sessionId": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6",
+      "name": null,
+      "start": 6246,
+      "end": 6691,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6:activity-2",
+      "sessionId": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6",
+      "name": null,
+      "start": 6690,
+      "end": 7054,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6:activity-3",
+      "sessionId": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6",
+      "name": null,
+      "start": 7206,
+      "end": 7475,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6:activity-4",
+      "sessionId": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6",
+      "name": "成全",
+      "start": 7623.859,
+      "end": 7959,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",
       "sessionId": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22",
       "name": "泡泡",
@@ -1543,6 +1569,36 @@
         "bvid": "BV1BN4K67EtQ",
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1BN4K67EtQ/?p=2"
+      }
+    },
+    {
+      "id": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167:activity-1",
+      "sessionId": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167",
+      "name": "天之若",
+      "start": 6841.159,
+      "end": 7155,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1Gu4V6ZE2q",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1Gu4V6ZE2q/?p=1"
+      }
+    },
+    {
+      "id": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167:activity-2",
+      "sessionId": "03422496112b26200b963527f42281d28fdcd61b7eff5bed5acb1d649edf8167",
+      "name": "干物女",
+      "start": 7274,
+      "end": 7592,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1Gu4V6ZE2q",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1Gu4V6ZE2q/?p=2"
       }
     }
   ]

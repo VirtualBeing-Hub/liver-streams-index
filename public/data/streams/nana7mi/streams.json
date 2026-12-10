@@ -16,18 +16,20 @@
   },
   {
     "id": "2026_12_09_22_46_57",
-    "title": "偷！",
+    "title": "铲",
     "date": "2026-12-09",
     "time": "22:46:57",
     "startTime": "22:46",
-    "endTime": "02:51",
-    "duration": 14754,
-    "durationStr": "4.1 小时",
-    "srt": null,
-    "xml": "/data/streams/nana7mi/2026_12_09_22_46_57/录制-21452505-20261209-224657-159-偷！.xml",
+    "endTime": "04:56",
+    "duration": 22228,
+    "durationStr": "6.2 小时",
+    "srt": "/data/streams/nana7mi/2026_12_09_22_46_57/录制-21452505-20261209-224657-159-偷！_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_12_09_22_46_57/录制-21452505-20261209-224657-159-偷！_merged.xml",
     "cover": "/data/streams/nana7mi/2026_12_09_22_46_57/录制-21452505-20261209-224657-159-偷！.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/nana7mi/2026_12_09_22_46_57/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_09_22_46_57/录制-21452505-20261209-224657-159-偷！_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_09_22_03_29",
