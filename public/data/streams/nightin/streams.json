@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_11_21_17_52",
+    "title": "杂谈静候海悲丝！",
+    "date": "2026-12-11",
+    "time": "21:17:52",
+    "startTime": "21:17",
+    "endTime": "02:59",
+    "duration": 20548,
+    "durationStr": "5.7 小时",
+    "srt": "/data/streams/nightin/2026_12_11_21_17_52/录制-24872476-20261211-211752-180-杂谈静候海悲丝！.srt",
+    "xml": "/data/streams/nightin/2026_12_11_21_17_52/录制-24872476-20261211-211752-180-杂谈静候海悲丝！.xml",
+    "cover": "/data/streams/nightin/2026_12_11_21_17_52/录制-24872476-20261211-211752-180-杂谈静候海悲丝！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_11_21_17_52/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_11_21_17_52/录制-24872476-20261211-211752-180-杂谈静候海悲丝！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_11_14_10_23",
+    "title": "歌杂静候海悲丝！",
+    "date": "2026-12-11",
+    "time": "14:10:23",
+    "startTime": "14:10",
+    "endTime": "17:12",
+    "duration": 10932,
+    "durationStr": "3.0 小时",
+    "srt": "/data/streams/nightin/2026_12_11_14_10_23/录制-24872476-20261211-141023-057-歌杂静候海悲丝！.srt",
+    "xml": "/data/streams/nightin/2026_12_11_14_10_23/录制-24872476-20261211-141023-057-歌杂静候海悲丝！.xml",
+    "cover": "/data/streams/nightin/2026_12_11_14_10_23/录制-24872476-20261211-141023-057-歌杂静候海悲丝！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_11_14_10_23/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_11_14_10_23/录制-24872476-20261211-141023-057-歌杂静候海悲丝！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_10_19_26_05",
     "title": "好冷好冷",
     "date": "2026-12-10",

@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_11_20_00_09",
+    "title": "从昏迷中苏醒（？",
+    "date": "2026-12-11",
+    "time": "20:00:09",
+    "startTime": "20:00",
+    "endTime": "01:36",
+    "duration": 20209,
+    "durationStr": "5.6 小时",
+    "srt": "/data/streams/mingqian-nailv/2026_12_11_20_00_09/录制-25034104-20261211-200009-383-从昏迷中苏醒（？_merged.srt",
+    "xml": "/data/streams/mingqian-nailv/2026_12_11_20_00_09/录制-25034104-20261211-200009-383-从昏迷中苏醒（？_merged.xml",
+    "cover": "/data/streams/mingqian-nailv/2026_12_11_20_00_09/录制-25034104-20261211-200009-383-从昏迷中苏醒（？.cover.jpg",
+    "highlights": "/data/streams/mingqian-nailv/2026_12_11_20_00_09/highlights.md",
+    "images": [
+      "/data/streams/mingqian-nailv/2026_12_11_20_00_09/录制-25034104-20261211-200009-383-从昏迷中苏醒（？_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_11_08_02_11",
+    "title": "看TGA",
+    "date": "2026-12-11",
+    "time": "08:02:11",
+    "startTime": "08:02",
+    "endTime": "12:19",
+    "duration": 15473,
+    "durationStr": "4.3 小时",
+    "srt": "/data/streams/mingqian-nailv/2026_12_11_08_02_11/录制-25034104-20261211-080211-801-看TGA.srt",
+    "xml": "/data/streams/mingqian-nailv/2026_12_11_08_02_11/录制-25034104-20261211-080211-801-看TGA.xml",
+    "cover": "/data/streams/mingqian-nailv/2026_12_11_08_02_11/录制-25034104-20261211-080211-801-看TGA.cover.jpg",
+    "highlights": "/data/streams/mingqian-nailv/2026_12_11_08_02_11/highlights.md",
+    "images": [
+      "/data/streams/mingqian-nailv/2026_12_11_08_02_11/录制-25034104-20261211-080211-801-看TGA_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_10_19_59_32",
     "title": "奸商时刻0.0",
     "date": "2026-12-10",

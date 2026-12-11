@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_11_21_00_41",
+    "title": "pakoyoidis",
+    "date": "2026-12-11",
+    "time": "21:00:41",
+    "startTime": "21:00",
+    "endTime": "00:48",
+    "duration": 13705,
+    "durationStr": "3.8 小时",
+    "srt": "/data/streams/izayoi/2026_12_11_21_00_41/录制-1741667419-20261211-210041-965-pakoyoidis_merged.srt",
+    "xml": "/data/streams/izayoi/2026_12_11_21_00_41/录制-1741667419-20261211-210041-965-pakoyoidis_merged.xml",
+    "cover": "/data/streams/izayoi/2026_12_11_21_00_41/录制-1741667419-20261211-210041-965-pakoyoidis.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_11_21_00_41/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_11_21_00_41/录制-1741667419-20261211-210041-965-pakoyoidis_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_11_08_28_30",
+    "title": "来看看TGA！",
+    "date": "2026-12-11",
+    "time": "08:28:30",
+    "startTime": "08:28",
+    "endTime": "12:36",
+    "duration": 14905,
+    "durationStr": "4.1 小时",
+    "srt": "/data/streams/izayoi/2026_12_11_08_28_30/录制-1741667419-20261211-082830-665-来看看TGA！.srt",
+    "xml": "/data/streams/izayoi/2026_12_11_08_28_30/录制-1741667419-20261211-082830-665-来看看TGA！.xml",
+    "cover": "/data/streams/izayoi/2026_12_11_08_28_30/录制-1741667419-20261211-082830-665-来看看TGA！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_11_08_28_30/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_11_08_28_30/录制-1741667419-20261211-082830-665-来看看TGA！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_10_20_09_16",
     "title": "姐三个来打一下王者！",
     "date": "2026-12-10",
