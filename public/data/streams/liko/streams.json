@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_12_20_11_22",
+    "title": "被窝一下",
+    "date": "2026-12-12",
+    "time": "20:11:22",
+    "startTime": "20:11",
+    "endTime": "23:29",
+    "duration": 11891,
+    "durationStr": "3.3 小时",
+    "srt": "/data/streams/liko/2026_12_12_20_11_22/录制-1713548468-20261212-201122-438-被窝一下_merged.srt",
+    "xml": "/data/streams/liko/2026_12_12_20_11_22/录制-1713548468-20261212-201122-438-被窝一下_merged.xml",
+    "cover": "/data/streams/liko/2026_12_12_20_11_22/录制-1713548468-20261212-201122-438-被窝一下.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_12_20_11_22/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_12_20_11_22/录制-1713548468-20261212-201122-438-被窝一下_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_12_11_17_01",
+    "title": "被窝一下",
+    "date": "2026-12-12",
+    "time": "11:17:01",
+    "startTime": "11:17",
+    "endTime": "14:37",
+    "duration": 12018,
+    "durationStr": "3.3 小时",
+    "srt": "/data/streams/liko/2026_12_12_11_17_01/录制-1713548468-20261212-111701-100-啵啵一下！.srt",
+    "xml": "/data/streams/liko/2026_12_12_11_17_01/录制-1713548468-20261212-111701-100-啵啵一下！.xml",
+    "cover": "/data/streams/liko/2026_12_12_11_17_01/录制-1713548468-20261212-111701-100-啵啵一下！.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_12_11_17_01/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_12_11_17_01/录制-1713548468-20261212-111701-100-啵啵一下！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_11_20_06_52",
     "title": "逆转裁判2",
     "date": "2026-12-11",

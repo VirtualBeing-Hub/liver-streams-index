@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_12_20_02_12",
+    "title": "【3D】综艺运动会",
+    "date": "2026-12-12",
+    "time": "20:02:12",
+    "startTime": "20:02",
+    "endTime": "22:11",
+    "duration": 7743,
+    "durationStr": "2.2 小时",
+    "srt": "/data/streams/nightin/2026_12_12_20_02_12/录制-24872476-20261212-200212-004-【3D】综艺运动会.srt",
+    "xml": "/data/streams/nightin/2026_12_12_20_02_12/录制-24872476-20261212-200212-004-【3D】综艺运动会.xml",
+    "cover": "/data/streams/nightin/2026_12_12_20_02_12/录制-24872476-20261212-200212-004-【3D】综艺运动会.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_12_20_02_12/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_12_20_02_12/录制-24872476-20261212-200212-004-【3D】综艺运动会_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_12_14_11_15",
+    "title": "悲之海继续！！！",
+    "date": "2026-12-12",
+    "time": "14:11:15",
+    "startTime": "14:11",
+    "endTime": "16:47",
+    "duration": 9416,
+    "durationStr": "2.6 小时",
+    "srt": "/data/streams/nightin/2026_12_12_14_11_15/录制-24872476-20261212-141115-402-悲之海继续！！！.srt",
+    "xml": "/data/streams/nightin/2026_12_12_14_11_15/录制-24872476-20261212-141115-402-悲之海继续！！！.xml",
+    "cover": "/data/streams/nightin/2026_12_12_14_11_15/录制-24872476-20261212-141115-402-悲之海继续！！！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_12_14_11_15/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_12_14_11_15/录制-24872476-20261212-141115-402-悲之海继续！！！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_11_21_17_52",
     "title": "杂谈静候海悲丝！",
     "date": "2026-12-11",

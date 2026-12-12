@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-10T20:01:24.712Z",
+  "generatedAt": "2026-12-12T20:00:24.622Z",
   "sessions": [
+    {
+      "id": "6613731e8e4002a299d8ac4d665e2de32e9523b11ebfd8cfdd1d2d56067207b1",
+      "recordedAt": "2026-12-12 20:13:28",
+      "title": "陪你这个猪过周六！_merged",
+      "complete": false
+    },
+    {
+      "id": "877401965eade23477eed3c8415dbd956e5e2493b6bc874160818eba221e780b",
+      "recordedAt": "2026-12-12 14:30:57",
+      "title": "陪你这个猪过周六下午！",
+      "complete": true
+    },
     {
       "id": "7e5d243618ac06deb7f65c69b8fdd9a10f11a9a4f6366f2e604c9ef6e20ff8d6",
       "recordedAt": "2026-12-10 20:11:33",
@@ -376,28 +388,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d:activity-1",
-      "sessionId": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d",
-      "name": "Die With A Smile",
-      "start": 2251,
-      "end": 2390,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": null
-    },
-    {
-      "id": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d:activity-2",
-      "sessionId": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d",
-      "name": "彩云之南",
-      "start": 3473,
-      "end": 3515,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": null
-    },
     {
       "id": "a8db2d53f520b92dbe5d658e6a907a82cb85e48670617622a8b22835e748dc04:activity-1",
       "sessionId": "a8db2d53f520b92dbe5d658e6a907a82cb85e48670617622a8b22835e748dc04",
@@ -1600,6 +1590,28 @@
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1Gu4V6ZE2q/?p=2"
       }
+    },
+    {
+      "id": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d:activity-1",
+      "sessionId": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d",
+      "name": "Die With A Smile",
+      "start": 2251,
+      "end": 2390,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d:activity-2",
+      "sessionId": "465a550a0ed7506116e721501ae993270a96c37733cf99b94c7ff5f02b8aa34d",
+      "name": "彩云之南",
+      "start": 3473,
+      "end": 3515,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
     }
   ]
 }
