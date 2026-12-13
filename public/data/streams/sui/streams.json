@@ -1,7 +1,7 @@
 [
   {
     "id": "2026_12_12_20_13_28",
-    "title": "陪你这个猪过周六！",
+    "title": "陪你这个猪过周日下午！",
     "date": "2026-12-12",
     "time": "20:13:28",
     "startTime": "20:13",
@@ -15,7 +15,74 @@
     "images": [
       "/data/streams/sui/2026_12_12_20_13_28/录制-25788785-20261212-201328-158-陪你这个猪过周六！_merged_COMIC_FACTORY.png",
       "/data/streams/sui/2026_12_12_20_13_28/录制-25788785-20261212-201328-158-陪你这个猪过周六！_merged_SCREENSHOTS.jpg"
-    ]
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌，并同步观看电影《某种物质》",
+      "songs": [
+        {
+          "name": "WHITE ALBUM",
+          "start": 4140,
+          "end": 4169
+        },
+        {
+          "name": "WHITE ALBUM",
+          "start": 4284,
+          "end": 4551
+        },
+        {
+          "name": "未识别歌名",
+          "start": 15138,
+          "end": 15158
+        },
+        {
+          "name": "黑猫",
+          "start": 15451,
+          "end": 15702
+        }
+      ],
+      "games": [],
+      "watch": [
+        {
+          "name": "某种物质",
+          "start": 5914,
+          "end": 14675,
+          "clips": [
+            {
+              "bvid": "BV1MuyuzPEMt",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1MuyuzPEMt/?p=1"
+            }
+          ]
+        }
+      ],
+      "other": [
+        {
+          "name": "VR家用3D动捕"
+        },
+        {
+          "name": "游戏区与直播推广"
+        },
+        {
+          "name": "测血糖和牛轧糖"
+        },
+        {
+          "name": "热门歌曲评价"
+        },
+        {
+          "name": "旅行与陌生城市"
+        },
+        {
+          "name": "主播Speed与TGA"
+        },
+        {
+          "name": "无限大预约商单"
+        },
+        {
+          "name": "观众建议与沟通"
+        }
+      ],
+      "generatedAt": "2026-12-12T20:04:25.217Z"
+    }
   },
   {
     "id": "2026_12_12_14_30_57",
@@ -39,7 +106,15 @@
       "songs": [],
       "games": [
         {
-          "name": "数独"
+          "name": "数独",
+          "clips": [
+            {
+              "bvid": "BV1TgyuzYEGK",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1TgyuzYEGK/?p=1",
+              "title": "数独 第01集｜五颗星数独题 2026-12-12"
+            }
+          ]
         }
       ],
       "watch": [],
