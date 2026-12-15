@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-14T20:01:01.604Z",
+  "generatedAt": "2026-12-15T20:00:58.320Z",
   "sessions": [
+    {
+      "id": "9e112567c7ff844b23c3ba6dfbee58614747621178d2e2c1e44b15e1e3eeb379",
+      "recordedAt": "2026-12-15 20:27:23",
+      "title": "陪你这个猪过周二！",
+      "complete": true
+    },
     {
       "id": "abac1db32aaf2bcddca534958280f86ce6a8fab90d8632385ac3a8954933f3e0",
       "recordedAt": "2026-12-14 20:24:19",
