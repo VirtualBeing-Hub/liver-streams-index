@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-15T20:00:58.320Z",
+  "generatedAt": "2026-12-16T20:00:54.813Z",
   "sessions": [
+    {
+      "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
+      "recordedAt": "2026-12-16 22:24:29",
+      "title": "煮你这个猪的周三！",
+      "complete": true
+    },
     {
       "id": "9e112567c7ff844b23c3ba6dfbee58614747621178d2e2c1e44b15e1e3eeb379",
       "recordedAt": "2026-12-15 20:27:23",
@@ -1158,6 +1164,72 @@
       "performance": "fragment",
       "confirmed": false,
       "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-1",
+      "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
+      "name": "最幸运的人",
+      "start": 2570.088,
+      "end": 2934,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-2",
+      "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
+      "name": null,
+      "start": 3263.44,
+      "end": 3543,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-3",
+      "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
+      "name": "岁月成悲",
+      "start": 3738.809,
+      "end": 4017,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-4",
+      "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
+      "name": null,
+      "start": 4300.119,
+      "end": 4512,
+      "performance": "fragment",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-5",
+      "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
+      "name": null,
+      "start": 4701.13,
+      "end": 5001,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-6",
+      "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
+      "name": null,
+      "start": 5059.684,
+      "end": 5276,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
       "clip": null
     },
     {
