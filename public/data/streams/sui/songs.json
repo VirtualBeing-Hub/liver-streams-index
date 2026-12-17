@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-16T20:00:54.813Z",
+  "generatedAt": "2026-12-17T20:00:40.917Z",
   "sessions": [
     {
       "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
@@ -1175,18 +1175,26 @@
       "performance": "full",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1XKmRzCEF8",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1XKmRzCEF8/?p=1"
+      }
     },
     {
       "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-2",
       "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
-      "name": null,
+      "name": "雛鳥",
       "start": 3263.44,
       "end": 3543,
       "performance": "full",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1XKmRzCEF8",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1XKmRzCEF8/?p=2"
+      }
     },
     {
       "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-3",
@@ -1197,40 +1205,56 @@
       "performance": "full",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1XKmRzCEF8",
+        "part": 3,
+        "url": "https://www.bilibili.com/video/BV1XKmRzCEF8/?p=3"
+      }
     },
     {
       "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-4",
       "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
-      "name": null,
+      "name": "Time Machine",
       "start": 4300.119,
       "end": 4512,
       "performance": "fragment",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1XKmRzCEF8",
+        "part": 4,
+        "url": "https://www.bilibili.com/video/BV1XKmRzCEF8/?p=4"
+      }
     },
     {
       "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-5",
       "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
-      "name": null,
+      "name": "For フルーツバスケット",
       "start": 4701.13,
       "end": 5001,
       "performance": "full",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1XKmRzCEF8",
+        "part": 5,
+        "url": "https://www.bilibili.com/video/BV1XKmRzCEF8/?p=5"
+      }
     },
     {
       "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8:activity-6",
       "sessionId": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
-      "name": null,
+      "name": "From The Start",
       "start": 5059.684,
       "end": 5276,
       "performance": "full",
       "confirmed": true,
       "boundariesConfirmed": true,
-      "clip": null
+      "clip": {
+        "bvid": "BV1XKmRzCEF8",
+        "part": 6,
+        "url": "https://www.bilibili.com/video/BV1XKmRzCEF8/?p=6"
+      }
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",
