@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-17T20:00:40.917Z",
+  "generatedAt": "2026-12-18T20:00:46.046Z",
   "sessions": [
+    {
+      "id": "c9d115a138e827c3733005f0eb0d14030c71447a8ec44921ae5510778f766a2f",
+      "recordedAt": "2026-12-18 20:12:33",
+      "title": "陪你这个猪过周五！_merged",
+      "complete": true
+    },
     {
       "id": "6c22a1b7fb08b6f2cac42c60b01036889d22c361818f726b55bddf247fb7e5d8",
       "recordedAt": "2026-12-16 22:24:29",
@@ -1254,6 +1260,36 @@
         "bvid": "BV1XKmRzCEF8",
         "part": 6,
         "url": "https://www.bilibili.com/video/BV1XKmRzCEF8/?p=6"
+      }
+    },
+    {
+      "id": "c9d115a138e827c3733005f0eb0d14030c71447a8ec44921ae5510778f766a2f:activity-2",
+      "sessionId": "c9d115a138e827c3733005f0eb0d14030c71447a8ec44921ae5510778f766a2f",
+      "name": "不可思議のカルテ",
+      "start": 12655,
+      "end": 12926,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1Y7UvztEbS",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1Y7UvztEbS/?p=1"
+      }
+    },
+    {
+      "id": "c9d115a138e827c3733005f0eb0d14030c71447a8ec44921ae5510778f766a2f:activity-3",
+      "sessionId": "c9d115a138e827c3733005f0eb0d14030c71447a8ec44921ae5510778f766a2f",
+      "name": "十年",
+      "start": 13314,
+      "end": 13605,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1Y7UvztEbS",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1Y7UvztEbS/?p=2"
       }
     },
     {
