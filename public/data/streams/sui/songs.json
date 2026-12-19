@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-18T20:00:46.046Z",
+  "generatedAt": "2026-12-19T20:00:43.786Z",
   "sessions": [
+    {
+      "id": "7f18ca38fa21a54746f96ed0f2ab69fae8a5b7265e1f90d845c758bfda433a31",
+      "recordedAt": "2026-12-19 20:33:46",
+      "title": "陪你这个猪过周六！唱聊",
+      "complete": true
+    },
+    {
+      "id": "3181a58b4881897520bc12e94419879804152b235965480a570a6cd56d525d1c",
+      "recordedAt": "2026-12-19 14:21:34",
+      "title": "陪你这个猪过周六下午！唱唱聊聊",
+      "complete": true
+    },
     {
       "id": "c9d115a138e827c3733005f0eb0d14030c71447a8ec44921ae5510778f766a2f",
       "recordedAt": "2026-12-18 20:12:33",
@@ -424,28 +436,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd:activity-1",
-      "sessionId": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd",
-      "name": "等你下课",
-      "start": 1107,
-      "end": 1116,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": null
-    },
-    {
-      "id": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd:activity-2",
-      "sessionId": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd",
-      "name": "富士山下",
-      "start": 13341,
-      "end": 13499,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": null
-    },
     {
       "id": "2bbba61e53a1050193af182a99f55823cb40f196799aa6833442556d2f40c709:activity-3",
       "sessionId": "2bbba61e53a1050193af182a99f55823cb40f196799aa6833442556d2f40c709",
@@ -1293,6 +1283,21 @@
       }
     },
     {
+      "id": "3181a58b4881897520bc12e94419879804152b235965480a570a6cd56d525d1c:activity-2",
+      "sessionId": "3181a58b4881897520bc12e94419879804152b235965480a570a6cd56d525d1c",
+      "name": "兰亭序",
+      "start": 5544.869,
+      "end": 5844,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV179U5zVE9F",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV179U5zVE9F/?p=1"
+      }
+    },
+    {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",
       "sessionId": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22",
       "name": "泡泡",
@@ -1856,6 +1861,28 @@
         "part": 3,
         "url": "https://www.bilibili.com/video/BV1hKW16uEhx/?p=3"
       }
+    },
+    {
+      "id": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd:activity-1",
+      "sessionId": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd",
+      "name": "等你下课",
+      "start": 1107,
+      "end": 1116,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
+    },
+    {
+      "id": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd:activity-2",
+      "sessionId": "e3bce16d5189f2db4f986d7ecfc820ad3c4ef416a73b8ef05990389e03455efd",
+      "name": "富士山下",
+      "start": 13341,
+      "end": 13499,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
     }
   ]
 }
