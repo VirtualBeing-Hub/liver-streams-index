@@ -1,7 +1,41 @@
 [
   {
+    "id": "2026_12_20_21_04_36",
+    "title": "⭐三魂巡礼!⭐",
+    "date": "2026-12-20",
+    "time": "21:04:36",
+    "startTime": "21:04",
+    "endTime": "01:15",
+    "duration": 15106,
+    "durationStr": "4.2 小时",
+    "srt": "/data/streams/chu2u/2026_12_20_21_04_36/录制-1727074031-20261220-210436-152-⭐三魂巡礼!⭐.srt",
+    "xml": "/data/streams/chu2u/2026_12_20_21_04_36/录制-1727074031-20261220-210436-152-⭐三魂巡礼!⭐.xml",
+    "cover": "/data/streams/chu2u/2026_12_20_21_04_36/录制-1727074031-20261220-210436-152-⭐三魂巡礼!⭐.cover.jpg",
+    "highlights": "/data/streams/chu2u/2026_12_20_21_04_36/highlights.md",
+    "images": [
+      "/data/streams/chu2u/2026_12_20_21_04_36/录制-1727074031-20261220-210436-152-⭐三魂巡礼!⭐_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_20_15_00_31",
+    "title": "⭐悠哉pokopia⭐",
+    "date": "2026-12-20",
+    "time": "15:00:31",
+    "startTime": "15:00",
+    "endTime": "18:24",
+    "duration": 12282,
+    "durationStr": "3.4 小时",
+    "srt": "/data/streams/chu2u/2026_12_20_15_00_31/录制-1727074031-20261220-150031-747-⭐悠哉pokopia⭐.srt",
+    "xml": "/data/streams/chu2u/2026_12_20_15_00_31/录制-1727074031-20261220-150031-747-⭐悠哉pokopia⭐.xml",
+    "cover": "/data/streams/chu2u/2026_12_20_15_00_31/录制-1727074031-20261220-150031-747-⭐悠哉pokopia⭐.cover.jpg",
+    "highlights": "/data/streams/chu2u/2026_12_20_15_00_31/highlights.md",
+    "images": [
+      "/data/streams/chu2u/2026_12_20_15_00_31/录制-1727074031-20261220-150031-747-⭐悠哉pokopia⭐_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_11_22_00_52",
-    "title": "⭐啾来杂谈!⭐",
+    "title": "⭐三魂巡礼!⭐",
     "date": "2026-12-11",
     "time": "22:00:52",
     "startTime": "22:00",

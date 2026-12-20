@@ -1,7 +1,24 @@
 [
   {
+    "id": "2026_12_20_16_35_12",
+    "title": "铲比赛！",
+    "date": "2026-12-20",
+    "time": "16:35:12",
+    "startTime": "16:35",
+    "endTime": "03:23",
+    "duration": 38882,
+    "durationStr": "10.8 小时",
+    "srt": "/data/streams/nana7mi/2026_12_20_16_35_12/录制-21452505-20261220-163512-733-铲比赛！_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_12_20_16_35_12/录制-21452505-20261220-163512-733-铲比赛！_merged.xml",
+    "cover": "/data/streams/nana7mi/2026_12_20_16_35_12/录制-21452505-20261220-163512-733-铲比赛！.cover.jpg",
+    "highlights": "/data/streams/nana7mi/2026_12_20_16_35_12/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_20_16_35_12/录制-21452505-20261220-163512-733-铲比赛！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_12_17_59_39",
-    "title": "金铲铲比赛选秀奥",
+    "title": "铲比赛！",
     "date": "2026-12-12",
     "time": "17:59:39",
     "startTime": "17:59",

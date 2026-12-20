@@ -1,7 +1,24 @@
 [
   {
+    "id": "2026_12_20_13_02_55",
+    "title": "枝中午",
+    "date": "2026-12-20",
+    "time": "13:02:55",
+    "startTime": "13:02",
+    "endTime": "17:03",
+    "duration": 14461,
+    "durationStr": "4.0 小时",
+    "srt": "/data/streams/sumire/2026_12_20_13_02_55/录制-1727076670-20261220-130255-299-枝中午_merged.srt",
+    "xml": "/data/streams/sumire/2026_12_20_13_02_55/录制-1727076670-20261220-130255-299-枝中午_merged.xml",
+    "cover": "/data/streams/sumire/2026_12_20_13_02_55/录制-1727076670-20261220-130255-299-枝中午.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_20_13_02_55/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_20_13_02_55/录制-1727076670-20261220-130255-299-枝中午_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_11_22_00_51",
-    "title": "沪上枝枝",
+    "title": "虚虚的歌",
     "date": "2026-12-11",
     "time": "22:00:51",
     "startTime": "22:00",

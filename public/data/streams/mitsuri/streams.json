@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026_12_20_21_28_19",
+    "title": "师徒杯我冲！！",
+    "date": "2026-12-20",
+    "time": "21:28:19",
+    "startTime": "21:28",
+    "endTime": "03:56",
+    "duration": 23328,
+    "durationStr": "6.5 小时",
+    "srt": null,
+    "xml": "/data/streams/mitsuri/2026_12_20_21_28_19/录制-1967216004-20261220-212819-968-师徒杯我冲！！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_20_21_28_19/录制-1967216004-20261220-212819-968-师徒杯我冲！！.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_12_20_15_12_55",
+    "title": "师徒杯我冲啊！！",
+    "date": "2026-12-20",
+    "time": "15:12:55",
+    "startTime": "15:12",
+    "endTime": "20:40",
+    "duration": 19699,
+    "durationStr": "5.5 小时",
+    "srt": "/data/streams/mitsuri/2026_12_20_15_12_55/录制-1967216004-20261220-151255-444-嘟嘟摸鱼！！_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_20_15_12_55/录制-1967216004-20261220-151255-444-嘟嘟摸鱼！！_merged.xml",
+    "cover": "/data/streams/mitsuri/2026_12_20_15_12_55/录制-1967216004-20261220-151255-444-嘟嘟摸鱼！！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_20_15_12_55/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_20_15_12_55/录制-1967216004-20261220-151255-444-嘟嘟摸鱼！！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_20_03_32_39",
     "title": "师徒杯训练！！",
     "date": "2026-12-19",
@@ -13,6 +45,23 @@
     "cover": "/data/streams/mitsuri/2026_12_20_03_32_39/录制-1967216004-20261220-033239-679-师徒杯训练！！.cover.jpg",
     "highlights": "",
     "images": []
+  },
+  {
+    "id": "2026_12_19_17_12_21",
+    "title": "师徒杯训练！！",
+    "date": "2026-12-19",
+    "time": "17:12:21",
+    "startTime": "17:12",
+    "endTime": "04:03",
+    "duration": 39101,
+    "durationStr": "10.9 小时",
+    "srt": "/data/streams/mitsuri/2026_12_19_17_12_21/录制-1967216004-20261219-171221-561-师徒杯训练！！_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_19_17_12_21/录制-1967216004-20261219-171221-561-师徒杯训练！！_merged.xml",
+    "cover": "/data/streams/mitsuri/2026_12_19_17_12_21/录制-1967216004-20261219-171221-561-师徒杯训练！！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_19_17_12_21/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_19_17_12_21/录制-1967216004-20261219-171221-561-师徒杯训练！！_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_12_19_18_31",
