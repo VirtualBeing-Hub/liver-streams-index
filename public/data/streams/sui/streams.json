@@ -1,5 +1,86 @@
 [
   {
+    "id": "2026_12_21_20_39_08",
+    "title": "陪你这个猪过周一！歌杂",
+    "date": "2026-12-21",
+    "time": "20:39:08",
+    "startTime": "20:39",
+    "endTime": "01:27",
+    "duration": 17293,
+    "durationStr": "4.8 小时",
+    "srt": "/data/streams/sui/2026_12_21_20_39_08/录制-25788785-20261221-203908-604-陪你这个猪过周一！歌杂.live.srt",
+    "xml": "/data/streams/sui/2026_12_21_20_39_08/录制-25788785-20261221-203908-604-陪你这个猪过周一！歌杂.xml",
+    "cover": "/data/streams/sui/2026_12_21_20_39_08/录制-25788785-20261221-203908-604-陪你这个猪过周一！歌杂.cover.jpg",
+    "highlights": "/data/streams/sui/2026_12_21_20_39_08/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_21_20_39_08/录制-25788785-20261221-203908-604-陪你这个猪过周一！歌杂_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_21_20_39_08/录制-25788785-20261221-203908-604-陪你这个猪过周一！歌杂_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌、玩《影之刃零》，看《三体》视频",
+      "songs": [
+        {
+          "name": "退后",
+          "start": 5964.92,
+          "end": 6259,
+          "clips": [
+            {
+              "bvid": "BV1qFSAzCERq",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1qFSAzCERq/?p=1"
+            }
+          ]
+        },
+        {
+          "name": "暗号",
+          "start": 6526.981,
+          "end": 6822,
+          "clips": [
+            {
+              "bvid": "BV1qFSAzCERq",
+              "part": 2,
+              "url": "https://www.bilibili.com/video/BV1qFSAzCERq/?p=2"
+            }
+          ]
+        }
+      ],
+      "games": [
+        {
+          "name": "影之刃零"
+        }
+      ],
+      "watch": [
+        {
+          "name": "三体"
+        }
+      ],
+      "other": [
+        {
+          "name": "转场设计与画质"
+        },
+        {
+          "name": "奈雪蛋挞口感"
+        },
+        {
+          "name": "朋友圈集赞"
+        },
+        {
+          "name": "佳佳靠近取暖"
+        },
+        {
+          "name": "联动游戏组队"
+        },
+        {
+          "name": "奶龙表情包"
+        },
+        {
+          "name": "游戏探索与打斗"
+        }
+      ],
+      "generatedAt": "2026-12-21T17:40:34.114Z"
+    }
+  },
+  {
     "id": "2026_12_20_20_44_10",
     "title": "陪你这个猪过周日！",
     "date": "2026-12-20",
@@ -21,7 +102,15 @@
       "songs": [],
       "games": [
         {
-          "name": "奥日2"
+          "name": "奥日2",
+          "clips": [
+            {
+              "bvid": "BV1RwSczeEFK",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1RwSczeEFK/?p=1",
+              "title": "奥日2 第05集｜史雷克、高处并寻找左侧道路 2026-12-20"
+            }
+          ]
         }
       ],
       "watch": [

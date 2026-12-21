@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_21_18_52_46",
+    "title": "小鼠打一打lol^^",
+    "date": "2026-12-21",
+    "time": "18:52:46",
+    "startTime": "18:52",
+    "endTime": "23:59",
+    "duration": 18438,
+    "durationStr": "5.1 小时",
+    "srt": "/data/streams/harei/2026_12_21_18_52_46/录制-1820703922-20261221-185246-743-今天铲子淘汰赛TT_merged.srt",
+    "xml": "/data/streams/harei/2026_12_21_18_52_46/录制-1820703922-20261221-185246-743-今天铲子淘汰赛TT_merged.xml",
+    "cover": "/data/streams/harei/2026_12_21_18_52_46/录制-1820703922-20261221-185246-743-今天铲子淘汰赛TT.cover.jpg",
+    "highlights": "/data/streams/harei/2026_12_21_18_52_46/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_12_21_18_52_46/录制-1820703922-20261221-185246-743-今天铲子淘汰赛TT_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_20_22_04_52",
     "title": "小鼠聊会儿^^",
     "date": "2026-12-20",

@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-20T20:00:53.774Z",
+  "generatedAt": "2026-12-21T20:01:53.282Z",
   "sessions": [
+    {
+      "id": "a6cf5a68addd7a5b3fb936f29e98bfa8bac64400fe14ddd1157253c9c0f5569b",
+      "recordedAt": "2026-12-21 20:39:08",
+      "title": "陪你这个猪过周一！歌杂",
+      "complete": true
+    },
     {
       "id": "4d771d4aa4541be23cac0f89101484fd2503075b3495b62d6e5ffb6cd43103bd",
       "recordedAt": "2026-12-20 20:44:10",
@@ -1297,6 +1303,36 @@
       "confirmed": true,
       "boundariesConfirmed": true,
       "clip": null
+    },
+    {
+      "id": "a6cf5a68addd7a5b3fb936f29e98bfa8bac64400fe14ddd1157253c9c0f5569b:activity-1",
+      "sessionId": "a6cf5a68addd7a5b3fb936f29e98bfa8bac64400fe14ddd1157253c9c0f5569b",
+      "name": "退后",
+      "start": 5964.92,
+      "end": 6259,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1qFSAzCERq",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1qFSAzCERq/?p=1"
+      }
+    },
+    {
+      "id": "a6cf5a68addd7a5b3fb936f29e98bfa8bac64400fe14ddd1157253c9c0f5569b:activity-2",
+      "sessionId": "a6cf5a68addd7a5b3fb936f29e98bfa8bac64400fe14ddd1157253c9c0f5569b",
+      "name": "暗号",
+      "start": 6526.981,
+      "end": 6822,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1qFSAzCERq",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1qFSAzCERq/?p=2"
+      }
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",

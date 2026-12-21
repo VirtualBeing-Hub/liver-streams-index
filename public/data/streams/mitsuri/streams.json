@@ -1,18 +1,54 @@
 [
   {
+    "id": "2026_12_21_21_00_35",
+    "title": "训练赛！！",
+    "date": "2026-12-21",
+    "time": "21:00:35",
+    "startTime": "21:00",
+    "endTime": "03:05",
+    "duration": 21950,
+    "durationStr": "6.1 小时",
+    "srt": "/data/streams/mitsuri/2026_12_21_21_00_35/录制-1967216004-20261221-210035-546-训练赛！！_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_21_21_00_35/录制-1967216004-20261221-210035-546-训练赛！！_merged.xml",
+    "cover": "/data/streams/mitsuri/2026_12_21_21_00_35/录制-1967216004-20261221-210035-546-训练赛！！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_21_21_00_35/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_21_21_00_35/录制-1967216004-20261221-210035-546-训练赛！！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_21_18_02_20",
+    "title": "通勤歌台！！",
+    "date": "2026-12-21",
+    "time": "18:02:20",
+    "startTime": "18:02",
+    "endTime": "20:31",
+    "duration": 8970,
+    "durationStr": "2.5 小时",
+    "srt": "/data/streams/mitsuri/2026_12_21_18_02_20/录制-1967216004-20261221-180220-332-通勤歌台！！.srt",
+    "xml": "/data/streams/mitsuri/2026_12_21_18_02_20/录制-1967216004-20261221-180220-332-通勤歌台！！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_21_18_02_20/录制-1967216004-20261221-180220-332-通勤歌台！！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_21_18_02_20/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_21_18_02_20/录制-1967216004-20261221-180220-332-通勤歌台！！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_20_21_28_19",
     "title": "师徒杯我冲！！",
     "date": "2026-12-20",
     "time": "21:28:19",
     "startTime": "21:28",
-    "endTime": "03:56",
-    "duration": 23328,
-    "durationStr": "6.5 小时",
-    "srt": null,
-    "xml": "/data/streams/mitsuri/2026_12_20_21_28_19/录制-1967216004-20261220-212819-968-师徒杯我冲！！.xml",
+    "endTime": "04:49",
+    "duration": 26499,
+    "durationStr": "7.4 小时",
+    "srt": "/data/streams/mitsuri/2026_12_20_21_28_19/录制-1967216004-20261220-212819-968-师徒杯我冲！！_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_20_21_28_19/录制-1967216004-20261220-212819-968-师徒杯我冲！！_merged.xml",
     "cover": "/data/streams/mitsuri/2026_12_20_21_28_19/录制-1967216004-20261220-212819-968-师徒杯我冲！！.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/mitsuri/2026_12_20_21_28_19/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_20_21_28_19/录制-1967216004-20261220-212819-968-师徒杯我冲！！_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_20_15_12_55",

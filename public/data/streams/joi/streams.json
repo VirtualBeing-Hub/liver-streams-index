@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_21_21_57_48",
+    "title": "困困夜行电台zzZ",
+    "date": "2026-12-21",
+    "time": "21:57:48",
+    "startTime": "21:57",
+    "endTime": "00:51",
+    "duration": 10493,
+    "durationStr": "2.9 小时",
+    "srt": "/data/streams/joi/2026_12_21_21_57_48/录制-21484828-20261221-215748-289-困困夜行电台zzZ_merged.srt",
+    "xml": "/data/streams/joi/2026_12_21_21_57_48/录制-21484828-20261221-215748-289-困困夜行电台zzZ_merged.xml",
+    "cover": "/data/streams/joi/2026_12_21_21_57_48/录制-21484828-20261221-215748-289-困困夜行电台zzZ.cover.jpg",
+    "highlights": "/data/streams/joi/2026_12_21_21_57_48/highlights.md",
+    "images": [
+      "/data/streams/joi/2026_12_21_21_57_48/录制-21484828-20261221-215748-289-困困夜行电台zzZ_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_20_20_02_47",
     "title": "芙娅之魂米帕轴 试试三魂巡礼",
     "date": "2026-12-20",
