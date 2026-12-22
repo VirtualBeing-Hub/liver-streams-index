@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-21T20:01:53.282Z",
+  "generatedAt": "2026-12-22T20:01:58.487Z",
   "sessions": [
+    {
+      "id": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68",
+      "recordedAt": "2026-12-22 20:12:26",
+      "title": "陪你这个猪过周二！歌杂",
+      "complete": true
+    },
     {
       "id": "a6cf5a68addd7a5b3fb936f29e98bfa8bac64400fe14ddd1157253c9c0f5569b",
       "recordedAt": "2026-12-21 20:39:08",
@@ -1332,6 +1338,36 @@
         "bvid": "BV1qFSAzCERq",
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1qFSAzCERq/?p=2"
+      }
+    },
+    {
+      "id": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68:activity-1",
+      "sessionId": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68",
+      "name": "半句再见",
+      "start": 4370,
+      "end": 4655,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1i4UCzWEXT",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1i4UCzWEXT/?p=1"
+      }
+    },
+    {
+      "id": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68:activity-2",
+      "sessionId": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68",
+      "name": "莉莉安",
+      "start": 4797.89,
+      "end": 5211,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1i4UCzWEXT",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1i4UCzWEXT/?p=2"
       }
     },
     {

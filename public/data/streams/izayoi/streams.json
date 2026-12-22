@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_22_20_08_50",
+    "title": "联动一下！",
+    "date": "2026-12-22",
+    "time": "20:08:50",
+    "startTime": "20:08",
+    "endTime": "23:53",
+    "duration": 13512,
+    "durationStr": "3.8 小时",
+    "srt": "/data/streams/izayoi/2026_12_22_20_08_50/录制-1741667419-20261222-200850-109-联动一下！_merged.srt",
+    "xml": "/data/streams/izayoi/2026_12_22_20_08_50/录制-1741667419-20261222-200850-109-联动一下！_merged.xml",
+    "cover": "/data/streams/izayoi/2026_12_22_20_08_50/录制-1741667419-20261222-200850-109-联动一下！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_22_20_08_50/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_22_20_08_50/录制-1741667419-20261222-200850-109-联动一下！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_21_20_59_28",
     "title": "1616我们喜浣你",
     "date": "2026-12-21",

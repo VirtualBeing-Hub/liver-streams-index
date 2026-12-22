@@ -1,5 +1,93 @@
 [
   {
+    "id": "2026_12_22_20_12_26",
+    "title": "陪你这个猪过周二！歌杂",
+    "date": "2026-12-22",
+    "time": "20:12:26",
+    "startTime": "20:12",
+    "endTime": "01:22",
+    "duration": 18659,
+    "durationStr": "5.2 小时",
+    "srt": "/data/streams/sui/2026_12_22_20_12_26/录制-25788785-20261222-201226-942-陪你这个猪过周二！歌杂.live.srt",
+    "xml": "/data/streams/sui/2026_12_22_20_12_26/录制-25788785-20261222-201226-942-陪你这个猪过周二！歌杂.xml",
+    "cover": "/data/streams/sui/2026_12_22_20_12_26/录制-25788785-20261222-201226-942-陪你这个猪过周二！歌杂.cover.jpg",
+    "highlights": "/data/streams/sui/2026_12_22_20_12_26/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_22_20_12_26/录制-25788785-20261222-201226-942-陪你这个猪过周二！歌杂_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_22_20_12_26/录制-25788785-20261222-201226-942-陪你这个猪过周二！歌杂_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌、玩《锈湖：根源》",
+      "songs": [
+        {
+          "name": "半句再见",
+          "start": 4370,
+          "end": 4655,
+          "clips": [
+            {
+              "bvid": "BV1i4UCzWEXT",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1i4UCzWEXT/?p=1"
+            }
+          ]
+        },
+        {
+          "name": "莉莉安",
+          "start": 4797.89,
+          "end": 5211,
+          "clips": [
+            {
+              "bvid": "BV1i4UCzWEXT",
+              "part": 2,
+              "url": "https://www.bilibili.com/video/BV1i4UCzWEXT/?p=2"
+            }
+          ]
+        }
+      ],
+      "games": [
+        {
+          "name": "锈湖：根源",
+          "clips": [
+            {
+              "bvid": "BV1gsU2zpEhc",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1gsU2zpEhc/?p=1",
+              "title": "锈湖：根源 第01集｜开场旁白与詹姆斯继承叔叔遗产、戒指与后续、寻找M形星图 2026-12-22"
+            }
+          ]
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "圣诞企划与投稿方式"
+        },
+        {
+          "name": "AI工具与额度"
+        },
+        {
+          "name": "空调遥控器和冬季取暖"
+        },
+        {
+          "name": "体重与饮食"
+        },
+        {
+          "name": "健身环和瑜伽"
+        },
+        {
+          "name": "锈湖系列选作"
+        },
+        {
+          "name": "锈湖解谜进度"
+        },
+        {
+          "name": "注册邮箱与邮件测试"
+        }
+      ],
+      "generatedAt": "2026-12-22T17:46:05.067Z"
+    }
+  },
+  {
     "id": "2026_12_21_20_39_08",
     "title": "陪你这个猪过周一！歌杂",
     "date": "2026-12-21",

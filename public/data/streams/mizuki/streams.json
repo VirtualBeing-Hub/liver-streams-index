@@ -1,5 +1,143 @@
 [
   {
+    "id": "2026_12_22_20_05_15",
+    "title": "【277】⭐你是谁",
+    "date": "2026-12-22",
+    "time": "20:05:15",
+    "startTime": "20:05",
+    "endTime": "00:37",
+    "duration": 16337,
+    "durationStr": "4.5 小时",
+    "srt": "/data/streams/mizuki/2026_12_22_20_05_15/录制-30655190-20261222-200515-763-【277】⭐你是谁_merged.srt",
+    "xml": "/data/streams/mizuki/2026_12_22_20_05_15/录制-30655190-20261222-200515-763-【277】⭐你是谁_merged.xml",
+    "cover": "/data/streams/mizuki/2026_12_22_20_05_15/录制-30655190-20261222-200515-763-【277】⭐你是谁.cover.jpg",
+    "highlights": "/data/streams/mizuki/2026_12_22_20_05_15/highlights.md",
+    "images": [
+      "/data/streams/mizuki/2026_12_22_20_05_15/录制-30655190-20261222-200515-763-【277】⭐你是谁_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "联动聊天、玩猜词卡牌游戏，之后唱歌并聊游戏与日常话题。",
+      "songs": [],
+      "games": [
+        {
+          "name": "你是谁"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "VR同事猜词"
+        },
+        {
+          "name": "童年动画与代沟"
+        },
+        {
+          "name": "Minecraft物品猜词"
+        },
+        {
+          "name": "南北方美食口味争论"
+        },
+        {
+          "name": "游戏联动与卡池"
+        },
+        {
+          "name": "MixUp名额讨论"
+        }
+      ],
+      "generatedAt": "2026-12-22T16:55:27.090Z"
+    }
+  },
+  {
+    "id": "2026_12_22_14_02_26",
+    "title": "【唱】⭐来歌！",
+    "date": "2026-12-22",
+    "time": "14:02:26",
+    "startTime": "14:02",
+    "endTime": "17:05",
+    "duration": 11016,
+    "durationStr": "3.1 小时",
+    "srt": "/data/streams/mizuki/2026_12_22_14_02_26/录制-30655190-20261222-140226-368-【唱】⭐来歌！.srt",
+    "xml": "/data/streams/mizuki/2026_12_22_14_02_26/录制-30655190-20261222-140226-368-【唱】⭐来歌！.xml",
+    "cover": "/data/streams/mizuki/2026_12_22_14_02_26/录制-30655190-20261222-140226-368-【唱】⭐来歌！.cover.jpg",
+    "highlights": "/data/streams/mizuki/2026_12_22_14_02_26/highlights.md",
+    "images": [
+      "/data/streams/mizuki/2026_12_22_14_02_26/录制-30655190-20261222-140226-368-【唱】⭐来歌！_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "调整弹幕与歌词特效、闲聊冬至和抽卡话题，并演唱多首点播歌曲。",
+      "songs": [
+        {
+          "name": "Little Little Wish"
+        },
+        {
+          "name": "慕容雪"
+        },
+        {
+          "name": "Lonely Christmas"
+        },
+        {
+          "name": "分手快乐"
+        },
+        {
+          "name": "同担拒否"
+        },
+        {
+          "name": "In the Rain"
+        },
+        {
+          "name": "分你一半"
+        },
+        {
+          "name": "阳光下的星星"
+        },
+        {
+          "name": "暖暖"
+        },
+        {
+          "name": "乐园游梦境"
+        },
+        {
+          "name": "温柔的恋人"
+        },
+        {
+          "name": "食虫植物"
+        },
+        {
+          "name": "我怀念的"
+        },
+        {
+          "name": "Again"
+        }
+      ],
+      "games": [],
+      "watch": [],
+      "other": [
+        {
+          "name": "弹幕与歌词特效"
+        },
+        {
+          "name": "嗓子状态沙哑"
+        },
+        {
+          "name": "冬至吃汤圆饺子"
+        },
+        {
+          "name": "实体票转电子票"
+        },
+        {
+          "name": "直播间关系梗"
+        },
+        {
+          "name": "抽卡与压力"
+        },
+        {
+          "name": "广东人点唱话题"
+        }
+      ],
+      "generatedAt": "2026-12-22T09:15:37.353Z"
+    }
+  },
+  {
     "id": "2026_12_21_21_02_50",
     "title": "【虚度】⭐晚上暖暖的",
     "date": "2026-12-21",
