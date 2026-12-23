@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-22T20:01:58.487Z",
+  "generatedAt": "2026-12-23T20:01:44.215Z",
   "sessions": [
     {
       "id": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68",
@@ -460,66 +460,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-2",
-      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
-      "name": "シリョクケンサ",
-      "start": 5946,
-      "end": 6256,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1yhybzSEYo",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=1"
-      }
-    },
-    {
-      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-3",
-      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
-      "name": "给我一个理由忘记",
-      "start": 6560,
-      "end": 6900,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1yhybzSEYo",
-        "part": 2,
-        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=2"
-      }
-    },
-    {
-      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-4",
-      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
-      "name": "蒲公英的约定",
-      "start": 7088,
-      "end": 7347,
-      "performance": "full",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1yhybzSEYo",
-        "part": 3,
-        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=3"
-      }
-    },
-    {
-      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-5",
-      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
-      "name": "唯一",
-      "start": 7658,
-      "end": 7863,
-      "performance": "full",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1yhybzSEYo",
-        "part": 4,
-        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=4"
-      }
-    },
     {
       "id": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06:activity-1",
       "sessionId": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06",
@@ -1978,6 +1918,66 @@
       "confirmed": true,
       "boundariesConfirmed": true,
       "clip": null
+    },
+    {
+      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-2",
+      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
+      "name": "シリョクケンサ",
+      "start": 5946,
+      "end": 6256,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1yhybzSEYo",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=1"
+      }
+    },
+    {
+      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-3",
+      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
+      "name": "给我一个理由忘记",
+      "start": 6560,
+      "end": 6900,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1yhybzSEYo",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=2"
+      }
+    },
+    {
+      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-4",
+      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
+      "name": "蒲公英的约定",
+      "start": 7088,
+      "end": 7347,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1yhybzSEYo",
+        "part": 3,
+        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=3"
+      }
+    },
+    {
+      "id": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0:activity-5",
+      "sessionId": "a7b0f490a6d3e20cc4edd53f34a0d400d65fc4a8f9d6ec60ed7f84f91e9b6da0",
+      "name": "唯一",
+      "start": 7658,
+      "end": 7863,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1yhybzSEYo",
+        "part": 4,
+        "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=4"
+      }
     }
   ]
 }
