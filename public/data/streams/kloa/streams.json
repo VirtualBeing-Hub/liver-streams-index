@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_24_20_05_33",
+    "title": "平安夜~",
+    "date": "2026-12-24",
+    "time": "20:05:33",
+    "startTime": "20:05",
+    "endTime": "23:37",
+    "duration": 12748,
+    "durationStr": "3.5 小时",
+    "srt": "/data/streams/kloa/2026_12_24_20_05_33/录制-1986461465-20261224-200533-152-平安夜~.srt",
+    "xml": "/data/streams/kloa/2026_12_24_20_05_33/录制-1986461465-20261224-200533-152-平安夜~.xml",
+    "cover": "/data/streams/kloa/2026_12_24_20_05_33/录制-1986461465-20261224-200533-152-平安夜~.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_24_20_05_33/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_24_20_05_33/录制-1986461465-20261224-200533-152-平安夜~_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_24_14_18_56",
+    "title": "出门买东西！",
+    "date": "2026-12-24",
+    "time": "14:18:56",
+    "startTime": "14:18",
+    "endTime": "16:12",
+    "duration": 6892,
+    "durationStr": "1.9 小时",
+    "srt": "/data/streams/kloa/2026_12_24_14_18_56/录制-1986461465-20261224-141856-542-出门买东西！_merged.srt",
+    "xml": "/data/streams/kloa/2026_12_24_14_18_56/录制-1986461465-20261224-141856-542-出门买东西！_merged.xml",
+    "cover": "/data/streams/kloa/2026_12_24_14_18_56/录制-1986461465-20261224-141856-542-出门买东西！.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_24_14_18_56/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_24_14_18_56/录制-1986461465-20261224-141856-542-出门买东西！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_22_20_06_25",
     "title": "277大决斗",
     "date": "2026-12-22",

@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_24_21_03_24",
+    "title": "汪汪！",
+    "date": "2026-12-24",
+    "time": "21:03:24",
+    "startTime": "21:03",
+    "endTime": "01:19",
+    "duration": 15381,
+    "durationStr": "4.3 小时",
+    "srt": "/data/streams/mofu/2026_12_24_21_03_24/录制-1791260716-20261224-210324-457-汪汪！_merged.srt",
+    "xml": "/data/streams/mofu/2026_12_24_21_03_24/录制-1791260716-20261224-210324-457-汪汪！_merged.xml",
+    "cover": "/data/streams/mofu/2026_12_24_21_03_24/录制-1791260716-20261224-210324-457-汪汪！.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_24_21_03_24/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_24_21_03_24/录制-1791260716-20261224-210324-457-汪汪！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_24_12_00_15",
+    "title": "汪汪！",
+    "date": "2026-12-24",
+    "time": "12:00:15",
+    "startTime": "12:00",
+    "endTime": "14:29",
+    "duration": 8984,
+    "durationStr": "2.5 小时",
+    "srt": "/data/streams/mofu/2026_12_24_12_00_15/录制-1791260716-20261224-120015-307-汪汪！.srt",
+    "xml": "/data/streams/mofu/2026_12_24_12_00_15/录制-1791260716-20261224-120015-307-汪汪！.xml",
+    "cover": "/data/streams/mofu/2026_12_24_12_00_15/录制-1791260716-20261224-120015-307-汪汪！.cover.jpg",
+    "highlights": "/data/streams/mofu/2026_12_24_12_00_15/highlights.md",
+    "images": [
+      "/data/streams/mofu/2026_12_24_12_00_15/录制-1791260716-20261224-120015-307-汪汪！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_23_21_02_33",
     "title": "晚上好啊歌杂哎居然是歌杂",
     "date": "2026-12-23",

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-23T20:01:44.215Z",
+  "generatedAt": "2026-12-24T20:01:52.225Z",
   "sessions": [
     {
       "id": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68",
@@ -460,36 +460,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06:activity-1",
-      "sessionId": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06",
-      "name": "当你",
-      "start": 4478.859,
-      "end": 4758,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1PAyvzPEkA",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1PAyvzPEkA/?p=1"
-      }
-    },
-    {
-      "id": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06:activity-2",
-      "sessionId": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06",
-      "name": "如果有来生",
-      "start": 4908,
-      "end": 5095,
-      "performance": "full",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1PAyvzPEkA",
-        "part": 2,
-        "url": "https://www.bilibili.com/video/BV1PAyvzPEkA/?p=2"
-      }
-    },
     {
       "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-1",
       "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
@@ -1977,6 +1947,36 @@
         "bvid": "BV1yhybzSEYo",
         "part": 4,
         "url": "https://www.bilibili.com/video/BV1yhybzSEYo/?p=4"
+      }
+    },
+    {
+      "id": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06:activity-1",
+      "sessionId": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06",
+      "name": "当你",
+      "start": 4478.859,
+      "end": 4758,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1PAyvzPEkA",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1PAyvzPEkA/?p=1"
+      }
+    },
+    {
+      "id": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06:activity-2",
+      "sessionId": "8deaa5b83ea43f542ed22658b913a86738335b08ba60f51b286b18c51bccca06",
+      "name": "如果有来生",
+      "start": 4908,
+      "end": 5095,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1PAyvzPEkA",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1PAyvzPEkA/?p=2"
       }
     }
   ]

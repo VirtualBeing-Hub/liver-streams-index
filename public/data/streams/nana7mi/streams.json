@@ -1,5 +1,52 @@
 [
   {
+    "id": "2026_12_25_03_37_33",
+    "title": "只能铲了",
+    "date": "2026-12-25",
+    "time": "03:37:33",
+    "startTime": "03:37",
+    "endTime": "04:00",
+    "duration": 1427,
+    "durationStr": "0.4 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_12_25_03_37_33/录制-21452505-20261225-033733-008-只能铲了.xml",
+    "cover": "/data/streams/nana7mi/2026_12_25_03_37_33/录制-21452505-20261225-033733-008-只能铲了.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_12_25_00_32_29",
+    "title": "圣诞偷！",
+    "date": "2026-12-25",
+    "time": "00:32:29",
+    "startTime": "00:32",
+    "endTime": "03:32",
+    "duration": 10858,
+    "durationStr": "3.0 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_12_25_00_32_29/录制-21452505-20261225-003229-528-圣诞偷！.xml",
+    "cover": "/data/streams/nana7mi/2026_12_25_00_32_29/录制-21452505-20261225-003229-528-圣诞偷！.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_12_24_21_01_41",
+    "title": "虚环初见啊啊啊啊啊",
+    "date": "2026-12-24",
+    "time": "21:01:41",
+    "startTime": "21:01",
+    "endTime": "23:25",
+    "duration": 8689,
+    "durationStr": "2.4 小时",
+    "srt": "/data/streams/nana7mi/2026_12_24_21_01_41/录制-21452505-20261224-210141-329-虚环初见啊啊啊啊啊.srt",
+    "xml": "/data/streams/nana7mi/2026_12_24_21_01_41/录制-21452505-20261224-210141-329-虚环初见啊啊啊啊啊.xml",
+    "cover": "/data/streams/nana7mi/2026_12_24_21_01_41/录制-21452505-20261224-210141-329-虚环初见啊啊啊啊啊.cover.jpg",
+    "highlights": "/data/streams/nana7mi/2026_12_24_21_01_41/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_24_21_01_41/录制-21452505-20261224-210141-329-虚环初见啊啊啊啊啊_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_23_23_06_08",
     "title": "只玩艾希狗头",
     "date": "2026-12-23",
@@ -15,34 +62,21 @@
     "images": []
   },
   {
-    "id": "2026_12_23_23_03_27",
-    "title": "只玩艾希狗头",
-    "date": "2026-12-23",
-    "time": "23:03:27",
-    "startTime": "23:03",
-    "endTime": "23:05",
-    "duration": 151,
-    "durationStr": "2 分钟",
-    "srt": null,
-    "xml": "/data/streams/nana7mi/2026_12_23_23_03_27/录制-21452505-20261223-230327-561-只玩艾希狗头.xml",
-    "cover": "/data/streams/nana7mi/2026_12_23_23_03_27/录制-21452505-20261223-230327-561-只玩艾希狗头.cover.jpg",
-    "highlights": "",
-    "images": []
-  },
-  {
     "id": "2026_12_23_21_56_47",
     "title": "只玩艾希狗头",
     "date": "2026-12-23",
     "time": "21:56:47",
     "startTime": "21:56",
-    "endTime": "23:01",
-    "duration": 3911,
-    "durationStr": "1.1 小时",
-    "srt": null,
-    "xml": "/data/streams/nana7mi/2026_12_23_21_56_47/录制-21452505-20261223-215647-718-只玩艾希狗头.xml",
+    "endTime": "04:50",
+    "duration": 24858,
+    "durationStr": "6.9 小时",
+    "srt": "/data/streams/nana7mi/2026_12_23_21_56_47/录制-21452505-20261223-215647-718-只玩艾希狗头_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_12_23_21_56_47/录制-21452505-20261223-215647-718-只玩艾希狗头_merged.xml",
     "cover": "/data/streams/nana7mi/2026_12_23_21_56_47/录制-21452505-20261223-215647-718-只玩艾希狗头.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/nana7mi/2026_12_23_21_56_47/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_23_21_56_47/录制-21452505-20261223-215647-718-只玩艾希狗头_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_21_16_50_48",

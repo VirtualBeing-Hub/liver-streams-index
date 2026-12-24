@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_24_21_08_48",
+    "title": "一起过平安夜吧~",
+    "date": "2026-12-24",
+    "time": "21:08:48",
+    "startTime": "21:08",
+    "endTime": "00:10",
+    "duration": 10975,
+    "durationStr": "3.0 小时",
+    "srt": "/data/streams/nightin/2026_12_24_21_08_48/录制-24872476-20261224-210848-356-一起过平安夜吧~_merged.srt",
+    "xml": "/data/streams/nightin/2026_12_24_21_08_48/录制-24872476-20261224-210848-356-一起过平安夜吧~_merged.xml",
+    "cover": "/data/streams/nightin/2026_12_24_21_08_48/录制-24872476-20261224-210848-356-一起过平安夜吧~.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_24_21_08_48/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_24_21_08_48/录制-24872476-20261224-210848-356-一起过平安夜吧~_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_24_14_08_56",
+    "title": "【虚环】玩玩同事！",
+    "date": "2026-12-24",
+    "time": "14:08:56",
+    "startTime": "14:08",
+    "endTime": "17:51",
+    "duration": 13397,
+    "durationStr": "3.7 小时",
+    "srt": "/data/streams/nightin/2026_12_24_14_08_56/录制-24872476-20261224-140856-507-先杂谈再虚环！！_merged.srt",
+    "xml": "/data/streams/nightin/2026_12_24_14_08_56/录制-24872476-20261224-140856-507-先杂谈再虚环！！_merged.xml",
+    "cover": "/data/streams/nightin/2026_12_24_14_08_56/录制-24872476-20261224-140856-507-先杂谈再虚环！！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_24_14_08_56/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_24_14_08_56/录制-24872476-20261224-140856-507-先杂谈再虚环！！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_23_20_02_44",
     "title": "同事联动stuck on me！",
     "date": "2026-12-23",
