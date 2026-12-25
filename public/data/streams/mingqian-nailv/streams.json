@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_25_19_58_01",
+    "title": "圣诞快乐0.0",
+    "date": "2026-12-25",
+    "time": "19:58:01",
+    "startTime": "19:58",
+    "endTime": "02:30",
+    "duration": 23565,
+    "durationStr": "6.5 小时",
+    "srt": "/data/streams/mingqian-nailv/2026_12_25_19_58_01/录制-25034104-20261225-195801-928-圣诞快乐0.0.srt",
+    "xml": "/data/streams/mingqian-nailv/2026_12_25_19_58_01/录制-25034104-20261225-195801-928-圣诞快乐0.0.xml",
+    "cover": "/data/streams/mingqian-nailv/2026_12_25_19_58_01/录制-25034104-20261225-195801-928-圣诞快乐0.0.cover.jpg",
+    "highlights": "/data/streams/mingqian-nailv/2026_12_25_19_58_01/highlights.md",
+    "images": [
+      "/data/streams/mingqian-nailv/2026_12_25_19_58_01/录制-25034104-20261225-195801-928-圣诞快乐0.0_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_24_20_03_35",
     "title": "魔了之夜（",
     "date": "2026-12-24",

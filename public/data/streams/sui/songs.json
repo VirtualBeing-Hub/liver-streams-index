@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-24T20:01:52.225Z",
+  "generatedAt": "2026-12-25T20:01:36.865Z",
   "sessions": [
+    {
+      "id": "6e0282a6a73cc3ac22d004fec3e5b46d3b96fea68eb2947197da4cf47a94a385",
+      "recordedAt": "2026-12-25 20:01:55",
+      "title": "【圣诞出游企划】和你这个猪过圣诞节~",
+      "complete": true
+    },
     {
       "id": "238a7cc9dbd5a3d96046cf4dd665a424be643e47522300d66002f22013e84d68",
       "recordedAt": "2026-12-22 20:12:26",
@@ -460,66 +466,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-1",
-      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
-      "name": "小跳蛙",
-      "start": 5516,
-      "end": 5713.5,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1BWyEzyEQ8",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=1"
-      }
-    },
-    {
-      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-2",
-      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
-      "name": "小狗还有猫咪",
-      "start": 6060.609,
-      "end": 6254,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1BWyEzyEQ8",
-        "part": 2,
-        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=2"
-      }
-    },
-    {
-      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-3",
-      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
-      "name": "不怕",
-      "start": 6599.789,
-      "end": 6808.36,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1BWyEzyEQ8",
-        "part": 3,
-        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=3"
-      }
-    },
-    {
-      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-4",
-      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
-      "name": "色香水",
-      "start": 18011,
-      "end": 18039,
-      "performance": "fragment",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1BWyEzyEQ8",
-        "part": 4,
-        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=4"
-      }
-    },
     {
       "id": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c:activity-1",
       "sessionId": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c",
@@ -1977,6 +1923,66 @@
         "bvid": "BV1PAyvzPEkA",
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1PAyvzPEkA/?p=2"
+      }
+    },
+    {
+      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-1",
+      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
+      "name": "小跳蛙",
+      "start": 5516,
+      "end": 5713.5,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1BWyEzyEQ8",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=1"
+      }
+    },
+    {
+      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-2",
+      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
+      "name": "小狗还有猫咪",
+      "start": 6060.609,
+      "end": 6254,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1BWyEzyEQ8",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=2"
+      }
+    },
+    {
+      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-3",
+      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
+      "name": "不怕",
+      "start": 6599.789,
+      "end": 6808.36,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1BWyEzyEQ8",
+        "part": 3,
+        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=3"
+      }
+    },
+    {
+      "id": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c:activity-4",
+      "sessionId": "e2ffc2981469630e3e7a05dc3180644523970c5453d18c8cd42d359fa3fa900c",
+      "name": "色香水",
+      "start": 18011,
+      "end": 18039,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1BWyEzyEQ8",
+        "part": 4,
+        "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=4"
       }
     }
   ]

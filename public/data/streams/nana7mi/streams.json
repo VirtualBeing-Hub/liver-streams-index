@@ -1,5 +1,37 @@
 [
   {
+    "id": "2026_12_26_01_58_50",
+    "title": "Fate_Extra",
+    "date": "2026-12-26",
+    "time": "01:58:50",
+    "startTime": "01:58",
+    "endTime": "04:00",
+    "duration": 7327,
+    "durationStr": "2.0 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_12_26_01_58_50/录制-21452505-20261226-015850-228-Fate_Extra.xml",
+    "cover": "/data/streams/nana7mi/2026_12_26_01_58_50/录制-21452505-20261226-015850-228-Fate_Extra.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_12_25_21_00_28",
+    "title": "圣诞之see",
+    "date": "2026-12-25",
+    "time": "21:00:28",
+    "startTime": "21:00",
+    "endTime": "01:42",
+    "duration": 16922,
+    "durationStr": "4.7 小时",
+    "srt": "/data/streams/nana7mi/2026_12_25_21_00_28/录制-21452505-20261225-210028-644-圣诞之see.srt",
+    "xml": "/data/streams/nana7mi/2026_12_25_21_00_28/录制-21452505-20261225-210028-644-圣诞之see.xml",
+    "cover": "/data/streams/nana7mi/2026_12_25_21_00_28/录制-21452505-20261225-210028-644-圣诞之see.cover.jpg",
+    "highlights": "/data/streams/nana7mi/2026_12_25_21_00_28/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_25_21_00_28/录制-21452505-20261225-210028-644-圣诞之see_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_25_03_37_33",
     "title": "只能铲了",
     "date": "2026-12-25",
@@ -16,18 +48,20 @@
   },
   {
     "id": "2026_12_25_00_32_29",
-    "title": "圣诞偷！",
+    "title": "只能铲了",
     "date": "2026-12-25",
     "time": "00:32:29",
     "startTime": "00:32",
-    "endTime": "03:32",
-    "duration": 10858,
-    "durationStr": "3.0 小时",
-    "srt": null,
-    "xml": "/data/streams/nana7mi/2026_12_25_00_32_29/录制-21452505-20261225-003229-528-圣诞偷！.xml",
+    "endTime": "05:58",
+    "duration": 19598,
+    "durationStr": "5.4 小时",
+    "srt": "/data/streams/nana7mi/2026_12_25_00_32_29/录制-21452505-20261225-003229-528-圣诞偷！_merged.srt",
+    "xml": "/data/streams/nana7mi/2026_12_25_00_32_29/录制-21452505-20261225-003229-528-圣诞偷！_merged.xml",
     "cover": "/data/streams/nana7mi/2026_12_25_00_32_29/录制-21452505-20261225-003229-528-圣诞偷！.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/nana7mi/2026_12_25_00_32_29/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_25_00_32_29/录制-21452505-20261225-003229-528-圣诞偷！_merged_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_24_21_01_41",

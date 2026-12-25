@@ -1,18 +1,65 @@
 [
   {
+    "id": "2026_12_25_23_19_42",
+    "title": "看一下师傅组比赛！",
+    "date": "2026-12-25",
+    "time": "23:19:42",
+    "startTime": "23:19",
+    "endTime": "04:00",
+    "duration": 16898,
+    "durationStr": "4.7 小时",
+    "srt": null,
+    "xml": "/data/streams/mitsuri/2026_12_25_23_19_42/录制-1967216004-20261225-231942-081-看一下师傅组比赛！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_25_23_19_42/录制-1967216004-20261225-231942-081-看一下师傅组比赛！.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_12_25_21_47_41",
+    "title": "看一下师傅组比赛！",
+    "date": "2026-12-25",
+    "time": "21:47:41",
+    "startTime": "21:47",
+    "endTime": "23:15",
+    "duration": 5338,
+    "durationStr": "1.5 小时",
+    "srt": null,
+    "xml": "/data/streams/mitsuri/2026_12_25_21_47_41/录制-1967216004-20261225-214741-209-看一下师傅组比赛！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_25_21_47_41/录制-1967216004-20261225-214741-209-看一下师傅组比赛！.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
+    "id": "2026_12_25_19_46_35",
+    "title": "看一下师傅组比赛！",
+    "date": "2026-12-25",
+    "time": "19:46:35",
+    "startTime": "19:46",
+    "endTime": "21:47",
+    "duration": 7263,
+    "durationStr": "2.0 小时",
+    "srt": null,
+    "xml": "/data/streams/mitsuri/2026_12_25_19_46_35/录制-1967216004-20261225-194635-335-看一下师傅组比赛！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_25_19_46_35/录制-1967216004-20261225-194635-335-看一下师傅组比赛！.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
     "id": "2026_12_24_20_06_34",
     "title": "圣诞+mix歌回！",
     "date": "2026-12-24",
     "time": "20:06:34",
     "startTime": "20:06",
-    "endTime": "04:01",
-    "duration": 28514,
-    "durationStr": "7.9 小时",
-    "srt": null,
+    "endTime": "04:11",
+    "duration": 29102,
+    "durationStr": "8.1 小时",
+    "srt": "/data/streams/mitsuri/2026_12_24_20_06_34/录制-1967216004-20261224-200634-888-圣诞+mix歌回！.srt",
     "xml": "/data/streams/mitsuri/2026_12_24_20_06_34/录制-1967216004-20261224-200634-888-圣诞+mix歌回！.xml",
     "cover": "/data/streams/mitsuri/2026_12_24_20_06_34/录制-1967216004-20261224-200634-888-圣诞+mix歌回！.cover.jpg",
-    "highlights": "",
-    "images": []
+    "highlights": "/data/streams/mitsuri/2026_12_24_20_06_34/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_24_20_06_34/录制-1967216004-20261224-200634-888-圣诞+mix歌回！_SCREENSHOTS.jpg"
+    ]
   },
   {
     "id": "2026_12_23_17_06_57",

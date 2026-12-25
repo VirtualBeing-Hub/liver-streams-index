@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_25_20_09_05",
+    "title": "圣诞节快乐！",
+    "date": "2026-12-25",
+    "time": "20:09:05",
+    "startTime": "20:09",
+    "endTime": "23:56",
+    "duration": 13643,
+    "durationStr": "3.8 小时",
+    "srt": "/data/streams/izayoi/2026_12_25_20_09_05/录制-1741667419-20261225-200905-742-圣诞节快乐！.srt",
+    "xml": "/data/streams/izayoi/2026_12_25_20_09_05/录制-1741667419-20261225-200905-742-圣诞节快乐！.xml",
+    "cover": "/data/streams/izayoi/2026_12_25_20_09_05/录制-1741667419-20261225-200905-742-圣诞节快乐！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_25_20_09_05/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_25_20_09_05/录制-1741667419-20261225-200905-742-圣诞节快乐！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_24_22_01_47",
     "title": "平安夜快乐！",
     "date": "2026-12-24",
@@ -28,7 +45,7 @@
     "srt": null,
     "xml": "/data/streams/izayoi/2026_12_24_20_53_39/录制-1741667419-20261224-205339-728-平安夜快乐！.xml",
     "cover": "/data/streams/izayoi/2026_12_24_20_53_39/录制-1741667419-20261224-205339-728-平安夜快乐！.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
@@ -43,7 +60,7 @@
     "srt": null,
     "xml": "/data/streams/izayoi/2026_12_24_20_48_41/录制-1741667419-20261224-204841-219-平安夜快乐！.xml",
     "cover": "/data/streams/izayoi/2026_12_24_20_48_41/录制-1741667419-20261224-204841-219-平安夜快乐！.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
@@ -58,7 +75,7 @@
     "srt": null,
     "xml": "/data/streams/izayoi/2026_12_24_20_41_55/录制-1741667419-20261224-204155-509-平安夜快乐！.xml",
     "cover": "/data/streams/izayoi/2026_12_24_20_41_55/录制-1741667419-20261224-204155-509-平安夜快乐！.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
@@ -73,7 +90,7 @@
     "srt": null,
     "xml": "/data/streams/izayoi/2026_12_24_20_21_55/录制-1741667419-20261224-202155-628-平安夜快乐！.xml",
     "cover": "/data/streams/izayoi/2026_12_24_20_21_55/录制-1741667419-20261224-202155-628-平安夜快乐！.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {
@@ -88,7 +105,7 @@
     "srt": null,
     "xml": "/data/streams/izayoi/2026_12_24_20_04_42/录制-1741667419-20261224-200442-914-平安夜快乐！.xml",
     "cover": "/data/streams/izayoi/2026_12_24_20_04_42/录制-1741667419-20261224-200442-914-平安夜快乐！.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {

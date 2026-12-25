@@ -1,7 +1,58 @@
 [
   {
+    "id": "2026_12_25_20_06_17",
+    "title": "【歌杂】圣诞歌会！！",
+    "date": "2026-12-25",
+    "time": "20:06:17",
+    "startTime": "20:06",
+    "endTime": "00:09",
+    "duration": 14584,
+    "durationStr": "4.1 小时",
+    "srt": "/data/streams/nightin/2026_12_25_20_06_17/录制-24872476-20261225-200617-383-【歌杂】圣诞歌会！！_merged.srt",
+    "xml": "/data/streams/nightin/2026_12_25_20_06_17/录制-24872476-20261225-200617-383-【歌杂】圣诞歌会！！_merged.xml",
+    "cover": "/data/streams/nightin/2026_12_25_20_06_17/录制-24872476-20261225-200617-383-【歌杂】圣诞歌会！！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_25_20_06_17/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_25_20_06_17/录制-24872476-20261225-200617-383-【歌杂】圣诞歌会！！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_25_14_06_07",
+    "title": "我回来了",
+    "date": "2026-12-25",
+    "time": "14:06:07",
+    "startTime": "14:06",
+    "endTime": "15:28",
+    "duration": 4975,
+    "durationStr": "1.4 小时",
+    "srt": "/data/streams/nightin/2026_12_25_14_06_07/录制-24872476-20261225-140607-202-我回来了.srt",
+    "xml": "/data/streams/nightin/2026_12_25_14_06_07/录制-24872476-20261225-140607-202-我回来了.xml",
+    "cover": "/data/streams/nightin/2026_12_25_14_06_07/录制-24872476-20261225-140607-202-我回来了.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_25_14_06_07/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_25_14_06_07/录制-24872476-20261225-140607-202-我回来了_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_25_13_34_18",
+    "title": "播一下电台",
+    "date": "2026-12-25",
+    "time": "13:34:18",
+    "startTime": "13:34",
+    "endTime": "13:56",
+    "duration": 1332,
+    "durationStr": "0.4 小时",
+    "srt": "/data/streams/nightin/2026_12_25_13_34_18/录制-24872476-20261225-133418-427-播一下电台.srt",
+    "xml": "/data/streams/nightin/2026_12_25_13_34_18/录制-24872476-20261225-133418-427-播一下电台.xml",
+    "cover": "/data/streams/nightin/2026_12_25_13_34_18/录制-24872476-20261225-133418-427-播一下电台.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_25_13_34_18/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_25_13_34_18/录制-24872476-20261225-133418-427-播一下电台_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_24_21_08_48",
-    "title": "一起过平安夜吧~",
+    "title": "播一下电台",
     "date": "2026-12-24",
     "time": "21:08:48",
     "startTime": "21:08",

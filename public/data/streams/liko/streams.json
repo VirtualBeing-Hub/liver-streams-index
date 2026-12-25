@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_25_20_04_47",
+    "title": "bilibili主播的直播间",
+    "date": "2026-12-25",
+    "time": "20:04:47",
+    "startTime": "20:04",
+    "endTime": "00:21",
+    "duration": 15431,
+    "durationStr": "4.3 小时",
+    "srt": "/data/streams/liko/2026_12_25_20_04_47/录制-1713548468-20261225-200447-699-bilibili主播的直播间.srt",
+    "xml": "/data/streams/liko/2026_12_25_20_04_47/录制-1713548468-20261225-200447-699-bilibili主播的直播间.xml",
+    "cover": "/data/streams/liko/2026_12_25_20_04_47/录制-1713548468-20261225-200447-699-bilibili主播的直播间.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_25_20_04_47/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_25_20_04_47/录制-1713548468-20261225-200447-699-bilibili主播的直播间_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_25_12_06_54",
+    "title": "唠嗑然后生化危机7",
+    "date": "2026-12-25",
+    "time": "12:06:54",
+    "startTime": "12:06",
+    "endTime": "15:06",
+    "duration": 10831,
+    "durationStr": "3.0 小时",
+    "srt": "/data/streams/liko/2026_12_25_12_06_54/录制-1713548468-20261225-120654-724-唠嗑然后生化危机7.srt",
+    "xml": "/data/streams/liko/2026_12_25_12_06_54/录制-1713548468-20261225-120654-724-唠嗑然后生化危机7.xml",
+    "cover": "/data/streams/liko/2026_12_25_12_06_54/录制-1713548468-20261225-120654-724-唠嗑然后生化危机7.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_25_12_06_54/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_25_12_06_54/录制-1713548468-20261225-120654-724-唠嗑然后生化危机7_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_24_20_20_59",
     "title": "平安夜大家吃苹果了吗~",
     "date": "2026-12-24",
