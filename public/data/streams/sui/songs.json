@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-25T20:01:36.865Z",
+  "generatedAt": "2026-12-26T20:02:10.831Z",
   "sessions": [
+    {
+      "id": "e4e3e63d1de8b52acf91d4d8b6e3b86331762c3ad9666ee0255d21ebc19685f2",
+      "recordedAt": "2026-12-26 20:30:46",
+      "title": "陪你这个猪过周六！",
+      "complete": true
+    },
+    {
+      "id": "70c538ad4e01993302ab16292b10a6eaf6bd8be54a569037db34a019579e6f01",
+      "recordedAt": "2026-12-26 14:31:00",
+      "title": "陪你这个猪过周六下午！",
+      "complete": true
+    },
     {
       "id": "6e0282a6a73cc3ac22d004fec3e5b46d3b96fea68eb2947197da4cf47a94a385",
       "recordedAt": "2026-12-25 20:01:55",
@@ -1224,6 +1236,36 @@
         "bvid": "BV1i4UCzWEXT",
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1i4UCzWEXT/?p=2"
+      }
+    },
+    {
+      "id": "70c538ad4e01993302ab16292b10a6eaf6bd8be54a569037db34a019579e6f01:activity-1",
+      "sessionId": "70c538ad4e01993302ab16292b10a6eaf6bd8be54a569037db34a019579e6f01",
+      "name": "妥协",
+      "start": 6759.319,
+      "end": 7042,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1T8SEzuEwy",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1T8SEzuEwy/?p=1"
+      }
+    },
+    {
+      "id": "70c538ad4e01993302ab16292b10a6eaf6bd8be54a569037db34a019579e6f01:activity-2",
+      "sessionId": "70c538ad4e01993302ab16292b10a6eaf6bd8be54a569037db34a019579e6f01",
+      "name": "爱人呢",
+      "start": 7338.25,
+      "end": 7642.28,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1T8SEzuEwy",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1T8SEzuEwy/?p=2"
       }
     },
     {

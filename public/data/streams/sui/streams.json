@@ -1,5 +1,137 @@
 [
   {
+    "id": "2026_12_26_20_30_46",
+    "title": "陪你这个猪过周六！",
+    "date": "2026-12-26",
+    "time": "20:30:46",
+    "startTime": "20:30",
+    "endTime": "23:27",
+    "duration": 10654,
+    "durationStr": "3.0 小时",
+    "srt": "/data/streams/sui/2026_12_26_20_30_46/录制-25788785-20261226-203046-305-陪你这个猪过周六！.live.srt",
+    "xml": "/data/streams/sui/2026_12_26_20_30_46/录制-25788785-20261226-203046-305-陪你这个猪过周六！.xml",
+    "cover": "/data/streams/sui/2026_12_26_20_30_46/录制-25788785-20261226-203046-305-陪你这个猪过周六！.cover.jpg",
+    "highlights": "/data/streams/sui/2026_12_26_20_30_46/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_26_20_30_46/录制-25788785-20261226-203046-305-陪你这个猪过周六！_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_26_20_30_46/录制-25788785-20261226-203046-305-陪你这个猪过周六！_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、看B站视频",
+      "songs": [],
+      "games": [],
+      "watch": [
+        {
+          "name": "同步视听片段",
+          "start": 3006,
+          "end": 3160
+        },
+        {
+          "name": "同步视听片段",
+          "start": 6346,
+          "end": 6452
+        }
+      ],
+      "other": [
+        {
+          "name": "塞尔达与官配"
+        },
+        {
+          "name": "体重和饮食"
+        },
+        {
+          "name": "约稿与插画"
+        },
+        {
+          "name": "定制刺绣拖鞋"
+        },
+        {
+          "name": "圣诞约会投稿"
+        },
+        {
+          "name": "三亚与住宿"
+        },
+        {
+          "name": "生蚝口感"
+        },
+        {
+          "name": "AI工具与邮箱"
+        }
+      ],
+      "generatedAt": "2026-12-26T16:42:32.805Z"
+    }
+  },
+  {
+    "id": "2026_12_26_14_31_00",
+    "title": "陪你这个猪过周六下午！",
+    "date": "2026-12-26",
+    "time": "14:31:00",
+    "startTime": "14:31",
+    "endTime": "16:39",
+    "duration": 7719,
+    "durationStr": "2.1 小时",
+    "srt": "/data/streams/sui/2026_12_26_14_31_00/录制-25788785-20261226-143100-443-陪你这个猪过周六下午！.live.srt",
+    "xml": "/data/streams/sui/2026_12_26_14_31_00/录制-25788785-20261226-143100-443-陪你这个猪过周六下午！.xml",
+    "cover": "/data/streams/sui/2026_12_26_14_31_00/录制-25788785-20261226-143100-443-陪你这个猪过周六下午！.cover.jpg",
+    "highlights": "/data/streams/sui/2026_12_26_14_31_00/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_26_14_31_00/录制-25788785-20261226-143100-443-陪你这个猪过周六下午！_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_26_14_31_00/录制-25788785-20261226-143100-443-陪你这个猪过周六下午！_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈年度听歌报告、静电、评论互动等话题，并演唱两首歌。",
+      "songs": [
+        {
+          "name": "妥协",
+          "start": 6759.319,
+          "end": 7042,
+          "clips": [
+            {
+              "bvid": "BV1T8SEzuEwy",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1T8SEzuEwy/?p=1"
+            }
+          ]
+        },
+        {
+          "name": "爱人呢",
+          "start": 7338.25,
+          "end": 7642.28,
+          "clips": [
+            {
+              "bvid": "BV1T8SEzuEwy",
+              "part": 2,
+              "url": "https://www.bilibili.com/video/BV1T8SEzuEwy/?p=2"
+            }
+          ]
+        }
+      ],
+      "games": [],
+      "watch": [],
+      "other": [
+        {
+          "name": "网易云年度听歌报告"
+        },
+        {
+          "name": "暖气与冬季静电"
+        },
+        {
+          "name": "取关弹窗脑洞"
+        },
+        {
+          "name": "B站评论点赞与排序"
+        },
+        {
+          "name": "诗人轶闻"
+        },
+        {
+          "name": "称呼与撒娇"
+        }
+      ],
+      "generatedAt": "2026-12-26T08:53:01.165Z"
+    }
+  },
+  {
     "id": "2026_12_25_20_01_55",
     "title": "【圣诞出游企划】和你这个猪过圣诞节~",
     "date": "2026-12-25",
