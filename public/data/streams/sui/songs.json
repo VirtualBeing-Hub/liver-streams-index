@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-26T20:02:10.831Z",
+  "generatedAt": "2026-12-27T20:02:10.427Z",
   "sessions": [
+    {
+      "id": "23010774e3e1a0017c1dccc265455fdc83722c0d825f4f6aece9220ae47cbc5b",
+      "recordedAt": "2026-12-27 20:30:13",
+      "title": "陪你这个猪过周日！_merged",
+      "complete": true
+    },
+    {
+      "id": "c952fb8b2b743ea663418257e7f4436dbad3b6ddc7312f00654a6691aaf2aaf1",
+      "recordedAt": "2026-12-27 14:31:08",
+      "title": "陪你这个猪过周日下午！",
+      "complete": true
+    },
     {
       "id": "e4e3e63d1de8b52acf91d4d8b6e3b86331762c3ad9666ee0255d21ebc19685f2",
       "recordedAt": "2026-12-26 20:30:46",
@@ -478,51 +490,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c:activity-1",
-      "sessionId": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c",
-      "name": "You'll See",
-      "start": 3872,
-      "end": 4177,
-      "performance": "full",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1Us1AzQE4f",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1Us1AzQE4f/?p=1"
-      }
-    },
-    {
-      "id": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c:activity-2",
-      "sessionId": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c",
-      "name": "东风破",
-      "start": 4666,
-      "end": 4936,
-      "performance": "full",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1Us1AzQE4f",
-        "part": 2,
-        "url": "https://www.bilibili.com/video/BV1Us1AzQE4f/?p=2"
-      }
-    },
-    {
-      "id": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c:activity-3",
-      "sessionId": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c",
-      "name": "绝世舞姬",
-      "start": 5208,
-      "end": 5394,
-      "performance": "full",
-      "confirmed": false,
-      "boundariesConfirmed": false,
-      "clip": {
-        "bvid": "BV1Us1AzQE4f",
-        "part": 3,
-        "url": "https://www.bilibili.com/video/BV1Us1AzQE4f/?p=3"
-      }
-    },
     {
       "id": "a880fa62e9801f6011b3e6a21d3aa98bf9075be59598b76b0cb3a43ae2eeda56:activity-2",
       "sessionId": "a880fa62e9801f6011b3e6a21d3aa98bf9075be59598b76b0cb3a43ae2eeda56",
@@ -1266,6 +1233,36 @@
         "bvid": "BV1T8SEzuEwy",
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1T8SEzuEwy/?p=2"
+      }
+    },
+    {
+      "id": "23010774e3e1a0017c1dccc265455fdc83722c0d825f4f6aece9220ae47cbc5b:activity-1",
+      "sessionId": "23010774e3e1a0017c1dccc265455fdc83722c0d825f4f6aece9220ae47cbc5b",
+      "name": "还是会寂寞",
+      "start": 1661.98,
+      "end": 1982,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1Y52nzjEQH",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1Y52nzjEQH/?p=1"
+      }
+    },
+    {
+      "id": "23010774e3e1a0017c1dccc265455fdc83722c0d825f4f6aece9220ae47cbc5b:activity-2",
+      "sessionId": "23010774e3e1a0017c1dccc265455fdc83722c0d825f4f6aece9220ae47cbc5b",
+      "name": "才二十三",
+      "start": 2075.359,
+      "end": 2388,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1Y52nzjEQH",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1Y52nzjEQH/?p=2"
       }
     },
     {
@@ -2025,6 +2022,51 @@
         "bvid": "BV1BWyEzyEQ8",
         "part": 4,
         "url": "https://www.bilibili.com/video/BV1BWyEzyEQ8/?p=4"
+      }
+    },
+    {
+      "id": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c:activity-1",
+      "sessionId": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c",
+      "name": "You'll See",
+      "start": 3872,
+      "end": 4177,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1Us1AzQE4f",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1Us1AzQE4f/?p=1"
+      }
+    },
+    {
+      "id": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c:activity-2",
+      "sessionId": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c",
+      "name": "东风破",
+      "start": 4666,
+      "end": 4936,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1Us1AzQE4f",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1Us1AzQE4f/?p=2"
+      }
+    },
+    {
+      "id": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c:activity-3",
+      "sessionId": "1ff3b3f4b475fbda293b1a4f7bbac54cc1b7da9500a0cb2ea6867de86406529c",
+      "name": "绝世舞姬",
+      "start": 5208,
+      "end": 5394,
+      "performance": "full",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": {
+        "bvid": "BV1Us1AzQE4f",
+        "part": 3,
+        "url": "https://www.bilibili.com/video/BV1Us1AzQE4f/?p=3"
       }
     }
   ]

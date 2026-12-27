@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_27_21_05_37",
+    "title": "礼物交换时间到！",
+    "date": "2026-12-27",
+    "time": "21:05:37",
+    "startTime": "21:05",
+    "endTime": "22:48",
+    "duration": 6190,
+    "durationStr": "1.7 小时",
+    "srt": "/data/streams/nightin/2026_12_27_21_05_37/录制-24872476-20261227-210537-065-礼物交换时间到！.srt",
+    "xml": "/data/streams/nightin/2026_12_27_21_05_37/录制-24872476-20261227-210537-065-礼物交换时间到！.xml",
+    "cover": "/data/streams/nightin/2026_12_27_21_05_37/录制-24872476-20261227-210537-065-礼物交换时间到！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_27_21_05_37/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_27_21_05_37/录制-24872476-20261227-210537-065-礼物交换时间到！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_27_14_06_30",
+    "title": "先聊天再虚环！",
+    "date": "2026-12-27",
+    "time": "14:06:30",
+    "startTime": "14:06",
+    "endTime": "17:58",
+    "duration": 13922,
+    "durationStr": "3.9 小时",
+    "srt": "/data/streams/nightin/2026_12_27_14_06_30/录制-24872476-20261227-140630-163-先聊天再虚环！.srt",
+    "xml": "/data/streams/nightin/2026_12_27_14_06_30/录制-24872476-20261227-140630-163-先聊天再虚环！.xml",
+    "cover": "/data/streams/nightin/2026_12_27_14_06_30/录制-24872476-20261227-140630-163-先聊天再虚环！.cover.jpg",
+    "highlights": "/data/streams/nightin/2026_12_27_14_06_30/highlights.md",
+    "images": [
+      "/data/streams/nightin/2026_12_27_14_06_30/录制-24872476-20261227-140630-163-先聊天再虚环！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_26_20_02_23",
     "title": "黄金矿工凿凿凿",
     "date": "2026-12-26",

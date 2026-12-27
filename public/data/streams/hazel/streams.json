@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_27_20_36_54",
+    "title": "小播小播",
+    "date": "2026-12-27",
+    "time": "20:36:54",
+    "startTime": "20:36",
+    "endTime": "23:06",
+    "duration": 9036,
+    "durationStr": "2.5 小时",
+    "srt": "/data/streams/hazel/2026_12_27_20_36_54/录制-1713546334-20261227-203654-009-小播小播_merged.srt",
+    "xml": "/data/streams/hazel/2026_12_27_20_36_54/录制-1713546334-20261227-203654-009-小播小播_merged.xml",
+    "cover": "/data/streams/hazel/2026_12_27_20_36_54/录制-1713546334-20261227-203654-009-小播小播.cover.jpg",
+    "highlights": "/data/streams/hazel/2026_12_27_20_36_54/highlights.md",
+    "images": [
+      "/data/streams/hazel/2026_12_27_20_36_54/录制-1713546334-20261227-203654-009-小播小播_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_25_20_24_05",
     "title": "一起度过圣诞夜吧~",
     "date": "2026-12-25",

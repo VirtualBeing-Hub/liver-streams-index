@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_27_20_01_12",
+    "title": "花束般的周末",
+    "date": "2026-12-27",
+    "time": "20:01:12",
+    "startTime": "20:01",
+    "endTime": "00:22",
+    "duration": 15685,
+    "durationStr": "4.4 小时",
+    "srt": "/data/streams/sumire/2026_12_27_20_01_12/录制-1727076670-20261227-200112-280-花束般的周末_merged.srt",
+    "xml": "/data/streams/sumire/2026_12_27_20_01_12/录制-1727076670-20261227-200112-280-花束般的周末_merged.xml",
+    "cover": "/data/streams/sumire/2026_12_27_20_01_12/录制-1727076670-20261227-200112-280-花束般的周末.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_27_20_01_12/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_27_20_01_12/录制-1727076670-20261227-200112-280-花束般的周末_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_27_11_02_20",
+    "title": "神秘园搅动泥沙",
+    "date": "2026-12-27",
+    "time": "11:02:20",
+    "startTime": "11:02",
+    "endTime": "12:42",
+    "duration": 6053,
+    "durationStr": "1.7 小时",
+    "srt": "/data/streams/sumire/2026_12_27_11_02_20/录制-1727076670-20261227-110220-339-神秘园搅动泥沙.srt",
+    "xml": "/data/streams/sumire/2026_12_27_11_02_20/录制-1727076670-20261227-110220-339-神秘园搅动泥沙.xml",
+    "cover": "/data/streams/sumire/2026_12_27_11_02_20/录制-1727076670-20261227-110220-339-神秘园搅动泥沙.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_27_11_02_20/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_27_11_02_20/录制-1727076670-20261227-110220-339-神秘园搅动泥沙_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_26_13_03_01",
     "title": "午休杂杂",
     "date": "2026-12-26",

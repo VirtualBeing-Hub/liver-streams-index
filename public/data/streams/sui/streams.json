@@ -1,5 +1,150 @@
 [
   {
+    "id": "2026_12_27_20_30_13",
+    "title": "陪你这个猪过周日！",
+    "date": "2026-12-27",
+    "time": "20:30:13",
+    "startTime": "20:30",
+    "endTime": "23:46",
+    "duration": 11807,
+    "durationStr": "3.3 小时",
+    "srt": "/data/streams/sui/2026_12_27_20_30_13/录制-25788785-20261227-203013-090-陪你这个猪过周日！_merged.srt",
+    "xml": "/data/streams/sui/2026_12_27_20_30_13/录制-25788785-20261227-203013-090-陪你这个猪过周日！_merged.xml",
+    "cover": "/data/streams/sui/2026_12_27_20_30_13/录制-25788785-20261227-203013-090-陪你这个猪过周日！.cover.jpg",
+    "highlights": "/data/streams/sui/2026_12_27_20_30_13/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_27_20_30_13/录制-25788785-20261227-203013-090-陪你这个猪过周日！_merged_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_27_20_30_13/录制-25788785-20261227-203013-090-陪你这个猪过周日！_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌，并同步观看《电锯惊魂2》",
+      "songs": [
+        {
+          "name": "还是会寂寞",
+          "start": 1661.98,
+          "end": 1982,
+          "clips": [
+            {
+              "bvid": "BV1Y52nzjEQH",
+              "part": 1,
+              "url": "https://www.bilibili.com/video/BV1Y52nzjEQH/?p=1"
+            }
+          ]
+        },
+        {
+          "name": "才二十三",
+          "start": 2075.359,
+          "end": 2388,
+          "clips": [
+            {
+              "bvid": "BV1Y52nzjEQH",
+              "part": 2,
+              "url": "https://www.bilibili.com/video/BV1Y52nzjEQH/?p=2"
+            }
+          ]
+        }
+      ],
+      "games": [],
+      "watch": [
+        {
+          "name": "同步视听片段",
+          "start": 4354,
+          "end": 9720
+        },
+        {
+          "name": "电锯惊魂2"
+        }
+      ],
+      "other": [
+        {
+          "name": "家里养着六条鱼"
+        },
+        {
+          "name": "拖鞋尺码与配色"
+        },
+        {
+          "name": "投票选择观影"
+        },
+        {
+          "name": "AI授权与隐私"
+        },
+        {
+          "name": "蜘蛛侠与格温"
+        },
+        {
+          "name": "深夜点果茶"
+        },
+        {
+          "name": "密室逃脱价格"
+        }
+      ],
+      "generatedAt": "2026-12-27T16:15:48.728Z"
+    }
+  },
+  {
+    "id": "2026_12_27_14_31_08",
+    "title": "陪你这个猪过周日下午！",
+    "date": "2026-12-27",
+    "time": "14:31:08",
+    "startTime": "14:31",
+    "endTime": "16:59",
+    "duration": 8892,
+    "durationStr": "2.5 小时",
+    "srt": "/data/streams/sui/2026_12_27_14_31_08/录制-25788785-20261227-143108-497-陪你这个猪过周日下午！.live.srt",
+    "xml": "/data/streams/sui/2026_12_27_14_31_08/录制-25788785-20261227-143108-497-陪你这个猪过周日下午！.xml",
+    "cover": "/data/streams/sui/2026_12_27_14_31_08/录制-25788785-20261227-143108-497-陪你这个猪过周日下午！.cover.jpg",
+    "highlights": "/data/streams/sui/2026_12_27_14_31_08/highlights.md",
+    "images": [
+      "/data/streams/sui/2026_12_27_14_31_08/录制-25788785-20261227-143108-497-陪你这个猪过周日下午！_COMIC_FACTORY.png",
+      "/data/streams/sui/2026_12_27_14_31_08/录制-25788785-20261227-143108-497-陪你这个猪过周日下午！_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "聊天、唱梗、观看投稿视频、玩猜物游戏",
+      "songs": [],
+      "games": [],
+      "watch": [
+        {
+          "name": "同步视听片段",
+          "start": 1929.98,
+          "end": 8456
+        }
+      ],
+      "other": [
+        {
+          "name": "明天和朋友出门"
+        },
+        {
+          "name": "韩剧《信号》"
+        },
+        {
+          "name": "牛轧糖和奶茶"
+        },
+        {
+          "name": "外套扣子典故"
+        },
+        {
+          "name": "钢铁侠相关梗"
+        },
+        {
+          "name": "AI动画视频"
+        },
+        {
+          "name": "粤语与四川话"
+        },
+        {
+          "name": "投稿视频反应"
+        },
+        {
+          "name": "猜物游戏"
+        },
+        {
+          "name": "股票投资讨论"
+        }
+      ],
+      "generatedAt": "2026-12-27T09:18:10.066Z"
+    }
+  },
+  {
     "id": "2026_12_26_20_30_46",
     "title": "陪你这个猪过周六！",
     "date": "2026-12-26",

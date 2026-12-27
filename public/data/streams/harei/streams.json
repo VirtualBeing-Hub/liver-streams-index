@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_27_21_32_44",
+    "title": "冬日小猫好物^^",
+    "date": "2026-12-27",
+    "time": "21:32:44",
+    "startTime": "21:32",
+    "endTime": "01:45",
+    "duration": 15238,
+    "durationStr": "4.2 小时",
+    "srt": null,
+    "xml": "/data/streams/harei/2026_12_27_21_32_44/录制-1820703922-20261227-213244-636-冬日小猫好物^^.xml",
+    "cover": "/data/streams/harei/2026_12_27_21_32_44/录制-1820703922-20261227-213244-636-冬日小猫好物^^.cover.jpg",
+    "highlights": "",
+    "images": [
+      "/data/streams/harei/2026_12_27_21_32_44/录制-1820703922-20261227-213244-636-冬日小猫好物^^_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_27_10_04_34",
+    "title": "鼠爬鳌太线^^",
+    "date": "2026-12-27",
+    "time": "10:04:34",
+    "startTime": "10:04",
+    "endTime": "12:08",
+    "duration": 7449,
+    "durationStr": "2.1 小时",
+    "srt": "/data/streams/harei/2026_12_27_10_04_34/录制-1820703922-20261227-100434-471-鼠爬鳌太线^^.srt",
+    "xml": "/data/streams/harei/2026_12_27_10_04_34/录制-1820703922-20261227-100434-471-鼠爬鳌太线^^.xml",
+    "cover": "/data/streams/harei/2026_12_27_10_04_34/录制-1820703922-20261227-100434-471-鼠爬鳌太线^^.cover.jpg",
+    "highlights": "/data/streams/harei/2026_12_27_10_04_34/highlights.md",
+    "images": [
+      "/data/streams/harei/2026_12_27_10_04_34/录制-1820703922-20261227-100434-471-鼠爬鳌太线^^_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_26_20_01_23",
     "title": "我是会挖的矿工^^",
     "date": "2026-12-26",
@@ -8,10 +42,10 @@
     "endTime": "01:40",
     "duration": 20340,
     "durationStr": "5.7 小时",
-    "srt": null,
+    "srt": "/data/streams/harei/2026_12_26_20_01_23/录制-1820703922-20261226-200123-362-我是会挖的矿工^^.srt",
     "xml": "/data/streams/harei/2026_12_26_20_01_23/录制-1820703922-20261226-200123-362-我是会挖的矿工^^.xml",
     "cover": "/data/streams/harei/2026_12_26_20_01_23/录制-1820703922-20261226-200123-362-我是会挖的矿工^^.cover.jpg",
-    "highlights": "",
+    "highlights": "/data/streams/harei/2026_12_26_20_01_23/highlights.md",
     "images": [
       "/data/streams/harei/2026_12_26_20_01_23/录制-1820703922-20261226-200123-362-我是会挖的矿工^^_SCREENSHOTS.jpg"
     ]
