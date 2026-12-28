@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_28_23_04_39",
+    "title": "在弥家的电台",
+    "date": "2026-12-28",
+    "time": "23:04:39",
+    "startTime": "23:04",
+    "endTime": "00:34",
+    "duration": 5433,
+    "durationStr": "1.5 小时",
+    "srt": "/data/streams/kloa/2026_12_28_23_04_39/录制-1986461465-20261228-230439-099-在弥家的电台_merged.srt",
+    "xml": "/data/streams/kloa/2026_12_28_23_04_39/录制-1986461465-20261228-230439-099-在弥家的电台_merged.xml",
+    "cover": "/data/streams/kloa/2026_12_28_23_04_39/录制-1986461465-20261228-230439-099-在弥家的电台.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_28_23_04_39/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_28_23_04_39/录制-1986461465-20261228-230439-099-在弥家的电台_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_27_21_04_19",
     "title": "被窝",
     "date": "2026-12-27",

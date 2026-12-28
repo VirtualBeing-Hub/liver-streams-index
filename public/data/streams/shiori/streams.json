@@ -1,5 +1,49 @@
 [
   {
+    "id": "2026_12_28_23_05_30",
+    "title": "小栞来点睡前电台！",
+    "date": "2026-12-28",
+    "time": "23:05:30",
+    "startTime": "23:05",
+    "endTime": "00:07",
+    "duration": 3740,
+    "durationStr": "1.0 小时",
+    "srt": "/data/streams/shiori/2026_12_28_23_05_30/录制-26966466-20261228-230530-130-小栞来点睡前电台！_merged.srt",
+    "xml": "/data/streams/shiori/2026_12_28_23_05_30/录制-26966466-20261228-230530-130-小栞来点睡前电台！_merged.xml",
+    "cover": "/data/streams/shiori/2026_12_28_23_05_30/录制-26966466-20261228-230530-130-小栞来点睡前电台！.cover.jpg",
+    "highlights": "/data/streams/shiori/2026_12_28_23_05_30/highlights.md",
+    "images": [
+      "/data/streams/shiori/2026_12_28_23_05_30/录制-26966466-20261228-230530-130-小栞来点睡前电台！_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "睡前电台闲聊，聊朋友家过夜、吃鸡和猫咪，还试喝了巧克力味可乐。",
+      "songs": [],
+      "games": [],
+      "watch": [],
+      "other": [
+        {
+          "name": "朋友家过夜安排"
+        },
+        {
+          "name": "桑拿鸡和椰子鸡"
+        },
+        {
+          "name": "猫咪性格与名字"
+        },
+        {
+          "name": "大走和晕3D"
+        },
+        {
+          "name": "新人主播与立绘"
+        },
+        {
+          "name": "巧克力味可乐"
+        }
+      ],
+      "generatedAt": "2026-12-28T16:14:56.095Z"
+    }
+  },
+  {
     "id": "2026_12_27_21_12_45",
     "title": "小栞来啦！！",
     "date": "2026-12-27",
@@ -8,13 +52,56 @@
     "endTime": "01:33",
     "duration": 15668,
     "durationStr": "4.4 小时",
-    "srt": null,
+    "srt": "/data/streams/shiori/2026_12_27_21_12_45/录制-26966466-20261227-211245-777-小栞来啦！！_merged.srt",
     "xml": "/data/streams/shiori/2026_12_27_21_12_45/录制-26966466-20261227-211245-777-小栞来啦！！_merged.xml",
     "cover": "/data/streams/shiori/2026_12_27_21_12_45/录制-26966466-20261227-211245-777-小栞来啦！！.cover.jpg",
-    "highlights": "",
+    "highlights": "/data/streams/shiori/2026_12_27_21_12_45/highlights.md",
     "images": [
       "/data/streams/shiori/2026_12_27_21_12_45/录制-26966466-20261227-211245-777-小栞来啦！！_merged_SCREENSHOTS.jpg"
-    ]
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌、玩《无畏契约》",
+      "songs": [],
+      "games": [
+        {
+          "name": "无畏契约"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "固定团与团长"
+        },
+        {
+          "name": "台历和围巾发货"
+        },
+        {
+          "name": "朋友邀约与按摩"
+        },
+        {
+          "name": "拼豆和解压玩具"
+        },
+        {
+          "name": "喝茶与电饼铛"
+        },
+        {
+          "name": "做饭和椰子鸡"
+        },
+        {
+          "name": "女团与偶像身材"
+        },
+        {
+          "name": "强迫习惯与转头发"
+        },
+        {
+          "name": "无畏契约战术练习"
+        },
+        {
+          "name": "朋友跨城送餐"
+        }
+      ],
+      "generatedAt": "2026-12-27T20:15:59.338Z"
+    }
   },
   {
     "id": "2026_12_27_10_06_59",

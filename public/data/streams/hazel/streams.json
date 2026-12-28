@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_28_16_01_03",
+    "title": "摸鱼一会儿",
+    "date": "2026-12-28",
+    "time": "16:01:03",
+    "startTime": "16:01",
+    "endTime": "17:16",
+    "duration": 4555,
+    "durationStr": "1.3 小时",
+    "srt": "/data/streams/hazel/2026_12_28_16_01_03/录制-1713546334-20261228-160103-165-摸鱼一会儿.srt",
+    "xml": "/data/streams/hazel/2026_12_28_16_01_03/录制-1713546334-20261228-160103-165-摸鱼一会儿.xml",
+    "cover": "/data/streams/hazel/2026_12_28_16_01_03/录制-1713546334-20261228-160103-165-摸鱼一会儿.cover.jpg",
+    "highlights": "/data/streams/hazel/2026_12_28_16_01_03/highlights.md",
+    "images": [
+      "/data/streams/hazel/2026_12_28_16_01_03/录制-1713546334-20261228-160103-165-摸鱼一会儿_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_28_14_05_08",
+    "title": "悠闲游玩杖剑传说~",
+    "date": "2026-12-28",
+    "time": "14:05:08",
+    "startTime": "14:05",
+    "endTime": "15:47",
+    "duration": 6143,
+    "durationStr": "1.7 小时",
+    "srt": "/data/streams/hazel/2026_12_28_14_05_08/录制-1713546334-20261228-140508-580-悠闲游玩杖剑传说~_merged.srt",
+    "xml": "/data/streams/hazel/2026_12_28_14_05_08/录制-1713546334-20261228-140508-580-悠闲游玩杖剑传说~_merged.xml",
+    "cover": "/data/streams/hazel/2026_12_28_14_05_08/录制-1713546334-20261228-140508-580-悠闲游玩杖剑传说~.cover.jpg",
+    "highlights": "/data/streams/hazel/2026_12_28_14_05_08/highlights.md",
+    "images": [
+      "/data/streams/hazel/2026_12_28_14_05_08/录制-1713546334-20261228-140508-580-悠闲游玩杖剑传说~_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_27_20_36_54",
     "title": "小播小播",
     "date": "2026-12-27",

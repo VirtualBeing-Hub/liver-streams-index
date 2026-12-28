@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_28_19_05_42",
+    "title": "mc初见",
+    "date": "2026-12-28",
+    "time": "19:05:42",
+    "startTime": "19:05",
+    "endTime": "01:56",
+    "duration": 24672,
+    "durationStr": "6.9 小时",
+    "srt": "/data/streams/liko/2026_12_28_19_05_42/录制-1713548468-20261228-190542-380-mc初见.srt",
+    "xml": "/data/streams/liko/2026_12_28_19_05_42/录制-1713548468-20261228-190542-380-mc初见.xml",
+    "cover": "/data/streams/liko/2026_12_28_19_05_42/录制-1713548468-20261228-190542-380-mc初见.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_28_19_05_42/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_28_19_05_42/录制-1713548468-20261228-190542-380-mc初见_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_27_20_09_38",
     "title": "周末啵啵",
     "date": "2026-12-27",
@@ -8,10 +25,10 @@
     "endTime": "01:46",
     "duration": 20262,
     "durationStr": "5.6 小时",
-    "srt": null,
+    "srt": "/data/streams/liko/2026_12_27_20_09_38/录制-1713548468-20261227-200938-971-周末啵啵_merged.srt",
     "xml": "/data/streams/liko/2026_12_27_20_09_38/录制-1713548468-20261227-200938-971-周末啵啵_merged.xml",
     "cover": "/data/streams/liko/2026_12_27_20_09_38/录制-1713548468-20261227-200938-971-周末啵啵.cover.jpg",
-    "highlights": "",
+    "highlights": "/data/streams/liko/2026_12_27_20_09_38/highlights.md",
     "images": [
       "/data/streams/liko/2026_12_27_20_09_38/录制-1713548468-20261227-200938-971-周末啵啵_merged_SCREENSHOTS.jpg"
     ]

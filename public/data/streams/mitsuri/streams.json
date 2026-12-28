@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_28_14_42_17",
+    "title": "嘟嘟登场！",
+    "date": "2026-12-28",
+    "time": "14:42:17",
+    "startTime": "14:42",
+    "endTime": "03:05",
+    "duration": 44583,
+    "durationStr": "12.4 小时",
+    "srt": "/data/streams/mitsuri/2026_12_28_14_42_17/录制-1967216004-20261228-144217-714-蛤蜊波特！_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_28_14_42_17/录制-1967216004-20261228-144217-714-蛤蜊波特！_merged.xml",
+    "cover": "/data/streams/mitsuri/2026_12_28_14_42_17/录制-1967216004-20261228-144217-714-蛤蜊波特！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_28_14_42_17/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_28_14_42_17/录制-1967216004-20261228-144217-714-蛤蜊波特！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_27_13_52_49",
     "title": "【师徒杯】我真不紧张！",
     "date": "2026-12-27",
