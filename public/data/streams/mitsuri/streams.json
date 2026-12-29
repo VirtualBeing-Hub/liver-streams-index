@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_29_17_06_34",
+    "title": "嘟来！",
+    "date": "2026-12-29",
+    "time": "17:06:34",
+    "startTime": "17:06",
+    "endTime": "03:21",
+    "duration": 36936,
+    "durationStr": "10.3 小时",
+    "srt": "/data/streams/mitsuri/2026_12_29_17_06_34/录制-1967216004-20261229-170634-467-嘟来！.srt",
+    "xml": "/data/streams/mitsuri/2026_12_29_17_06_34/录制-1967216004-20261229-170634-467-嘟来！.xml",
+    "cover": "/data/streams/mitsuri/2026_12_29_17_06_34/录制-1967216004-20261229-170634-467-嘟来！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_29_17_06_34/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_29_17_06_34/录制-1967216004-20261229-170634-467-嘟来！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_28_14_42_17",
     "title": "嘟嘟登场！",
     "date": "2026-12-28",

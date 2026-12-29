@@ -1,5 +1,79 @@
 [
   {
+    "id": "2026_12_29_20_12_30",
+    "title": "大走！",
+    "date": "2026-12-29",
+    "time": "20:12:30",
+    "startTime": "20:12",
+    "endTime": "00:13",
+    "duration": 14460,
+    "durationStr": "4.0 小时",
+    "srt": "/data/streams/izayoi/2026_12_29_20_12_30/录制-1741667419-20261229-201230-625-大走！_merged.srt",
+    "xml": "/data/streams/izayoi/2026_12_29_20_12_30/录制-1741667419-20261229-201230-625-大走！_merged.xml",
+    "cover": "/data/streams/izayoi/2026_12_29_20_12_30/录制-1741667419-20261229-201230-625-大走！.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_29_20_12_30/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_29_20_12_30/录制-1741667419-20261229-201230-625-大走！_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌、游玩《Big Walk》",
+      "songs": [],
+      "games": [
+        {
+          "name": "Big Walk"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "合作解谜与收集葫芦"
+        },
+        {
+          "name": "游戏画面卡顿与调试"
+        },
+        {
+          "name": "角色外观配色"
+        },
+        {
+          "name": "想坐小火车和缆车"
+        },
+        {
+          "name": "3D眩晕与游戏操作"
+        },
+        {
+          "name": "动物森友会与游戏闲聊"
+        },
+        {
+          "name": "工作繁忙和休息安排"
+        },
+        {
+          "name": "视频播放量破百万"
+        },
+        {
+          "name": "周年企划与新年目标"
+        }
+      ],
+      "generatedAt": "2026-12-29T16:24:55.943Z"
+    }
+  },
+  {
+    "id": "2026_12_29_14_02_17",
+    "title": "胡闹mc",
+    "date": "2026-12-29",
+    "time": "14:02:17",
+    "startTime": "14:02",
+    "endTime": "17:09",
+    "duration": 11249,
+    "durationStr": "3.1 小时",
+    "srt": "/data/streams/izayoi/2026_12_29_14_02_17/录制-1741667419-20261229-140217-290-胡闹mc.srt",
+    "xml": "/data/streams/izayoi/2026_12_29_14_02_17/录制-1741667419-20261229-140217-290-胡闹mc.xml",
+    "cover": "/data/streams/izayoi/2026_12_29_14_02_17/录制-1741667419-20261229-140217-290-胡闹mc.cover.jpg",
+    "highlights": "/data/streams/izayoi/2026_12_29_14_02_17/highlights.md",
+    "images": [
+      "/data/streams/izayoi/2026_12_29_14_02_17/录制-1741667419-20261229-140217-290-胡闹mc_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_28_20_02_14",
     "title": "1616我们喜浣你",
     "date": "2026-12-28",

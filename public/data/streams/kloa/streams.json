@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_29_20_05_29",
+    "title": "和liko一起战斗",
+    "date": "2026-12-29",
+    "time": "20:05:29",
+    "startTime": "20:05",
+    "endTime": "23:56",
+    "duration": 13866,
+    "durationStr": "3.9 小时",
+    "srt": "/data/streams/kloa/2026_12_29_20_05_29/录制-1986461465-20261229-200529-554-和liko一起战斗.srt",
+    "xml": "/data/streams/kloa/2026_12_29_20_05_29/录制-1986461465-20261229-200529-554-和liko一起战斗.xml",
+    "cover": "/data/streams/kloa/2026_12_29_20_05_29/录制-1986461465-20261229-200529-554-和liko一起战斗.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_29_20_05_29/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_29_20_05_29/录制-1986461465-20261229-200529-554-和liko一起战斗_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_29_10_02_19",
+    "title": "歌杂~",
+    "date": "2026-12-29",
+    "time": "10:02:19",
+    "startTime": "10:02",
+    "endTime": "12:22",
+    "duration": 8441,
+    "durationStr": "2.3 小时",
+    "srt": "/data/streams/kloa/2026_12_29_10_02_19/录制-1986461465-20261229-100219-327-歌杂~.srt",
+    "xml": "/data/streams/kloa/2026_12_29_10_02_19/录制-1986461465-20261229-100219-327-歌杂~.xml",
+    "cover": "/data/streams/kloa/2026_12_29_10_02_19/录制-1986461465-20261229-100219-327-歌杂~.cover.jpg",
+    "highlights": "/data/streams/kloa/2026_12_29_10_02_19/highlights.md",
+    "images": [
+      "/data/streams/kloa/2026_12_29_10_02_19/录制-1986461465-20261229-100219-327-歌杂~_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_28_23_04_39",
     "title": "在弥家的电台",
     "date": "2026-12-28",

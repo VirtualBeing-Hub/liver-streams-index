@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-28T20:01:47.969Z",
+  "generatedAt": "2026-12-29T20:01:37.254Z",
   "sessions": [
+    {
+      "id": "81545bf44f5284fc19d735d034f4637bfa084c8949aede7ddb77777daa67daab",
+      "recordedAt": "2026-12-29 20:01:10",
+      "title": "【big walk】徒步小岁与徒步栞绒满萤弥",
+      "complete": true
+    },
     {
       "id": "23010774e3e1a0017c1dccc265455fdc83722c0d825f4f6aece9220ae47cbc5b",
       "recordedAt": "2026-12-27 20:30:13",
@@ -1253,6 +1259,17 @@
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1Y52nzjEQH/?p=2"
       }
+    },
+    {
+      "id": "81545bf44f5284fc19d735d034f4637bfa084c8949aede7ddb77777daa67daab:activity-1",
+      "sessionId": "81545bf44f5284fc19d735d034f4637bfa084c8949aede7ddb77777daa67daab",
+      "name": null,
+      "start": 14804,
+      "end": 14827,
+      "performance": "fragment",
+      "confirmed": false,
+      "boundariesConfirmed": false,
+      "clip": null
     },
     {
       "id": "781977dcd37f5b1b516c738b725db57178ead246759649d2250874c5b57bce22:activity-1",

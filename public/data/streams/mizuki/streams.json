@@ -1,5 +1,149 @@
 [
   {
+    "id": "2026_12_29_20_02_21",
+    "title": "【联动】⭐big walk",
+    "date": "2026-12-29",
+    "time": "20:02:21",
+    "startTime": "20:02",
+    "endTime": "00:00",
+    "duration": 14311,
+    "durationStr": "4.0 小时",
+    "srt": "/data/streams/mizuki/2026_12_29_20_02_21/录制-30655190-20261229-200221-523-【联动】⭐big walk.srt",
+    "xml": "/data/streams/mizuki/2026_12_29_20_02_21/录制-30655190-20261229-200221-523-【联动】⭐big walk.xml",
+    "cover": "/data/streams/mizuki/2026_12_29_20_02_21/录制-30655190-20261229-200221-523-【联动】⭐big walk.cover.jpg",
+    "highlights": "/data/streams/mizuki/2026_12_29_20_02_21/highlights.md",
+    "images": [
+      "/data/streams/mizuki/2026_12_29_20_02_21/录制-30655190-20261229-200221-523-【联动】⭐big walk_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "聊天、游玩《Big Walk》",
+      "songs": [],
+      "games": [
+        {
+          "name": "Big Walk"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "合作解谜与分组探索"
+        },
+        {
+          "name": "游戏3D眩晕设置"
+        },
+        {
+          "name": "直播码率与电脑卡顿"
+        },
+        {
+          "name": "年终总结与跨年安排"
+        },
+        {
+          "name": "观影时间安排"
+        },
+        {
+          "name": "地图与火车路线探索"
+        }
+      ],
+      "generatedAt": "2026-12-29T16:12:12.003Z"
+    }
+  },
+  {
+    "id": "2026_12_29_15_00_13",
+    "title": "【歌】⭐慢慢地唱",
+    "date": "2026-12-29",
+    "time": "15:00:13",
+    "startTime": "15:00",
+    "endTime": "18:21",
+    "duration": 12071,
+    "durationStr": "3.4 小时",
+    "srt": "/data/streams/mizuki/2026_12_29_15_00_13/录制-30655190-20261229-150013-144-【歌】⭐慢慢地唱.srt",
+    "xml": "/data/streams/mizuki/2026_12_29_15_00_13/录制-30655190-20261229-150013-144-【歌】⭐慢慢地唱.xml",
+    "cover": "/data/streams/mizuki/2026_12_29_15_00_13/录制-30655190-20261229-150013-144-【歌】⭐慢慢地唱.cover.jpg",
+    "highlights": "/data/streams/mizuki/2026_12_29_15_00_13/highlights.md",
+    "images": [
+      "/data/streams/mizuki/2026_12_29_15_00_13/录制-30655190-20261229-150013-144-【歌】⭐慢慢地唱_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌、观看新人投稿视频与PV",
+      "songs": [
+        {
+          "name": "幽灵东京"
+        },
+        {
+          "name": "狐狸精"
+        },
+        {
+          "name": "倔强游戏"
+        },
+        {
+          "name": "野孩子"
+        },
+        {
+          "name": "恶作剧"
+        },
+        {
+          "name": "处处吻"
+        },
+        {
+          "name": "Unlasting"
+        },
+        {
+          "name": "陪你度过漫长岁月"
+        },
+        {
+          "name": "恋爱裁判"
+        },
+        {
+          "name": "东京夏日相会"
+        },
+        {
+          "name": "粤语残片"
+        },
+        {
+          "name": "喜帖街"
+        },
+        {
+          "name": "好心分手"
+        },
+        {
+          "name": "心急人上"
+        },
+        {
+          "name": "一格格"
+        },
+        {
+          "name": "多余的解释"
+        },
+        {
+          "name": "她只是我的妹妹"
+        }
+      ],
+      "games": [],
+      "watch": [],
+      "other": [
+        {
+          "name": "观看新人投稿与PV"
+        },
+        {
+          "name": "新人跨年首播安排"
+        },
+        {
+          "name": "粉丝忠诚与出轨玩笑"
+        },
+        {
+          "name": "查看大航海列表"
+        },
+        {
+          "name": "计划玩《Minecraft》"
+        },
+        {
+          "name": "粤语歌曲与演唱"
+        }
+      ],
+      "generatedAt": "2026-12-29T10:34:19.421Z"
+    }
+  },
+  {
     "id": "2026_12_28_23_02_18",
     "title": "【虚】⭐慢慢的度",
     "date": "2026-12-28",

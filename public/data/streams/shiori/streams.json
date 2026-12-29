@@ -1,5 +1,100 @@
 [
   {
+    "id": "2026_12_29_18_00_40",
+    "title": "bigwalk！！",
+    "date": "2026-12-29",
+    "time": "18:00:40",
+    "startTime": "18:00",
+    "endTime": "02:13",
+    "duration": 29603,
+    "durationStr": "8.2 小时",
+    "srt": "/data/streams/shiori/2026_12_29_18_00_40/录制-26966466-20261229-180040-897-小栞来训练赛！！_merged.srt",
+    "xml": "/data/streams/shiori/2026_12_29_18_00_40/录制-26966466-20261229-180040-897-小栞来训练赛！！_merged.xml",
+    "cover": "/data/streams/shiori/2026_12_29_18_00_40/录制-26966466-20261229-180040-897-小栞来训练赛！！.cover.jpg",
+    "highlights": "/data/streams/shiori/2026_12_29_18_00_40/highlights.md",
+    "images": [
+      "/data/streams/shiori/2026_12_29_18_00_40/录制-26966466-20261229-180040-897-小栞来训练赛！！_merged_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "打无畏契约训练赛并复盘战术，之后与朋友玩《Big Walk》合作解谜、聊天。",
+      "songs": [],
+      "games": [
+        {
+          "name": "无畏契约"
+        },
+        {
+          "name": "Big Walk"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "训练赛战术复盘"
+        },
+        {
+          "name": "《Big Walk》合作解谜"
+        },
+        {
+          "name": "火烧云外卖"
+        },
+        {
+          "name": "明日训练安排"
+        },
+        {
+          "name": "队伍阵容调整"
+        },
+        {
+          "name": "漫威电影讨论"
+        }
+      ],
+      "generatedAt": "2026-12-29T18:49:05.590Z"
+    }
+  },
+  {
+    "id": "2026_12_29_10_10_35",
+    "title": "早安獭獭栞！",
+    "date": "2026-12-29",
+    "time": "10:10:35",
+    "startTime": "10:10",
+    "endTime": "12:23",
+    "duration": 7985,
+    "durationStr": "2.2 小时",
+    "srt": "/data/streams/shiori/2026_12_29_10_10_35/录制-26966466-20261229-101035-455-早安獭獭栞！.srt",
+    "xml": "/data/streams/shiori/2026_12_29_10_10_35/录制-26966466-20261229-101035-455-早安獭獭栞！.xml",
+    "cover": "/data/streams/shiori/2026_12_29_10_10_35/录制-26966466-20261229-101035-455-早安獭獭栞！.cover.jpg",
+    "highlights": "/data/streams/shiori/2026_12_29_10_10_35/highlights.md",
+    "images": [
+      "/data/streams/shiori/2026_12_29_10_10_35/录制-26966466-20261229-101035-455-早安獭獭栞！_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "杂谈、唱歌、做VR知识测试、观看新人介绍视频",
+      "songs": [],
+      "games": [],
+      "watch": [],
+      "other": [
+        {
+          "name": "朋友家过夜与睡眠"
+        },
+        {
+          "name": "丹东草莓"
+        },
+        {
+          "name": "猫狗习性与养宠"
+        },
+        {
+          "name": "VR知识测试"
+        },
+        {
+          "name": "新人首播与前辈经历"
+        },
+        {
+          "name": "新成员立绘和歌声"
+        }
+      ],
+      "generatedAt": "2026-12-29T04:31:37.619Z"
+    }
+  },
+  {
     "id": "2026_12_28_23_05_30",
     "title": "小栞来点睡前电台！",
     "date": "2026-12-28",

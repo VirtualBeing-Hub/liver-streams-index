@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_29_20_08_20",
+    "title": "蔻雅双影奇境",
+    "date": "2026-12-29",
+    "time": "20:08:20",
+    "startTime": "20:08",
+    "endTime": "23:31",
+    "duration": 12203,
+    "durationStr": "3.4 小时",
+    "srt": "/data/streams/liko/2026_12_29_20_08_20/录制-1713548468-20261229-200820-791-蔻雅双影奇境_merged.srt",
+    "xml": "/data/streams/liko/2026_12_29_20_08_20/录制-1713548468-20261229-200820-791-蔻雅双影奇境_merged.xml",
+    "cover": "/data/streams/liko/2026_12_29_20_08_20/录制-1713548468-20261229-200820-791-蔻雅双影奇境.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_29_20_08_20/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_29_20_08_20/录制-1713548468-20261229-200820-791-蔻雅双影奇境_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_29_11_06_29",
+    "title": "一起贴贴！",
+    "date": "2026-12-29",
+    "time": "11:06:29",
+    "startTime": "11:06",
+    "endTime": "15:02",
+    "duration": 14173,
+    "durationStr": "3.9 小时",
+    "srt": "/data/streams/liko/2026_12_29_11_06_29/录制-1713548468-20261229-110629-952-一起贴贴！.srt",
+    "xml": "/data/streams/liko/2026_12_29_11_06_29/录制-1713548468-20261229-110629-952-一起贴贴！.xml",
+    "cover": "/data/streams/liko/2026_12_29_11_06_29/录制-1713548468-20261229-110629-952-一起贴贴！.cover.jpg",
+    "highlights": "/data/streams/liko/2026_12_29_11_06_29/highlights.md",
+    "images": [
+      "/data/streams/liko/2026_12_29_11_06_29/录制-1713548468-20261229-110629-952-一起贴贴！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_28_19_05_42",
     "title": "mc初见",
     "date": "2026-12-28",

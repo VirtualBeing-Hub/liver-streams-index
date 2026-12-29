@@ -1,5 +1,63 @@
 [
   {
+    "id": "2026_12_29_20_19_07",
+    "title": "联动玩玩Big Walk吧",
+    "date": "2026-12-29",
+    "time": "20:19:07",
+    "startTime": "20:19",
+    "endTime": "01:02",
+    "duration": 16991,
+    "durationStr": "4.7 小时",
+    "srt": "/data/streams/hazel/2026_12_29_20_19_07/录制-1713546334-20261229-201907-172-联动玩玩Big Walk吧.srt",
+    "xml": "/data/streams/hazel/2026_12_29_20_19_07/录制-1713546334-20261229-201907-172-联动玩玩Big Walk吧.xml",
+    "cover": "/data/streams/hazel/2026_12_29_20_19_07/录制-1713546334-20261229-201907-172-联动玩玩Big Walk吧.cover.jpg",
+    "highlights": "/data/streams/hazel/2026_12_29_20_19_07/highlights.md",
+    "images": [
+      "/data/streams/hazel/2026_12_29_20_19_07/录制-1713546334-20261229-201907-172-联动玩玩Big Walk吧_SCREENSHOTS.jpg"
+    ],
+    "recap": {
+      "overview": "联机游玩《Big Walk》、解谜闲聊，并演唱《新年好》。",
+      "songs": [
+        {
+          "name": "新年好"
+        }
+      ],
+      "games": [
+        {
+          "name": "Big Walk"
+        }
+      ],
+      "watch": [],
+      "other": [
+        {
+          "name": "《Big Walk》联机解谜"
+        },
+        {
+          "name": "游戏画质与直播码率"
+        },
+        {
+          "name": "联动与五年之约"
+        },
+        {
+          "name": "Vlog拍摄想法"
+        },
+        {
+          "name": "游戏与虚拟主播联动"
+        },
+        {
+          "name": "B站跨年晚会"
+        },
+        {
+          "name": "开播迟到与设备调试"
+        },
+        {
+          "name": "海外生活与留学经历"
+        }
+      ],
+      "generatedAt": "2026-12-29T17:18:07.654Z"
+    }
+  },
+  {
     "id": "2026_12_28_16_01_03",
     "title": "摸鱼一会儿",
     "date": "2026-12-28",

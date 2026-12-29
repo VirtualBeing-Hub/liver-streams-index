@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_29_14_26_33",
+    "title": "看点东西",
+    "date": "2026-12-29",
+    "time": "14:26:33",
+    "startTime": "14:26",
+    "endTime": "16:38",
+    "duration": 7947,
+    "durationStr": "2.2 小时",
+    "srt": "/data/streams/viridis/2026_12_29_14_26_33/录制-1727071052-20261229-142633-455-看点东西.srt",
+    "xml": "/data/streams/viridis/2026_12_29_14_26_33/录制-1727071052-20261229-142633-455-看点东西.xml",
+    "cover": "/data/streams/viridis/2026_12_29_14_26_33/录制-1727071052-20261229-142633-455-看点东西.cover.jpg",
+    "highlights": "/data/streams/viridis/2026_12_29_14_26_33/highlights.md",
+    "images": [
+      "/data/streams/viridis/2026_12_29_14_26_33/录制-1727071052-20261229-142633-455-看点东西_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_28_14_00_48",
     "title": "做一小会儿测试题",
     "date": "2026-12-28",

@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026_12_29_22_02_30",
+    "title": "打围巾闲聊",
+    "date": "2026-12-29",
+    "time": "22:02:30",
+    "startTime": "22:02",
+    "endTime": "00:19",
+    "duration": 8261,
+    "durationStr": "2.3 小时",
+    "srt": "/data/streams/sumire/2026_12_29_22_02_30/录制-1727076670-20261229-220230-272-打围巾闲聊.srt",
+    "xml": "/data/streams/sumire/2026_12_29_22_02_30/录制-1727076670-20261229-220230-272-打围巾闲聊.xml",
+    "cover": "/data/streams/sumire/2026_12_29_22_02_30/录制-1727076670-20261229-220230-272-打围巾闲聊.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_29_22_02_30/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_29_22_02_30/录制-1727076670-20261229-220230-272-打围巾闲聊_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2026_12_29_11_30_51",
+    "title": "午休咪咪",
+    "date": "2026-12-29",
+    "time": "11:30:51",
+    "startTime": "11:30",
+    "endTime": "13:32",
+    "duration": 7331,
+    "durationStr": "2.0 小时",
+    "srt": "/data/streams/sumire/2026_12_29_11_30_51/录制-1727076670-20261229-113051-827-午休咪咪.srt",
+    "xml": "/data/streams/sumire/2026_12_29_11_30_51/录制-1727076670-20261229-113051-827-午休咪咪.xml",
+    "cover": "/data/streams/sumire/2026_12_29_11_30_51/录制-1727076670-20261229-113051-827-午休咪咪.cover.jpg",
+    "highlights": "/data/streams/sumire/2026_12_29_11_30_51/highlights.md",
+    "images": [
+      "/data/streams/sumire/2026_12_29_11_30_51/录制-1727076670-20261229-113051-827-午休咪咪_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_28_22_01_26",
     "title": "花束般的电台",
     "date": "2026-12-28",
