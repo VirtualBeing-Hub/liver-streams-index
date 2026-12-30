@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_30_15_42_56",
+    "title": "眼泪可以掉，炸药不能受潮",
+    "date": "2026-12-30",
+    "time": "15:42:56",
+    "startTime": "15:42",
+    "endTime": "01:31",
+    "duration": 35357,
+    "durationStr": "9.8 小时",
+    "srt": "/data/streams/mitsuri/2026_12_30_15_42_56/录制-1967216004-20261230-154256-485-眼泪可以掉，炸药不能受潮_merged.srt",
+    "xml": "/data/streams/mitsuri/2026_12_30_15_42_56/录制-1967216004-20261230-154256-485-眼泪可以掉，炸药不能受潮_merged.xml",
+    "cover": "/data/streams/mitsuri/2026_12_30_15_42_56/录制-1967216004-20261230-154256-485-眼泪可以掉，炸药不能受潮.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2026_12_30_15_42_56/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2026_12_30_15_42_56/录制-1967216004-20261230-154256-485-眼泪可以掉，炸药不能受潮_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_29_17_06_34",
     "title": "嘟来！",
     "date": "2026-12-29",

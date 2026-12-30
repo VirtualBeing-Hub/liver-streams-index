@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_30_20_00_46",
+    "title": "一起看KPL！",
+    "date": "2026-12-30",
+    "time": "20:00:46",
+    "startTime": "20:00",
+    "endTime": "02:11",
+    "duration": 22300,
+    "durationStr": "6.2 小时",
+    "srt": "/data/streams/nana7mi/2026_12_30_20_00_46/录制-21452505-20261230-200046-768-一起看KPL！.srt",
+    "xml": "/data/streams/nana7mi/2026_12_30_20_00_46/录制-21452505-20261230-200046-768-一起看KPL！.xml",
+    "cover": "/data/streams/nana7mi/2026_12_30_20_00_46/录制-21452505-20261230-200046-768-一起看KPL！.cover.jpg",
+    "highlights": "/data/streams/nana7mi/2026_12_30_20_00_46/highlights.md",
+    "images": [
+      "/data/streams/nana7mi/2026_12_30_20_00_46/录制-21452505-20261230-200046-768-一起看KPL！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_29_21_02_51",
     "title": "虚环设计关卡？！",
     "date": "2026-12-29",

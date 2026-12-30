@@ -1,7 +1,13 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-29T20:01:37.254Z",
+  "generatedAt": "2026-12-30T20:01:52.588Z",
   "sessions": [
+    {
+      "id": "bf12610f0f933d8428aab0d1b532f546a284ed3f8c8bbc9ff16d528242da6851",
+      "recordedAt": "2026-12-30 22:12:13",
+      "title": "煮你这个猪的周三_merged",
+      "complete": true
+    },
     {
       "id": "81545bf44f5284fc19d735d034f4637bfa084c8949aede7ddb77777daa67daab",
       "recordedAt": "2026-12-29 20:01:10",
@@ -496,36 +502,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a:activity-1",
-      "sessionId": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a",
-      "name": "明天见",
-      "start": 2401,
-      "end": 2808,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1Ww18zpEaN",
-        "part": 1,
-        "url": "https://www.bilibili.com/video/BV1Ww18zpEaN/?p=1"
-      }
-    },
-    {
-      "id": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a:activity-2",
-      "sessionId": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a",
-      "name": "请你杀死我的浪漫",
-      "start": 5335,
-      "end": 5803,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": {
-        "bvid": "BV1Ww18zpEaN",
-        "part": 2,
-        "url": "https://www.bilibili.com/video/BV1Ww18zpEaN/?p=2"
-      }
-    },
     {
       "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-1",
       "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
@@ -2085,6 +2061,36 @@
       "confirmed": true,
       "boundariesConfirmed": true,
       "clip": null
+    },
+    {
+      "id": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a:activity-1",
+      "sessionId": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a",
+      "name": "明天见",
+      "start": 2401,
+      "end": 2808,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1Ww18zpEaN",
+        "part": 1,
+        "url": "https://www.bilibili.com/video/BV1Ww18zpEaN/?p=1"
+      }
+    },
+    {
+      "id": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a:activity-2",
+      "sessionId": "261aafbdc1421b334afa2ebf4afaf72ee55b7a60322a94791c9f0887b447776a",
+      "name": "请你杀死我的浪漫",
+      "start": 5335,
+      "end": 5803,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": {
+        "bvid": "BV1Ww18zpEaN",
+        "part": 2,
+        "url": "https://www.bilibili.com/video/BV1Ww18zpEaN/?p=2"
+      }
     }
   ]
 }
