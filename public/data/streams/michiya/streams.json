@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_31_19_32_13",
+    "title": "再见咯2026",
+    "date": "2026-12-31",
+    "time": "19:32:13",
+    "startTime": "19:32",
+    "endTime": "00:14",
+    "duration": 16960,
+    "durationStr": "4.7 小时",
+    "srt": "/data/streams/michiya/2026_12_31_19_32_13/录制-27628030-20261231-193213-710-再见咯2026_merged.srt",
+    "xml": "/data/streams/michiya/2026_12_31_19_32_13/录制-27628030-20261231-193213-710-再见咯2026_merged.xml",
+    "cover": "/data/streams/michiya/2026_12_31_19_32_13/录制-27628030-20261231-193213-710-再见咯2026.cover.jpg",
+    "highlights": "/data/streams/michiya/2026_12_31_19_32_13/highlights.md",
+    "images": [
+      "/data/streams/michiya/2026_12_31_19_32_13/录制-27628030-20261231-193213-710-再见咯2026_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_30_22_52_06",
     "title": "不得不结束的2026·上",
     "date": "2026-12-30",

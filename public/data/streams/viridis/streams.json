@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_31_18_50_53",
+    "title": "一起看新人！",
+    "date": "2026-12-31",
+    "time": "18:50:53",
+    "startTime": "18:50",
+    "endTime": "01:57",
+    "duration": 25622,
+    "durationStr": "7.1 小时",
+    "srt": "/data/streams/viridis/2026_12_31_18_50_53/录制-1727071052-20261231-185053-417-一起看新人！_merged.srt",
+    "xml": "/data/streams/viridis/2026_12_31_18_50_53/录制-1727071052-20261231-185053-417-一起看新人！_merged.xml",
+    "cover": "/data/streams/viridis/2026_12_31_18_50_53/录制-1727071052-20261231-185053-417-一起看新人！.cover.jpg",
+    "highlights": "/data/streams/viridis/2026_12_31_18_50_53/highlights.md",
+    "images": [
+      "/data/streams/viridis/2026_12_31_18_50_53/录制-1727071052-20261231-185053-417-一起看新人！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_29_14_26_33",
     "title": "看点东西",
     "date": "2026-12-29",

@@ -1,5 +1,22 @@
 [
   {
+    "id": "2026_12_31_20_03_08",
+    "title": "去年观影总结",
+    "date": "2026-12-31",
+    "time": "20:03:08",
+    "startTime": "20:03",
+    "endTime": "03:53",
+    "duration": 28251,
+    "durationStr": "7.8 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2026_12_31_20_03_08/录制-21452505-20261231-200308-255-先看KPL再跨年！_merged.xml",
+    "cover": "/data/streams/nana7mi/2026_12_31_20_03_08/录制-21452505-20261231-200308-255-先看KPL再跨年！.cover.jpg",
+    "highlights": "",
+    "images": [
+      "/data/streams/nana7mi/2026_12_31_20_03_08/录制-21452505-20261231-200308-255-先看KPL再跨年！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_30_20_00_46",
     "title": "一起看KPL！",
     "date": "2026-12-30",
