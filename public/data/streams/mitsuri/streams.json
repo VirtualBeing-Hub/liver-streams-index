@@ -1,5 +1,22 @@
 [
   {
+    "id": "2027_01_01_19_42_21",
+    "title": "嘟嘟登场！！",
+    "date": "2027-01-01",
+    "time": "19:42:21",
+    "startTime": "19:42",
+    "endTime": "01:28",
+    "duration": 20781,
+    "durationStr": "5.8 小时",
+    "srt": "/data/streams/mitsuri/2027_01_01_19_42_21/录制-1967216004-20270101-194221-059-嘟嘟登场！！.srt",
+    "xml": "/data/streams/mitsuri/2027_01_01_19_42_21/录制-1967216004-20270101-194221-059-嘟嘟登场！！.xml",
+    "cover": "/data/streams/mitsuri/2027_01_01_19_42_21/录制-1967216004-20270101-194221-059-嘟嘟登场！！.cover.jpg",
+    "highlights": "/data/streams/mitsuri/2027_01_01_19_42_21/highlights.md",
+    "images": [
+      "/data/streams/mitsuri/2027_01_01_19_42_21/录制-1967216004-20270101-194221-059-嘟嘟登场！！_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_31_20_13_32",
     "title": "一起跨年！！",
     "date": "2026-12-31",
@@ -28,7 +45,7 @@
     "srt": null,
     "xml": "/data/streams/mitsuri/2026_12_31_19_37_09/录制-1967216004-20261231-193709-862-一起看跨年晚会！！！.xml",
     "cover": "/data/streams/mitsuri/2026_12_31_19_37_09/录制-1967216004-20261231-193709-862-一起看跨年晚会！！！.cover.jpg",
-    "highlights": "",
+    "highlights": null,
     "images": []
   },
   {

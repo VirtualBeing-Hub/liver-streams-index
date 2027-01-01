@@ -1,5 +1,39 @@
 [
   {
+    "id": "2027_01_01_20_17_11",
+    "title": "元旦快乐呀！",
+    "date": "2027-01-01",
+    "time": "20:17:11",
+    "startTime": "20:17",
+    "endTime": "01:01",
+    "duration": 17088,
+    "durationStr": "4.7 小时",
+    "srt": "/data/streams/liko/2027_01_01_20_17_11/录制-1713548468-20270101-201711-548-元旦快乐呀！_merged.srt",
+    "xml": "/data/streams/liko/2027_01_01_20_17_11/录制-1713548468-20270101-201711-548-元旦快乐呀！_merged.xml",
+    "cover": "/data/streams/liko/2027_01_01_20_17_11/录制-1713548468-20270101-201711-548-元旦快乐呀！.cover.jpg",
+    "highlights": "/data/streams/liko/2027_01_01_20_17_11/highlights.md",
+    "images": [
+      "/data/streams/liko/2027_01_01_20_17_11/录制-1713548468-20270101-201711-548-元旦快乐呀！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2027_01_01_12_58_22",
+    "title": "萤火虫小推车！",
+    "date": "2027-01-01",
+    "time": "12:58:22",
+    "startTime": "12:58",
+    "endTime": "16:59",
+    "duration": 14470,
+    "durationStr": "4.0 小时",
+    "srt": "/data/streams/liko/2027_01_01_12_58_22/录制-1713548468-20270101-125822-720-萤火虫大舞台~_merged.srt",
+    "xml": "/data/streams/liko/2027_01_01_12_58_22/录制-1713548468-20270101-125822-720-萤火虫大舞台~_merged.xml",
+    "cover": "/data/streams/liko/2027_01_01_12_58_22/录制-1713548468-20270101-125822-720-萤火虫大舞台~.cover.jpg",
+    "highlights": "/data/streams/liko/2027_01_01_12_58_22/highlights.md",
+    "images": [
+      "/data/streams/liko/2027_01_01_12_58_22/录制-1713548468-20270101-125822-720-萤火虫大舞台~_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_31_19_02_10",
     "title": "一起跨年吧大家！",
     "date": "2026-12-31",

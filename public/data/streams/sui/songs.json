@@ -1,7 +1,19 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T20:08:19.653Z",
+  "generatedAt": "2027-01-01T20:02:21.939Z",
   "sessions": [
+    {
+      "id": "c7edb22ff04aec46b6482344280d422a35a10fb96bc08895e0efdcd8027b0034",
+      "recordedAt": "2027-01-01 20:32:11",
+      "title": "陪你这个猪过周五！",
+      "complete": false
+    },
+    {
+      "id": "e55a86b4ca73de0ed505fae6d633a4feaf8483865476a649b774b4c384ed000f",
+      "recordedAt": "2027-01-01 13:55:54",
+      "title": "岁米栞弥萤火虫互动！",
+      "complete": true
+    },
     {
       "id": "b68b02d57ca45431caf03f98d7396015b6c66ca41d9ae9c2567b6a9abce66996",
       "recordedAt": "2026-12-31 21:01:40",
@@ -508,39 +520,6 @@
     }
   ],
   "performances": [
-    {
-      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-1",
-      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
-      "name": null,
-      "start": 3159,
-      "end": 3616,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": null
-    },
-    {
-      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-2",
-      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
-      "name": null,
-      "start": 4034,
-      "end": 4090,
-      "performance": "fragment",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": null
-    },
-    {
-      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-3",
-      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
-      "name": null,
-      "start": 4085,
-      "end": 4528,
-      "performance": "full",
-      "confirmed": true,
-      "boundariesConfirmed": true,
-      "clip": null
-    },
     {
       "id": "29aa8ab786b830ad54df852ffd7f961109298e989b7203c5ecd4e0c27af13094:activity-1",
       "sessionId": "29aa8ab786b830ad54df852ffd7f961109298e989b7203c5ecd4e0c27af13094",
@@ -2097,6 +2076,39 @@
         "part": 2,
         "url": "https://www.bilibili.com/video/BV1Ww18zpEaN/?p=2"
       }
+    },
+    {
+      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-1",
+      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
+      "name": null,
+      "start": 3159,
+      "end": 3616,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-2",
+      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
+      "name": null,
+      "start": 4034,
+      "end": 4090,
+      "performance": "fragment",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
+    },
+    {
+      "id": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a:activity-3",
+      "sessionId": "a48842297efe8514882655fd06f507e613a897c598ffe3d7a86a5b8edc9a721a",
+      "name": null,
+      "start": 4085,
+      "end": 4528,
+      "performance": "full",
+      "confirmed": true,
+      "boundariesConfirmed": true,
+      "clip": null
     }
   ]
 }

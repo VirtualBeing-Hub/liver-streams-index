@@ -1,5 +1,20 @@
 [
   {
+    "id": "2027_01_01_23_03_29",
+    "title": "边削土豆边聊天",
+    "date": "2027-01-01",
+    "time": "23:03:29",
+    "startTime": "23:03",
+    "endTime": "04:02",
+    "duration": 17945,
+    "durationStr": "5.0 小时",
+    "srt": null,
+    "xml": "/data/streams/nana7mi/2027_01_01_23_03_29/录制-21452505-20270101-230329-301-边削土豆边聊天.xml",
+    "cover": "/data/streams/nana7mi/2027_01_01_23_03_29/录制-21452505-20270101-230329-301-边削土豆边聊天.cover.jpg",
+    "highlights": "",
+    "images": []
+  },
+  {
     "id": "2026_12_31_20_03_08",
     "title": "去年观影总结",
     "date": "2026-12-31",
@@ -8,10 +23,10 @@
     "endTime": "03:53",
     "duration": 28251,
     "durationStr": "7.8 小时",
-    "srt": null,
+    "srt": "/data/streams/nana7mi/2026_12_31_20_03_08/录制-21452505-20261231-200308-255-先看KPL再跨年！_merged.srt",
     "xml": "/data/streams/nana7mi/2026_12_31_20_03_08/录制-21452505-20261231-200308-255-先看KPL再跨年！_merged.xml",
     "cover": "/data/streams/nana7mi/2026_12_31_20_03_08/录制-21452505-20261231-200308-255-先看KPL再跨年！.cover.jpg",
-    "highlights": "",
+    "highlights": "/data/streams/nana7mi/2026_12_31_20_03_08/highlights.md",
     "images": [
       "/data/streams/nana7mi/2026_12_31_20_03_08/录制-21452505-20261231-200308-255-先看KPL再跨年！_merged_SCREENSHOTS.jpg"
     ]

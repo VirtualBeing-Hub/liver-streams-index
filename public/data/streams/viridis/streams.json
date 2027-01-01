@@ -1,5 +1,39 @@
 [
   {
+    "id": "2027_01_01_21_00_55",
+    "title": "(^^ゞ打游戏！",
+    "date": "2027-01-01",
+    "time": "21:00:55",
+    "startTime": "21:00",
+    "endTime": "00:12",
+    "duration": 11537,
+    "durationStr": "3.2 小时",
+    "srt": "/data/streams/viridis/2027_01_01_21_00_55/录制-1727071052-20270101-210055-232-(^^ゞ打游戏！_merged.srt",
+    "xml": "/data/streams/viridis/2027_01_01_21_00_55/录制-1727071052-20270101-210055-232-(^^ゞ打游戏！_merged.xml",
+    "cover": "/data/streams/viridis/2027_01_01_21_00_55/录制-1727071052-20270101-210055-232-(^^ゞ打游戏！.cover.jpg",
+    "highlights": "/data/streams/viridis/2027_01_01_21_00_55/highlights.md",
+    "images": [
+      "/data/streams/viridis/2027_01_01_21_00_55/录制-1727071052-20270101-210055-232-(^^ゞ打游戏！_merged_SCREENSHOTS.jpg"
+    ]
+  },
+  {
+    "id": "2027_01_01_13_42_59",
+    "title": "(^^ゞ",
+    "date": "2027-01-01",
+    "time": "13:42:59",
+    "startTime": "13:42",
+    "endTime": "17:01",
+    "duration": 11991,
+    "durationStr": "3.3 小时",
+    "srt": "/data/streams/viridis/2027_01_01_13_42_59/录制-1727071052-20270101-134259-826-(^^ゞ.srt",
+    "xml": "/data/streams/viridis/2027_01_01_13_42_59/录制-1727071052-20270101-134259-826-(^^ゞ.xml",
+    "cover": "/data/streams/viridis/2027_01_01_13_42_59/录制-1727071052-20270101-134259-826-(^^ゞ.cover.jpg",
+    "highlights": "/data/streams/viridis/2027_01_01_13_42_59/highlights.md",
+    "images": [
+      "/data/streams/viridis/2027_01_01_13_42_59/录制-1727071052-20270101-134259-826-(^^ゞ_SCREENSHOTS.jpg"
+    ]
+  },
+  {
     "id": "2026_12_31_18_50_53",
     "title": "一起看新人！",
     "date": "2026-12-31",
